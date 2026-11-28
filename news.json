@@ -1,15 +1,15 @@
 [
   {
     "id": 1,
-    "title": "Amazon Has a Bunch of Monopoly Board Games on Sale, Including KPop Demon Hunters and Animal Crossing",
+    "title": "The XGIMI Horizon Pro 30 4K Laser Projector Is $600 Off During Black Friday",
     "source": "IGN",
-    "summary": "There's never just one version of Monopoly on sale, and I've rounded up all of the big ones for Black Friday.",
-    "date": "Sat, 28 Nov 2026 12:15:00 +0000",
-    "link": "https://www.ign.com/articles/monopoly-board-games-on-sale-for-black-friday-2026",
+    "summary": "It's a pretty good alternative to a 100\" TV.",
+    "date": "Sat, 28 Nov 2026 22:15:00 +0000",
+    "link": "https://www.ign.com/articles/xgimi-horizon-pro-30-4k-laser-projector-deal-black-friday-sale-2026",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.08,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.26,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -19,50 +19,49 @@
   },
   {
     "id": 2,
-    "title": "Concern for Rumored The Simpsons: Hit & Run Remake Amid Radical Game Cancelation",
+    "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
     "source": "IGN",
-    "summary": "There is fresh concern that the rumored The Simpsons: Hit & Run remake has been canceled after comments from its developer suggested a significant project had fallen by the wayside.",
-    "date": "Sat, 28 Nov 2026 11:57:16 +0000",
-    "link": "https://www.ign.com/articles/radical-entertainment-layoffs-simpsons-hit-run-remake-cancellation",
+    "summary": "Worth it for Grand Theft Auto 6.",
+    "date": "Sat, 28 Nov 2026 22:10:00 +0000",
+    "link": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.09,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.21,
+      "badge": "success"
     },
     "tags": [
-      "Remake"
+      "PlayStation"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "No, It’s Not Just You: Black Friday Is Decidedly Less Exciting This Year For Gamers",
+    "title": "Save 10% Off the New Xbox Nano Retro-Inspired Gamepad-Style Wireless Controller for Black Friday",
     "source": "IGN",
-    "summary": "It's hard to get excited about Black Friday gaming deals this year, and here's why.",
-    "date": "Sat, 28 Nov 2026 11:27:56 +0000",
-    "link": "https://www.ign.com/articles/black-friday-is-decidedly-less-exciting-this-year-for-gamers",
+    "summary": "Bigger isn't always better.",
+    "date": "Sat, 28 Nov 2026 22:00:00 +0000",
+    "link": "https://www.ign.com/articles/xbox-nano-controller-deal-black-friday-sale-2026",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.02,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.12,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Xbox"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "Black Friday Sales Are Stacked With Game Deals, Here Are Our 10 Favorites for $30 or Less",
+    "title": "Alienware Makes Some of the Best OLED Gaming Monitors Around and They're All on Sale for Black Friday",
     "source": "IGN",
-    "summary": "To help narrow down the search for good video game deals in Black Friday sales this year, we've gathered up 10 of our favorites on sale for $30 or less that are worth grabbing while they're still in stock.",
-    "date": "Sat, 28 Nov 2026 11:12:00 +0000",
-    "link": "https://www.ign.com/articles/black-friday-sales-are-stacked-with-game-deals-here-are-our-10-favorites-for-30-or-less",
+    "summary": "Backed by a 3 year warranty that covers OLED burn-in.",
+    "date": "Sat, 28 Nov 2026 21:50:00 +0000",
+    "link": "https://www.ign.com/articles/alienware-gaming-monitor-deals-black-friday-sale-2026",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.08,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.42,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -72,11 +71,29 @@
   },
   {
     "id": 5,
-    "title": "It looks like GTA 6's Jason and Mandy might have had a history after all",
+    "title": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
     "source": "Eurogamer",
-    "summary": "Warning: spoilers for GTA 6 follow. Read more",
-    "date": "Sat, 28 Nov 2026 13:05:00 +0000",
-    "link": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
+    "summary": "Hello Games has confirmed that its procedurally generated space sim, No Man's Sky, is getting a major visual upgrade on PS5 as it swaps its existing upscaling for Sony's new Quick Spectral Super Resolution (QSSR) tech. Read more...",
+    "date": "Sat, 28 Nov 2026 18:02:30 +0000",
+    "link": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.25,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
+    "title": "Call of Duty movie will \"probably\" feature Captain Price",
+    "source": "Eurogamer",
+    "summary": "Captain Price will \"probably\" pop up in the upcoming Call of Duty film. Read more...",
+    "date": "Sat, 28 Nov 2026 16:33:40 +0000",
+    "link": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.5,
@@ -89,7 +106,25 @@
     "read_time": "1 min read"
   },
   {
-    "id": 6,
+    "id": 7,
+    "title": "An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason",
+    "source": "Eurogamer",
+    "summary": "Warning: spoilers for GTA 6 follow. Read more",
+    "date": "Sat, 28 Nov 2026 13:05:00 +0000",
+    "link": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.35,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
     "title": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
     "source": "Eurogamer",
     "summary": "XL Games, the South Korean studio behind ArcheAge Chronicles, is planning a major restructuring and has not ruled out closing altogether after the game failed to meet sales expectations. Read more...",
@@ -107,33 +142,32 @@
     "read_time": "1 min read"
   },
   {
-    "id": 7,
-    "title": "Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication",
-    "source": "Eurogamer",
-    "summary": "EA Motive's Iron Man game has been quietly cooking away for a few years now, but don't worry. The wait to finally, officially see the superhero romp in action might be over soon, at least if the developer's updated website - two weeks before The Game Awards, no less - is any indication. Read more...",
-    "date": "Fri, 27 Nov 2026 20:27:30 +0000",
-    "link": "https://www.eurogamer.net/iron-man-game-awards-ea-motive",
+    "id": 9,
+    "title": "Steam's 20th Best-Rated Game Ever Is a Free Stealth Sim You've Never Played",
+    "source": "Polygon",
+    "summary": "The WereCleaner is the 20th highest rated game on Steam, but chances are you haven't played it. Oh, and it's also free.",
+    "date": "Sat, 28 Nov 2026 23:00:17 GMT",
+    "link": "https://www.polygon.com/werecleaner-steam-free-stealth-game/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.1,
-      "badge": "danger"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Steam"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 8,
-    "title": "Digital Extremes says Warframe's imminent Tau update is practically big enough to be a sequel as it reveals new details, including dog walking",
-    "source": "Eurogamer",
-    "summary": "Warframe's latest devstream has just gone live, revealing more about the new Tau solar system players will be able to explore as part of December's \"massive\" new update, which arrives on 9th December. Additions include a two-hour long quest, new explorable areas, and even chill nighttime dog walking...",
-    "date": "Fri, 27 Nov 2026 20:00:00 +0000",
-    "link": "https://www.eurogamer.net/warframe-tau-dev-stream-december-9th",
+    "id": 10,
+    "title": "Fortnite Officially Teases Its Biggest Live Event Yet with Surprise Guest",
+    "source": "Polygon",
+    "summary": "Epic Games will reveal the identity of Captain X before he performs a one-of-a-kind live show during Fortnite's Out of Time event.",
+    "date": "Sat, 28 Nov 2026 22:15:38 GMT",
+    "link": "https://www.polygon.com/fortnite-out-of-time-event-teaser-captain-x-reveal/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.16,
+      "score": 0.12,
       "badge": "success"
     },
     "tags": [
@@ -143,51 +177,15 @@
     "read_time": "1 min read"
   },
   {
-    "id": 9,
-    "title": "Marvel Snap's Black Friday Deal Went Terribly Wrong",
-    "source": "Polygon",
-    "summary": "Marvel Snap's anticipated Black Friday discounts didn't happen for most players",
-    "date": "Sat, 28 Nov 2026 14:50:51 GMT",
-    "link": "https://www.polygon.com/marvel-snap-black-friday-deal-problem/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.08,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "21 Years Later, Anime’s Forgotten 50-Episode Vampire Masterpiece Deserves a Second Look",
-    "source": "Polygon",
-    "summary": "Blood+ is an overlooked anime vampire epic that blends brutal monster hunting with a surprisingly moving story about family and immortality.",
-    "date": "Sat, 28 Nov 2026 14:00:18 GMT",
-    "link": "https://www.polygon.com/blood-plus-anime-vampires/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.02,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 11,
-    "title": "007 First Light's Brilliant Tutorial Is a Game Direction Miracle",
+    "title": "Fortnite Pirate Shop Token Gets Highest Odds Yet Ahead of End of Chapter Live Event",
     "source": "Polygon",
-    "summary": "The 007 First Light tutorial is the platonic ideal of a perfect video game tutorial. IO Interactive reveals how it came together.",
-    "date": "Sat, 28 Nov 2026 13:00:18 GMT",
-    "link": "https://www.polygon.com/007-first-lights-tutorial-interview-io-interactive/",
+    "summary": "As Chapter 7 reaches the end, Epic Games will give Fortnite players a final chance to nab the Pirate Shop Access token with its best drop rate yet.",
+    "date": "Sat, 28 Nov 2026 20:00:17 GMT",
+    "link": "https://www.polygon.com/fortnite-pirate-shop-token-odd-boost-out-of-time-event/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.37,
+      "score": 0.31,
       "badge": "success"
     },
     "tags": [
@@ -198,11 +196,28 @@
   },
   {
     "id": 12,
-    "title": "Stephen King's Near-Perfect 2-Part Thriller Is Officially Being Removed From Netflix",
+    "title": "2026's Best Silksong Replacement Is Officially A Hit On Steam",
     "source": "Polygon",
-    "summary": "Castle Rock, Hulu's overlooked Stephen King anthology, is the darker small-town horror to watch before it leaves Netflix on Dec. 14.",
-    "date": "Sat, 28 Nov 2026 12:00:18 GMT",
-    "link": "https://www.polygon.com/castle-rock-leaving-netflix/",
+    "summary": "Well Dweller has become one of the best Metroidvanias of 2026, and is a must-play for fans of the genre.",
+    "date": "Sat, 28 Nov 2026 19:12:42 GMT",
+    "link": "https://www.polygon.com/well-dweller-silksong-replacement/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 1.0,
+      "badge": "success"
+    },
+    "tags": [
+      "Steam"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
+    "source": "PC Gamer",
+    "summary": "Rockstar North co-studio head Rob Nelson said it was designed for players who choose to engage with it.",
+    "date": "Sat, 28 Nov 2026 20:46:21 +0000",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.0,
@@ -215,50 +230,34 @@
     "read_time": "1 min read"
   },
   {
-    "id": 13,
-    "title": "Team Ninja producer says the Nioh studio uses AI 'to streamline certain workflows', but insists 'deciding how to craft the game and what makes it enjoyable must be done by humans'",
+    "id": 14,
+    "title": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
     "source": "PC Gamer",
-    "summary": "\"Using AI itself should never be the goal.\"",
-    "date": "Sat, 28 Nov 2026 14:07:37 +0000",
-    "link": "https://www.pcgamer.com/gaming-industry/game-development/team-ninja-producer-says-the-nioh-studio-uses-ai-to-streamline-certain-workflows-but-insists-deciding-how-to-craft-the-game-and-what-makes-it-enjoyable-must-be-done-by-humans/",
+    "summary": "Try it while you can.",
+    "date": "Sat, 28 Nov 2026 18:29:10 +0000",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.1,
+      "score": 0.27,
       "badge": "success"
     },
     "tags": [
-      "AI"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "A purported remake of The Simpsons: Hit & Run may have been scrapped, after a developer says their project was part of 'a gaggle of cancellations'",
-    "source": "PC Gamer",
-    "summary": "\"If you don't make the game, you can't make the money.\"",
-    "date": "Sat, 28 Nov 2026 12:24:39 +0000",
-    "link": "https://www.pcgamer.com/gaming-industry/a-purported-remake-of-the-simpsons-hit-and-run-may-have-been-scrapped-after-a-developer-says-their-project-was-part-of-a-gaggle-of-cancellations/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.4,
-      "badge": "danger"
-    },
-    "tags": [
-      "Remake"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 15,
-    "title": "The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem",
+    "title": "Every GTA game that never came to PC, ranked",
     "source": "PC Gamer",
-    "summary": "\"The problem is always that it's not Doom.\"",
-    "date": "Sat, 28 Nov 2026 10:52:25 +0000",
-    "link": "https://www.pcgamer.com/games/fps/the-cancelled-doom-4-was-actually-a-fun-game-according-to-a-former-id-software-developer-but-it-had-one-big-problem/",
+    "summary": "4K 120fps port of GTA 2 for Game Boy Color when?",
+    "date": "Sat, 28 Nov 2026 18:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/every-gta-game-that-never-came-to-pc-ranked/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.03,
-      "badge": "info"
+      "label": "Critical / Mixed",
+      "score": -0.4,
+      "badge": "danger"
     },
     "tags": [
       "Gaming",
@@ -268,15 +267,15 @@
   },
   {
     "id": 16,
-    "title": "Cyber Monday gaming mouse deals 2026",
+    "title": "This RTX 5070 gaming laptop just dropped in price again for Cyber Monday – Ryzen 7, 1 TB SSD, and 16 GB of DDR5",
     "source": "PC Gamer",
-    "summary": "I'm done with Black Friday, bring on the Cyber Monday mouse deals!",
-    "date": "Sat, 28 Nov 2026 10:10:17 +0000",
-    "link": "https://www.pcgamer.com/hardware/gaming-mice/cyber-monday-gaming-mouse-deals/",
+    "summary": "It's actually cheaper now than it was over Black Friday.",
+    "date": "Sat, 28 Nov 2026 17:37:00 +0000",
+    "link": "https://www.pcgamer.com/hardware/gaming-laptops/forget-the-turkey-the-best-thing-on-your-plate-this-thanksgiving-is-this-rtx-5070-laptop-for-just-usd1-299/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.21,
-      "badge": "danger"
+      "label": "Neutral / Informative",
+      "score": -0.08,
+      "badge": "info"
     },
     "tags": [
       "Gaming",
