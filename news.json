@@ -1,15 +1,15 @@
 [
   {
     "id": 1,
-    "title": "The XGIMI Horizon Pro 30 4K Laser Projector Is $600 Off During Black Friday",
+    "title": "Audible's Black Friday Deal Is Live: Get 3 Months for Just $0.99 Per Month Plus $20 in Audiobook Credit",
     "source": "IGN",
-    "summary": "It's a pretty good alternative to a 100\" TV.",
-    "date": "Sat, 28 Nov 2026 22:15:00 +0000",
-    "link": "https://www.ign.com/articles/xgimi-horizon-pro-30-4k-laser-projector-deal-black-friday-sale-2026",
+    "summary": "Both Amazon Prime and non-Prime members, new and previous subscribers are eligible.",
+    "date": "Sun, 29 Nov 2026 05:15:00 +0000",
+    "link": "https://www.ign.com/articles/amazon-audible-deal-black-friday-sale-2026",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.26,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.02,
+      "badge": "info"
     },
     "tags": [
       "Gaming",
@@ -19,48 +19,50 @@
   },
   {
     "id": 2,
-    "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
+    "title": "This New Zelda T-Shirt at Walmart Actually Slaps and It's Just $10",
     "source": "IGN",
-    "summary": "Worth it for Grand Theft Auto 6.",
-    "date": "Sat, 28 Nov 2026 22:10:00 +0000",
-    "link": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
+    "summary": "This budget tee is an easy win for all Zelda fans. One shirt to Hy(rule) them all.",
+    "date": "Sun, 29 Nov 2026 03:47:53 +0000",
+    "link": "https://www.ign.com/articles/this-new-zelda-t-shirt-at-walmart-actually-slaps",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.21,
+      "score": 0.34,
       "badge": "success"
     },
     "tags": [
-      "PlayStation"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "Save 10% Off the New Xbox Nano Retro-Inspired Gamepad-Style Wireless Controller for Black Friday",
+    "title": "John Carpenter and William Shatner Trade Messages After Horror Director Called Star Trek Actor a 'Piece of S**t'",
     "source": "IGN",
-    "summary": "Bigger isn't always better.",
-    "date": "Sat, 28 Nov 2026 22:00:00 +0000",
-    "link": "https://www.ign.com/articles/xbox-nano-controller-deal-black-friday-sale-2026",
+    "summary": "John Carpenter and William Shatner appear to have buried the hatchet after an unpleasant convention interaction resulted in the horror filmmaker calling the Star Trek actor a \"piece of s**t.\"",
+    "date": "Sun, 29 Nov 2026 03:28:52 +0000",
+    "link": "https://www.ign.com/articles/john-carpenter-and-william-shatner-trade-messages-after-horror-director-called-star-trek-actor-a-piece-of-st",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.12,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.65,
+      "badge": "danger"
     },
     "tags": [
-      "Xbox"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "Alienware Makes Some of the Best OLED Gaming Monitors Around and They're All on Sale for Black Friday",
+    "title": "Walmart Has Big Black Friday Discounts on Christmas Inflatables Featuring Star Wars' Chewbacca and More Fan-Favorite Characters",
     "source": "IGN",
-    "summary": "Backed by a 3 year warranty that covers OLED burn-in.",
-    "date": "Sat, 28 Nov 2026 21:50:00 +0000",
-    "link": "https://www.ign.com/articles/alienware-gaming-monitor-deals-black-friday-sale-2026",
+    "summary": "Featuring Star Wars, Disney and other cute characters to chillax in your front yard.",
+    "date": "Sun, 29 Nov 2026 03:12:35 +0000",
+    "link": "https://www.ign.com/articles/walmart-black-friday-christmas-inflatable-deals",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.42,
+      "score": 0.14,
       "badge": "success"
     },
     "tags": [
@@ -71,6 +73,24 @@
   },
   {
     "id": 5,
+    "title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
+    "source": "Eurogamer",
+    "summary": "A YouTuber being sued by MindsEye developer Build a Rocket Boy (BARB) says he is likely to lose his home, even if he wins the case. Read more...",
+    "date": "Sun, 29 Nov 2026 11:43:10 +0000",
+    "link": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.22,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
     "title": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
     "source": "Eurogamer",
     "summary": "Hello Games has confirmed that its procedurally generated space sim, No Man's Sky, is getting a major visual upgrade on PS5 as it swaps its existing upscaling for Sony's new Quick Spectral Super Resolution (QSSR) tech. Read more...",
@@ -88,7 +108,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 6,
+    "id": 7,
     "title": "Call of Duty movie will \"probably\" feature Captain Price",
     "source": "Eurogamer",
     "summary": "Captain Price will \"probably\" pop up in the upcoming Call of Duty film. Read more...",
@@ -106,7 +126,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 7,
+    "id": 8,
     "title": "An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason",
     "source": "Eurogamer",
     "summary": "Warning: spoilers for GTA 6 follow. Read more",
@@ -124,16 +144,16 @@
     "read_time": "1 min read"
   },
   {
-    "id": 8,
-    "title": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
-    "source": "Eurogamer",
-    "summary": "XL Games, the South Korean studio behind ArcheAge Chronicles, is planning a major restructuring and has not ruled out closing altogether after the game failed to meet sales expectations. Read more...",
-    "date": "Sat, 28 Nov 2026 10:44:50 +0000",
-    "link": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
+    "id": 9,
+    "title": "GTA 6 Caused An Underrated Carly Rae Jepsen Song To Blow Up On The Charts",
+    "source": "Polygon",
+    "summary": "Run Away With Me is getting a new wave of fans after being featured in GTA 6",
+    "date": "Sun, 29 Nov 2026 14:53:25 GMT",
+    "link": "https://www.polygon.com/gta-6-carly-rae-jepsen-song-popularity/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.16,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.14,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -142,32 +162,15 @@
     "read_time": "1 min read"
   },
   {
-    "id": 9,
-    "title": "Steam's 20th Best-Rated Game Ever Is a Free Stealth Sim You've Never Played",
-    "source": "Polygon",
-    "summary": "The WereCleaner is the 20th highest rated game on Steam, but chances are you haven't played it. Oh, and it's also free.",
-    "date": "Sat, 28 Nov 2026 23:00:17 GMT",
-    "link": "https://www.polygon.com/werecleaner-steam-free-stealth-game/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 10,
-    "title": "Fortnite Officially Teases Its Biggest Live Event Yet with Surprise Guest",
+    "title": "27 Years Later, 'Buffy the Vampire Slayer's Most Heated Moment Is Still Debated By Fans",
     "source": "Polygon",
-    "summary": "Epic Games will reveal the identity of Captain X before he performs a one-of-a-kind live show during Fortnite's Out of Time event.",
-    "date": "Sat, 28 Nov 2026 22:15:38 GMT",
-    "link": "https://www.polygon.com/fortnite-out-of-time-event-teaser-captain-x-reveal/",
+    "summary": "From a forehead kiss in “Enemies” to their peaceful resolution in season 7, Faith was the only one who truly understood Buffy.",
+    "date": "Sun, 29 Nov 2026 14:00:17 GMT",
+    "link": "https://www.polygon.com/buffy-the-vampire-slayer-buffy-and-faith/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.12,
+      "score": 0.19,
       "badge": "success"
     },
     "tags": [
@@ -178,14 +181,31 @@
   },
   {
     "id": 11,
-    "title": "Fortnite Pirate Shop Token Gets Highest Odds Yet Ahead of End of Chapter Live Event",
+    "title": "5 Switch 2 Games Releasing in December 2026 You Cannot Miss",
     "source": "Polygon",
-    "summary": "As Chapter 7 reaches the end, Epic Games will give Fortnite players a final chance to nab the Pirate Shop Access token with its best drop rate yet.",
-    "date": "Sat, 28 Nov 2026 20:00:17 GMT",
-    "link": "https://www.polygon.com/fortnite-pirate-shop-token-odd-boost-out-of-time-event/",
+    "summary": "From Xenoblade Chronicles to Professor Layton and Monster Hunter, here are Nintendo Switch 2's must-have December games",
+    "date": "Sun, 29 Nov 2026 13:00:18 GMT",
+    "link": "https://www.polygon.com/new-nintendo-switch-2-games-december-2026/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "Nintendo"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "One of Critical Role's Best Characters Was Inspired by the Show's Wildest Christmas Episode",
+    "source": "Polygon",
+    "summary": "Critical Role's most beloved Christmas one-shot would eventually inspire one of Travis Willingham's greatest characters.",
+    "date": "Sun, 29 Nov 2026 12:00:18 GMT",
+    "link": "https://www.polygon.com/critical-role-chetney-origins-christmas-special-travis-willingham/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.31,
+      "score": 0.53,
       "badge": "success"
     },
     "tags": [
@@ -195,33 +215,16 @@
     "read_time": "1 min read"
   },
   {
-    "id": 12,
-    "title": "2026's Best Silksong Replacement Is Officially A Hit On Steam",
-    "source": "Polygon",
-    "summary": "Well Dweller has become one of the best Metroidvanias of 2026, and is a must-play for fans of the genre.",
-    "date": "Sat, 28 Nov 2026 19:12:42 GMT",
-    "link": "https://www.polygon.com/well-dweller-silksong-replacement/",
+    "id": 13,
+    "title": "John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You don't want to throw it away.'",
+    "source": "PC Gamer",
+    "summary": "\"It does have a design that is different from other games.\"",
+    "date": "Sun, 29 Nov 2026 13:43:47 +0000",
+    "link": "https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 1.0,
+      "score": 0.28,
       "badge": "success"
-    },
-    "tags": [
-      "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
-    "source": "PC Gamer",
-    "summary": "Rockstar North co-studio head Rob Nelson said it was designed for players who choose to engage with it.",
-    "date": "Sat, 28 Nov 2026 20:46:21 +0000",
-    "link": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
     },
     "tags": [
       "Gaming",
@@ -231,14 +234,14 @@
   },
   {
     "id": 14,
-    "title": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
+    "title": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature",
     "source": "PC Gamer",
-    "summary": "Try it while you can.",
-    "date": "Sat, 28 Nov 2026 18:29:10 +0000",
-    "link": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
+    "summary": "Tar Trek will transport players to the sequel's inky depths.",
+    "date": "Sun, 29 Nov 2026 12:40:06 +0000",
+    "link": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.27,
+      "score": 0.11,
       "badge": "success"
     },
     "tags": [
@@ -249,15 +252,15 @@
   },
   {
     "id": 15,
-    "title": "Every GTA game that never came to PC, ranked",
+    "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
     "source": "PC Gamer",
-    "summary": "4K 120fps port of GTA 2 for Game Boy Color when?",
-    "date": "Sat, 28 Nov 2026 18:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/grand-theft-auto/every-gta-game-that-never-came-to-pc-ranked/",
+    "summary": "\"We made three versions for all item interactions\".",
+    "date": "Sun, 29 Nov 2026 10:49:23 +0000",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.4,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.11,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -267,15 +270,15 @@
   },
   {
     "id": 16,
-    "title": "This RTX 5070 gaming laptop just dropped in price again for Cyber Monday – Ryzen 7, 1 TB SSD, and 16 GB of DDR5",
+    "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
     "source": "PC Gamer",
-    "summary": "It's actually cheaper now than it was over Black Friday.",
-    "date": "Sat, 28 Nov 2026 17:37:00 +0000",
-    "link": "https://www.pcgamer.com/hardware/gaming-laptops/forget-the-turkey-the-best-thing-on-your-plate-this-thanksgiving-is-this-rtx-5070-laptop-for-just-usd1-299/",
+    "summary": "Make sense?",
+    "date": "Sun, 29 Nov 2026 03:38:38 +0000",
+    "link": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.08,
-      "badge": "info"
+      "label": "Critical / Mixed",
+      "score": -0.21,
+      "badge": "danger"
     },
     "tags": [
       "Gaming",
