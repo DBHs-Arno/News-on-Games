@@ -1,11 +1,170 @@
 [
   {
     "id": 1,
-    "title": "Audible's Black Friday Deal Is Live: Get 3 Months for Just $0.99 Per Month Plus $20 in Audiobook Credit",
+    "title": "Wireless gaming fans can grab the HyperX - Cloud III at its lowest Best Buy price ever — $85 off for Black Friday",
     "source": "IGN",
-    "summary": "Both Amazon Prime and non-Prime members, new and previous subscribers are eligible.",
-    "date": "Sun, 29 Nov 2026 05:15:00 +0000",
-    "link": "https://www.ign.com/articles/amazon-audible-deal-black-friday-sale-2026",
+    "summary": "Save $85 on the HyperX Cloud III S Wireless Gaming Headset at Best Buy this Cyber Monday, with up to 200 hours of battery life and a record-low price after Black Friday.",
+    "date": "Sun, 29 Nov 2026 22:20:00 +0000",
+    "link": "https://www.ign.com/articles/hyperx-cloud-iii-wireless-gaming-headset-black-friday-deal",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.42,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
+    "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
+    "source": "IGN",
+    "summary": "Worth it for Grand Theft Auto 6.",
+    "date": "Sun, 29 Nov 2026 22:05:00 +0000",
+    "link": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.21,
+      "badge": "success"
+    },
+    "tags": [
+      "PlayStation"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
+    "title": "This Nintendo Switch 2 Gaming Pillow Is Designed to Help With \"Arm Tingles\" From Prolonged Handheld Gaming",
+    "source": "IGN",
+    "summary": "Give your arms a rest.",
+    "date": "Sun, 29 Nov 2026 22:02:51 +0000",
+    "link": "https://www.ign.com/articles/nintendo-switch-2-gaming-pillow-deal-cyber-monday-2026",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "Nintendo"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 4,
+    "title": "The Best Cyber Monday TV Deals Include Several That We Never Saw During Black Friday",
+    "source": "IGN",
+    "summary": "Best prices of the year on LG and Samsung OLED TVs",
+    "date": "Sun, 29 Nov 2026 22:00:00 +0000",
+    "link": "https://www.ign.com/articles/best-cyber-monday-tv-deals-2026",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.46,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 5,
+    "title": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\"",
+    "source": "Eurogamer",
+    "summary": "A new job listing suggests Supermassive Games has another psychological horror adventure in the works. Read more...",
+    "date": "Sun, 29 Nov 2026 16:44:40 +0000",
+    "link": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.16,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
+    "title": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP",
+    "source": "Eurogamer",
+    "summary": "RuneScape developer Jagex has confirmed a data breach that exposed players' email addresses and may also have exposed hashed passwords and authenticator information, and is advising everyone to change their login details. Read more...",
+    "date": "Sun, 29 Nov 2026 16:17:10 +0000",
+    "link": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.45,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "Ubisoft has buried $500,000 of treasure in the Caribbean for a real-life Assassin's Creed Black Flag Resynced hunt",
+    "source": "Eurogamer",
+    "summary": "Ubisoft has buried a real treasure chest worth $500,000 somewhere in the Caribbean, and Assassin's Creed fans are being challenged to find it. Read more...",
+    "date": "Sun, 29 Nov 2026 15:51:50 +0000",
+    "link": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.21,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
+    "title": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
+    "source": "Eurogamer",
+    "summary": "Footage that appears to show Orca, a cancelled open-world Star Wars game from EA, has surfaced online. Read more...",
+    "date": "Sun, 29 Nov 2026 15:32:00 +0000",
+    "link": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.1,
+      "badge": "danger"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 9,
+    "title": "Chris Pratt and Anya Taylor-Joy's $1B Animated Hit Officially Lands New Streaming Home",
+    "source": "Polygon",
+    "summary": "Nintendo and Illumination's The Super Mario Galaxy Movie officially sets its new streaming home, leaving Peacock for Netflix through 2027.",
+    "date": "Sun, 29 Nov 2026 22:58:53 GMT",
+    "link": "https://www.polygon.com/super-mario-galaxy-movie-streaming-netflix-release-date/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.2,
+      "badge": "success"
+    },
+    "tags": [
+      "Nintendo"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "7 Must-Play BioWare Games for People With Real-Life Schedules",
+    "source": "Polygon",
+    "summary": "From a robot-dog platformer to Baldur’s Gate, these seven BioWare games fit a long weekend, with game plans for the longer ones.",
+    "date": "Sun, 29 Nov 2026 22:00:18 GMT",
+    "link": "https://www.polygon.com/bioware-games-real-life-schedules/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": -0.02,
@@ -18,194 +177,33 @@
     "read_time": "1 min read"
   },
   {
-    "id": 2,
-    "title": "This New Zelda T-Shirt at Walmart Actually Slaps and It's Just $10",
-    "source": "IGN",
-    "summary": "This budget tee is an easy win for all Zelda fans. One shirt to Hy(rule) them all.",
-    "date": "Sun, 29 Nov 2026 03:47:53 +0000",
-    "link": "https://www.ign.com/articles/this-new-zelda-t-shirt-at-walmart-actually-slaps",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.34,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "John Carpenter and William Shatner Trade Messages After Horror Director Called Star Trek Actor a 'Piece of S**t'",
-    "source": "IGN",
-    "summary": "John Carpenter and William Shatner appear to have buried the hatchet after an unpleasant convention interaction resulted in the horror filmmaker calling the Star Trek actor a \"piece of s**t.\"",
-    "date": "Sun, 29 Nov 2026 03:28:52 +0000",
-    "link": "https://www.ign.com/articles/john-carpenter-and-william-shatner-trade-messages-after-horror-director-called-star-trek-actor-a-piece-of-st",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.65,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "Walmart Has Big Black Friday Discounts on Christmas Inflatables Featuring Star Wars' Chewbacca and More Fan-Favorite Characters",
-    "source": "IGN",
-    "summary": "Featuring Star Wars, Disney and other cute characters to chillax in your front yard.",
-    "date": "Sun, 29 Nov 2026 03:12:35 +0000",
-    "link": "https://www.ign.com/articles/walmart-black-friday-christmas-inflatable-deals",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.14,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 5,
-    "title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
-    "source": "Eurogamer",
-    "summary": "A YouTuber being sued by MindsEye developer Build a Rocket Boy (BARB) says he is likely to lose his home, even if he wins the case. Read more...",
-    "date": "Sun, 29 Nov 2026 11:43:10 +0000",
-    "link": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.22,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 6,
-    "title": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
-    "source": "Eurogamer",
-    "summary": "Hello Games has confirmed that its procedurally generated space sim, No Man's Sky, is getting a major visual upgrade on PS5 as it swaps its existing upscaling for Sony's new Quick Spectral Super Resolution (QSSR) tech. Read more...",
-    "date": "Sat, 28 Nov 2026 18:02:30 +0000",
-    "link": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.25,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "Call of Duty movie will \"probably\" feature Captain Price",
-    "source": "Eurogamer",
-    "summary": "Captain Price will \"probably\" pop up in the upcoming Call of Duty film. Read more...",
-    "date": "Sat, 28 Nov 2026 16:33:40 +0000",
-    "link": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.5,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason",
-    "source": "Eurogamer",
-    "summary": "Warning: spoilers for GTA 6 follow. Read more",
-    "date": "Sat, 28 Nov 2026 13:05:00 +0000",
-    "link": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.35,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 9,
-    "title": "GTA 6 Caused An Underrated Carly Rae Jepsen Song To Blow Up On The Charts",
-    "source": "Polygon",
-    "summary": "Run Away With Me is getting a new wave of fans after being featured in GTA 6",
-    "date": "Sun, 29 Nov 2026 14:53:25 GMT",
-    "link": "https://www.polygon.com/gta-6-carly-rae-jepsen-song-popularity/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.14,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "27 Years Later, 'Buffy the Vampire Slayer's Most Heated Moment Is Still Debated By Fans",
-    "source": "Polygon",
-    "summary": "From a forehead kiss in “Enemies” to their peaceful resolution in season 7, Faith was the only one who truly understood Buffy.",
-    "date": "Sun, 29 Nov 2026 14:00:17 GMT",
-    "link": "https://www.polygon.com/buffy-the-vampire-slayer-buffy-and-faith/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.19,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 11,
-    "title": "5 Switch 2 Games Releasing in December 2026 You Cannot Miss",
+    "title": "One of the Greatest Historical Epics Ever Made Is Leaving Netflix",
     "source": "Polygon",
-    "summary": "From Xenoblade Chronicles to Professor Layton and Monster Hunter, here are Nintendo Switch 2's must-have December games",
-    "date": "Sun, 29 Nov 2026 13:00:18 GMT",
-    "link": "https://www.polygon.com/new-nintendo-switch-2-games-december-2026/",
+    "summary": "Ridley Scott's 2000 epic Gladiator, atrring Russell Crowe, is leaving Netflix on Dec. 21",
+    "date": "Sun, 29 Nov 2026 21:00:17 GMT",
+    "link": "https://www.polygon.com/gladiator-ridley-scott-leaving-netflix/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.37,
+      "badge": "success"
     },
     "tags": [
-      "Nintendo"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 12,
-    "title": "One of Critical Role's Best Characters Was Inspired by the Show's Wildest Christmas Episode",
+    "title": "Immortal Universe Is Made for Vampire: The Masquerade Players who Live for Drama",
     "source": "Polygon",
-    "summary": "Critical Role's most beloved Christmas one-shot would eventually inspire one of Travis Willingham's greatest characters.",
-    "date": "Sun, 29 Nov 2026 12:00:18 GMT",
-    "link": "https://www.polygon.com/critical-role-chetney-origins-christmas-special-travis-willingham/",
+    "summary": "“You are the protagonists in this Anne Rice story.”",
+    "date": "Sun, 29 Nov 2026 19:00:18 GMT",
+    "link": "https://www.polygon.com/interview-with-the-vampire-ttrpg-interview/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.53,
+      "score": 0.14,
       "badge": "success"
     },
     "tags": [
@@ -216,15 +214,15 @@
   },
   {
     "id": 13,
-    "title": "John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You don't want to throw it away.'",
+    "title": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before",
     "source": "PC Gamer",
-    "summary": "\"It does have a design that is different from other games.\"",
-    "date": "Sun, 29 Nov 2026 13:43:47 +0000",
-    "link": "https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away/",
+    "summary": "Is it realism or is it hard mode?",
+    "date": "Sun, 29 Nov 2026 23:16:08 +0000",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.28,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.1,
+      "badge": "info"
     },
     "tags": [
       "Gaming",
@@ -234,33 +232,32 @@
   },
   {
     "id": 14,
-    "title": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature",
+    "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
     "source": "PC Gamer",
-    "summary": "Tar Trek will transport players to the sequel's inky depths.",
-    "date": "Sun, 29 Nov 2026 12:40:06 +0000",
-    "link": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
+    "summary": "Forget Jason and Lucia, it's Arthur and Charles' time now.",
+    "date": "Sun, 29 Nov 2026 19:46:57 +0000",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.11,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.1,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Steam"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 15,
-    "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
+    "title": "Queen's Domain's one-of-a-kind soundtrack came from a first-time composer",
     "source": "PC Gamer",
-    "summary": "\"We made three versions for all item interactions\".",
-    "date": "Sun, 29 Nov 2026 10:49:23 +0000",
-    "link": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
+    "summary": "Nailed it in one.",
+    "date": "Sun, 29 Nov 2026 17:54:50 +0000",
+    "link": "https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.11,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
       "Gaming",
@@ -270,19 +267,18 @@
   },
   {
     "id": 16,
-    "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+    "title": "Prokop Jirsa, lead designer on Kingdom Come: Deliverance 2, talks us through the games on his PC and reveals the MMO that had a surprising influence on Warhorse's RPG: 'I really hate filler content with a passion'.",
     "source": "PC Gamer",
-    "summary": "Make sense?",
-    "date": "Sun, 29 Nov 2026 03:38:38 +0000",
-    "link": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+    "summary": "\"I just feel that games are long enough nowadays.\"",
+    "date": "Sun, 29 Nov 2026 17:00:00 +0000",
+    "link": "https://www.pcgamer.com/gaming-industry/prokop-jirsa-lead-designer-on-kingdom-come-deliverance-2-talks-us-through-the-games-on-his-pc-and-reveals-the-mmo-that-had-a-surprising-influence-on-warhorses-rpg-i-really-hate-filler-content-with-a-passion/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.21,
-      "badge": "danger"
+      "label": "Neutral / Informative",
+      "score": -0.04,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "RPG"
     ],
     "read_time": "1 min read"
   },
