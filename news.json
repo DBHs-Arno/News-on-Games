@@ -1,15 +1,15 @@
 [
   {
     "id": 1,
-    "title": "Wireless gaming fans can grab the HyperX - Cloud III at its lowest Best Buy price ever — $85 off for Black Friday",
+    "title": "Save $100 Off the Apple MacBook Neo Laptop for Black Friday, Drops Back Down to Pre-Price Hike MSRP",
     "source": "IGN",
-    "summary": "Save $85 on the HyperX Cloud III S Wireless Gaming Headset at Best Buy this Cyber Monday, with up to 200 hours of battery life and a record-low price after Black Friday.",
-    "date": "Sun, 29 Nov 2026 22:20:00 +0000",
-    "link": "https://www.ign.com/articles/hyperx-cloud-iii-wireless-gaming-headset-black-friday-deal",
+    "summary": "",
+    "date": "Mon, 30 Nov 2026 02:20:00 +0000",
+    "link": "https://www.ign.com/articles/apple-macbook-neo-laptop-deal-black-friday-2026",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.42,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.11,
+      "badge": "danger"
     },
     "tags": [
       "Gaming",
@@ -19,48 +19,50 @@
   },
   {
     "id": 2,
-    "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
+    "title": "Every Current Model Apple Watch Has Dropped to New Price Lows for Black Friday",
     "source": "IGN",
-    "summary": "Worth it for Grand Theft Auto 6.",
-    "date": "Sun, 29 Nov 2026 22:05:00 +0000",
-    "link": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
+    "summary": "Starts at just $179 for a brand new watch.",
+    "date": "Mon, 30 Nov 2026 02:10:00 +0000",
+    "link": "https://www.ign.com/articles/best-apple-watch-deals-black-friday-sale-2026",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.21,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.03,
+      "badge": "info"
     },
     "tags": [
-      "PlayStation"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "This Nintendo Switch 2 Gaming Pillow Is Designed to Help With \"Arm Tingles\" From Prolonged Handheld Gaming",
+    "title": "The 2025 65\" LG Evo C5 4K OLED TV Gets Slashed to its Lowest Price Ever for Black Friday",
     "source": "IGN",
-    "summary": "Give your arms a rest.",
-    "date": "Sun, 29 Nov 2026 22:02:51 +0000",
-    "link": "https://www.ign.com/articles/nintendo-switch-2-gaming-pillow-deal-cyber-monday-2026",
+    "summary": "Saving the best Black Friday OLED TV deal for after Black Friday.",
+    "date": "Mon, 30 Nov 2026 02:10:00 +0000",
+    "link": "https://www.ign.com/articles/lg-evo-c5-4k-oled-tv-deal-black-friday-sale-2026",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.13,
+      "badge": "success"
     },
     "tags": [
-      "Nintendo"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "The Best Cyber Monday TV Deals Include Several That We Never Saw During Black Friday",
+    "title": "Save on Some of the Best Drones and Action Cameras During DJI's 2026 Cyber Monday Sale",
     "source": "IGN",
-    "summary": "Best prices of the year on LG and Samsung OLED TVs",
-    "date": "Sun, 29 Nov 2026 22:00:00 +0000",
-    "link": "https://www.ign.com/articles/best-cyber-monday-tv-deals-2026",
+    "summary": "Featuring Osmo Pocket 3, DJI Flip, and more.",
+    "date": "Mon, 30 Nov 2026 00:16:00 +0000",
+    "link": "https://www.ign.com/articles/save-on-drones-cameras-and-more-during-djis-cyber-monday-sale",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.46,
+      "score": 0.53,
       "badge": "success"
     },
     "tags": [
@@ -143,32 +145,33 @@
   },
   {
     "id": 9,
-    "title": "Chris Pratt and Anya Taylor-Joy's $1B Animated Hit Officially Lands New Streaming Home",
+    "title": "Crunchyroll's Confirms Its Samurai-Action Anime Will Get an Official Format Change for Global Release",
     "source": "Polygon",
-    "summary": "Nintendo and Illumination's The Super Mario Galaxy Movie officially sets its new streaming home, leaving Peacock for Netflix through 2027.",
-    "date": "Sun, 29 Nov 2026 22:58:53 GMT",
-    "link": "https://www.polygon.com/super-mario-galaxy-movie-streaming-netflix-release-date/",
+    "summary": "Sekiro: No Defeat has a new confirmed streaming date on Crunchyroll, where it will be released as an 8-episode anime — not a movie.",
+    "date": "Mon, 30 Nov 2026 04:08:17 GMT",
+    "link": "https://www.polygon.com/sekiro-no-defeat-anime-movie-2027-release-series/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.2,
+      "score": 0.18,
       "badge": "success"
     },
     "tags": [
-      "Nintendo"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 10,
-    "title": "7 Must-Play BioWare Games for People With Real-Life Schedules",
+    "title": "Game of Thrones Star Officially Confirms His Marvel Character's Fate in the MCU",
     "source": "Polygon",
-    "summary": "From a robot-dog platformer to Baldur’s Gate, these seven BioWare games fit a long weekend, with game plans for the longer ones.",
-    "date": "Sun, 29 Nov 2026 22:00:18 GMT",
-    "link": "https://www.polygon.com/bioware-games-real-life-schedules/",
+    "summary": "Kit Harington's Black Knight isn't returning to the MCU any time soon, the actor says, shooting down rumors of a Midnight Sons Marvel movie.",
+    "date": "Mon, 30 Nov 2026 03:38:17 GMT",
+    "link": "https://www.polygon.com/marvel-eternals-kit-harrington-black-knight-blade-mcu/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.02,
-      "badge": "info"
+      "label": "Critical / Mixed",
+      "score": -0.24,
+      "badge": "danger"
     },
     "tags": [
       "Gaming",
@@ -178,14 +181,14 @@
   },
   {
     "id": 11,
-    "title": "One of the Greatest Historical Epics Ever Made Is Leaving Netflix",
+    "title": "31 Years Later, Brad Pitt’s Greatest Crime Thriller Is Free to Stream",
     "source": "Polygon",
-    "summary": "Ridley Scott's 2000 epic Gladiator, atrring Russell Crowe, is leaving Netflix on Dec. 21",
-    "date": "Sun, 29 Nov 2026 21:00:17 GMT",
-    "link": "https://www.polygon.com/gladiator-ridley-scott-leaving-netflix/",
+    "summary": "David Fincher's noir detective thriller Seven is free to stream on Pluto TV, starring Brad Pitt and Morgan Freeman",
+    "date": "Mon, 30 Nov 2026 03:00:27 GMT",
+    "link": "https://www.polygon.com/david-fincher-seven-free-to-stream/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.37,
+      "score": 0.45,
       "badge": "success"
     },
     "tags": [
@@ -196,11 +199,47 @@
   },
   {
     "id": 12,
-    "title": "Immortal Universe Is Made for Vampire: The Masquerade Players who Live for Drama",
+    "title": "37 Years Later, Bart Simpson’s Best Quote is Still an Undeniable Fan Favorite",
     "source": "Polygon",
-    "summary": "“You are the protagonists in this Anne Rice story.”",
-    "date": "Sun, 29 Nov 2026 19:00:18 GMT",
-    "link": "https://www.polygon.com/interview-with-the-vampire-ttrpg-interview/",
+    "summary": "Bart Simpson from The Simpsons has many catchphrases, but what’s his best quote from the show?",
+    "date": "Mon, 30 Nov 2026 01:00:17 GMT",
+    "link": "https://www.polygon.com/bart-simpson-best-quote-the-simpsons/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.6,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'",
+    "source": "PC Gamer",
+    "summary": "\"Here's the experience we want, do we feel we're getting it?\"",
+    "date": "Mon, 30 Nov 2026 01:23:19 +0000",
+    "link": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.15,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'",
+    "source": "PC Gamer",
+    "summary": "But the internet told me Todd Howard said, \"Make New Vegas 2 or we shoot this dog.\"",
+    "date": "Mon, 30 Nov 2026 00:23:33 +0000",
+    "link": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.14,
@@ -213,7 +252,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 13,
+    "id": 15,
     "title": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before",
     "source": "PC Gamer",
     "summary": "Is it realism or is it hard mode?",
@@ -231,7 +270,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
+    "id": 16,
     "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
     "source": "PC Gamer",
     "summary": "Forget Jason and Lucia, it's Arthur and Charles' time now.",
@@ -244,41 +283,6 @@
     },
     "tags": [
       "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "Queen's Domain's one-of-a-kind soundtrack came from a first-time composer",
-    "source": "PC Gamer",
-    "summary": "Nailed it in one.",
-    "date": "Sun, 29 Nov 2026 17:54:50 +0000",
-    "link": "https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "Prokop Jirsa, lead designer on Kingdom Come: Deliverance 2, talks us through the games on his PC and reveals the MMO that had a surprising influence on Warhorse's RPG: 'I really hate filler content with a passion'.",
-    "source": "PC Gamer",
-    "summary": "\"I just feel that games are long enough nowadays.\"",
-    "date": "Sun, 29 Nov 2026 17:00:00 +0000",
-    "link": "https://www.pcgamer.com/gaming-industry/prokop-jirsa-lead-designer-on-kingdom-come-deliverance-2-talks-us-through-the-games-on-his-pc-and-reveals-the-mmo-that-had-a-surprising-influence-on-warhorses-rpg-i-really-hate-filler-content-with-a-passion/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.04,
-      "badge": "info"
-    },
-    "tags": [
-      "RPG"
     ],
     "read_time": "1 min read"
   },
