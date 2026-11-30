@@ -1,320 +1,87 @@
 [
   {
     "id": 1,
-    "title": "Save $100 Off the Apple MacBook Neo Laptop for Black Friday, Drops Back Down to Pre-Price Hike MSRP",
+    "title": "A Baldur's Gate 3 Fan Is Adding a Bunch of New Romance Content",
     "source": "IGN",
-    "summary": "",
-    "date": "Mon, 30 Nov 2026 02:20:00 +0000",
-    "link": "https://www.ign.com/articles/apple-macbook-neo-laptop-deal-black-friday-2026",
+    "summary": "A Baldur's Gate 3 player had added the ability to cuddle up to your romance partner, and there's more content to come.",
+    "date": "Mon, 30 Nov 2026 16:25:04 +0000",
+    "link": "https://www.ign.com/articles/a-baldurs-gate-3-fan-is-adding-a-bunch-of-new-romance-content",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.11,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.32,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "Every Current Model Apple Watch Has Dropped to New Price Lows for Black Friday",
+    "title": "Better Than Black Friday: Save $400 off the Bose Smart Ultra Soundbar With Dolby Atmos for Cyber Monday",
     "source": "IGN",
-    "summary": "Starts at just $179 for a brand new watch.",
-    "date": "Mon, 30 Nov 2026 02:10:00 +0000",
-    "link": "https://www.ign.com/articles/best-apple-watch-deals-black-friday-sale-2026",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.03,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "The 2025 65\" LG Evo C5 4K OLED TV Gets Slashed to its Lowest Price Ever for Black Friday",
-    "source": "IGN",
-    "summary": "Saving the best Black Friday OLED TV deal for after Black Friday.",
-    "date": "Mon, 30 Nov 2026 02:10:00 +0000",
-    "link": "https://www.ign.com/articles/lg-evo-c5-4k-oled-tv-deal-black-friday-sale-2026",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.13,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "Save on Some of the Best Drones and Action Cameras During DJI's 2026 Cyber Monday Sale",
-    "source": "IGN",
-    "summary": "Featuring Osmo Pocket 3, DJI Flip, and more.",
-    "date": "Mon, 30 Nov 2026 00:16:00 +0000",
-    "link": "https://www.ign.com/articles/save-on-drones-cameras-and-more-during-djis-cyber-monday-sale",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.53,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 5,
-    "title": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\"",
-    "source": "Eurogamer",
-    "summary": "A new job listing suggests Supermassive Games has another psychological horror adventure in the works. Read more...",
-    "date": "Sun, 29 Nov 2026 16:44:40 +0000",
-    "link": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.16,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 6,
-    "title": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP",
-    "source": "Eurogamer",
-    "summary": "RuneScape developer Jagex has confirmed a data breach that exposed players' email addresses and may also have exposed hashed passwords and authenticator information, and is advising everyone to change their login details. Read more...",
-    "date": "Sun, 29 Nov 2026 16:17:10 +0000",
-    "link": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.45,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "Ubisoft has buried $500,000 of treasure in the Caribbean for a real-life Assassin's Creed Black Flag Resynced hunt",
-    "source": "Eurogamer",
-    "summary": "Ubisoft has buried a real treasure chest worth $500,000 somewhere in the Caribbean, and Assassin's Creed fans are being challenged to find it. Read more...",
-    "date": "Sun, 29 Nov 2026 15:51:50 +0000",
-    "link": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.21,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
-    "source": "Eurogamer",
-    "summary": "Footage that appears to show Orca, a cancelled open-world Star Wars game from EA, has surfaced online. Read more...",
-    "date": "Sun, 29 Nov 2026 15:32:00 +0000",
-    "link": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.1,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 9,
-    "title": "Crunchyroll's Confirms Its Samurai-Action Anime Will Get an Official Format Change for Global Release",
-    "source": "Polygon",
-    "summary": "Sekiro: No Defeat has a new confirmed streaming date on Crunchyroll, where it will be released as an 8-episode anime — not a movie.",
-    "date": "Mon, 30 Nov 2026 04:08:17 GMT",
-    "link": "https://www.polygon.com/sekiro-no-defeat-anime-movie-2027-release-series/",
+    "summary": "Lowest price ever.",
+    "date": "Mon, 30 Nov 2026 16:20:00 +0000",
+    "link": "https://www.ign.com/articles/bose-smart-ultra-dolby-atmos-soundbar-deal-cyber-monday-sale-2026",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.18,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 10,
-    "title": "Game of Thrones Star Officially Confirms His Marvel Character's Fate in the MCU",
-    "source": "Polygon",
-    "summary": "Kit Harington's Black Knight isn't returning to the MCU any time soon, the actor says, shooting down rumors of a Midnight Sons Marvel movie.",
-    "date": "Mon, 30 Nov 2026 03:38:17 GMT",
-    "link": "https://www.polygon.com/marvel-eternals-kit-harrington-black-knight-blade-mcu/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.24,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "31 Years Later, Brad Pitt’s Greatest Crime Thriller Is Free to Stream",
-    "source": "Polygon",
-    "summary": "David Fincher's noir detective thriller Seven is free to stream on Pluto TV, starring Brad Pitt and Morgan Freeman",
-    "date": "Mon, 30 Nov 2026 03:00:27 GMT",
-    "link": "https://www.polygon.com/david-fincher-seven-free-to-stream/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.45,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "37 Years Later, Bart Simpson’s Best Quote is Still an Undeniable Fan Favorite",
-    "source": "Polygon",
-    "summary": "Bart Simpson from The Simpsons has many catchphrases, but what’s his best quote from the show?",
-    "date": "Mon, 30 Nov 2026 01:00:17 GMT",
-    "link": "https://www.polygon.com/bart-simpson-best-quote-the-simpsons/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.6,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'",
-    "source": "PC Gamer",
-    "summary": "\"Here's the experience we want, do we feel we're getting it?\"",
-    "date": "Mon, 30 Nov 2026 01:23:19 +0000",
-    "link": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.15,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'",
-    "source": "PC Gamer",
-    "summary": "But the internet told me Todd Howard said, \"Make New Vegas 2 or we shoot this dog.\"",
-    "date": "Mon, 30 Nov 2026 00:23:33 +0000",
-    "link": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.14,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before",
-    "source": "PC Gamer",
-    "summary": "Is it realism or is it hard mode?",
-    "date": "Sun, 29 Nov 2026 23:16:08 +0000",
-    "link": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
+    "id": 3,
+    "title": "After Stealing the Show in GTA 6, Fans Revisit Lucia Actor's Original Performance in GTA Online's Casino",
+    "source": "IGN",
+    "summary": "Players are going back to GTA Online now they’re finishing up with GTA 6. At least until Rockstar blesses us with the new version of GTA Online, that is. And while bathing in Los Santos nostalgia, they’re making trips to visit Lucia in another universe.",
+    "date": "Mon, 30 Nov 2026 16:03:29 +0000",
+    "link": "https://www.ign.com/articles/players-revisit-lucia-actor-gta-online-casino",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.1,
+      "score": 0.05,
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 16,
-    "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
-    "source": "PC Gamer",
-    "summary": "Forget Jason and Lucia, it's Arthur and Charles' time now.",
-    "date": "Sun, 29 Nov 2026 19:46:57 +0000",
-    "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
+    "id": 4,
+    "title": "Warhammer 40,000: Dawn of War 4 Review So Far",
+    "source": "IGN",
+    "summary": "Dawn of War IV returns the franchise to its gritty real-time strategy roots and makes an incredibly strong impression out of the gate.",
+    "date": "Mon, 30 Nov 2026 16:00:00 +0000",
+    "link": "https://www.ign.com/articles/warhammer-40000-dawn-of-war-4-review",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.1,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.18,
+      "badge": "success"
     },
     "tags": [
-      "Steam"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 17,
-    "title": "Hollow Knight: Silksong’s First Expansion Details Coming Friday, Here’s How To Watch",
-    "source": "GameSpot",
-    "summary": "Hollow Knight: Silksong was such a highly anticipated sequel that it became a meme, so naturally, as soon as it was released, Hollow Knight fans started looking forward to the next big event: the promised Sea of Sorrow expansion. Team Cherry has now announced a special presentation to unveil more de...",
-    "date": "Wed, 25 Nov 2026 15:27:27 +0000",
-    "link": "https://www.gamespot.com/articles/hollow-knight-silksongs-first-expansion-details-coming-friday-heres-how-to-watch/",
+    "id": 5,
+    "title": "Bethesda boss insists \"Nobody's forcing anybody to build anything they don't want to build\" following mass layoffs and reported Avowed 2 shelving",
+    "source": "Eurogamer",
+    "summary": "Following mass layoffs and significant restructuring across Xbox studios - which saw Obsidian Entertainment become part of Bethesda amid reports its Avowed sequel had been shelved in favour of a new Fallout game - Jill Braff, president of Bethesda parent company ZeniMax Media, has insisted, \"Nobody'...",
+    "date": "Mon, 30 Nov 2026 18:24:50 +0000",
+    "link": "https://www.eurogamer.net/bethesda-president-nobodys-forcing-anybody-obsidian-avowed-fallout",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.1,
+      "score": 0.02,
       "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 18,
-    "title": "Xbox Game Pass Kicks Off December With Horror, Cozy Adventures, And More",
-    "source": "GameSpot",
-    "summary": "One last month of 2026 brings two more waves of Xbox Game Pass titles to close out the year. Subscribers can once again look forward to some new arrivals in the Xbox Game Pass library, ranging from gruesome co-op action to wholesome adventures featuring helpful mice on a mission. These announcements...",
-    "date": "Fri, 27 Nov 2026 10:58:44 +0000",
-    "link": "https://www.gamespot.com/articles/xbox-game-pass-kicks-off-december-with-horror-cozy-adventures-and-more/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.12,
-      "badge": "danger"
     },
     "tags": [
       "Xbox"
@@ -322,38 +89,270 @@
     "read_time": "1 min read"
   },
   {
-    "id": 19,
-    "title": "Rockstar Games Has A GTA 6 Hit On Its Hands, But Its Union Vote Is A Loss",
-    "source": "GameSpot",
-    "summary": "Roughly 75% of Rockstar Games staff in the UK have voted against a formal recognition agreement with the Independent Workers' Union of Great Britain (IWGB). The news came in the wake of GTA 6's record-breaking launch, and had the IWGB been recognized, Rockstar Games management would have been legall...",
-    "date": "Thu, 26 Nov 2026 17:05:21 +0000",
-    "link": "https://www.gamespot.com/articles/rockstar-games-has-a-gta-6-hit-on-its-hands-but-its-union-vote-is-a-loss/",
+    "id": 6,
+    "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
+    "source": "Eurogamer",
+    "summary": "Embark Studios' famously PvPvE extraction shooter Arc Raiders is adding a permanent PvE map condition next month, after the vast majority of surveyed players asked for a less aggressive way to play the game. Read more...",
+    "date": "Mon, 30 Nov 2026 17:59:30 +0000",
+    "link": "https://www.eurogamer.net/arc-raiders-pve-returns-permanent-map",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "Citizen Sleeper creator exploring comics and maybe an animated show, and offers update on tabletop role-playing game",
+    "source": "Eurogamer",
+    "summary": "Beloved indie sci-fi series Citizen Sleeper may become a comic and even, potentially, an animated series, creator Gareth Damian Martin has said. Speaking during an interview with Eurogamer for new game Signet City, they shared some significant updates about the in-development Citizen Sleeper tableto...",
+    "date": "Mon, 30 Nov 2026 17:02:10 +0000",
+    "link": "https://www.eurogamer.net/citizen-sleeper-animated-show-comic-ttrpg",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.08,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
+    "title": "Stranger Than Heaven boss says the game's controversial fighting controls are \"common sense\", despite how unusual they are",
+    "source": "Eurogamer",
+    "summary": "Stranger Than Heaven, the next game from Yakuza and Like a Dragon developer RGG Studio, has a particularly unusual control set-up for its brawling - here, individual limbs are mapped to a controller's shoulder buttons - and executive director Masayoshi Yokoyama has explained why. Read more...",
+    "date": "Mon, 30 Nov 2026 14:53:20 +0000",
+    "link": "https://www.eurogamer.net/stranger-than-heaven-unusual-controls-rgg-studio-explantion",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.04,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 9,
+    "title": "Mass Effect Fans Officially Launch Effort to Save BioWare’s Legacy",
+    "source": "Polygon",
+    "summary": "Fans restored BioWare’s official developer blog after Electronic Arts took the site down.",
+    "date": "Mon, 30 Nov 2026 17:57:37 GMT",
+    "link": "https://www.polygon.com/mass-effect-bioware-blog-website-shutdown-fan-archive/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.16,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "The Game Awards Announces Official Fan-Voted 2026 GOTY Nominees",
+    "source": "Polygon",
+    "summary": "The Game Awards has revealed all 30 nominees for the first round of fan-voted Players’ Voice GOTY",
+    "date": "Mon, 30 Nov 2026 17:06:57 GMT",
+    "link": "https://www.polygon.com/game-awards-2026-goty-players-voice-nominees-round-1-announced/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.19,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "First Official Star Wars Starfighter Trailer Finally Shows Where Star Wars Goes Next",
+    "source": "Polygon",
+    "summary": "Lucasfilm and Disney have finally unveiled the official 'Starfighter' trailer, offering a glimpse of what’s next for Star Wars.",
+    "date": "Mon, 30 Nov 2026 17:04:05 GMT",
+    "link": "https://www.polygon.com/star-wars-starfighter-official-trailer/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.05,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "It’s the End of an Era for Fallout and Elder Scrolls Publisher Zenimax",
+    "source": "Polygon",
+    "summary": "Fallout and Elder Scrolls publisher ZeniMax officially changes name to Bethesda Softworks under Xbox ownership",
+    "date": "Mon, 30 Nov 2026 16:33:19 GMT",
+    "link": "https://www.polygon.com/zenimax-bethesda-softworks-name-change-fallout-elder-scrolls/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "Xbox"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "Exclusive deal: Score a 5% discount on CCL gaming PCs, including systems with the RTX 5070, RTX 5080, and Ryzen 9800X3D",
+    "source": "PC Gamer",
+    "summary": "Gaming PCs from budget £650 picks to absolute gaming beasts await with our exclusive discount code",
+    "date": "Mon, 30 Nov 2026 18:07:07 +0000",
+    "link": "https://www.pcgamer.com/hardware/gaming-pcs/exclusive-deal-score-a-5-discount-on-ccl-gaming-pcs-including-systems-with-the-rtx-5070-rtx-5080-and-ryzen-9800x3d/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.23,
+      "score": 0.2,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "I've spent hours wearing these earbuds each day for the last 2 years, and you can grab them for $50 off for Cyber Monday",
+    "source": "PC Gamer",
+    "summary": "Banish Bluetooth delay with a 2.4 GHz toggle.",
+    "date": "Mon, 30 Nov 2026 17:59:35 +0000",
+    "link": "https://www.pcgamer.com/hardware/earbuds-headphones/ive-spent-hours-wearing-these-earbuds-each-day-for-the-last-2-years-and-you-can-grab-them-for-usd50-off-for-cyber-monday/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.05,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "PvE is finally coming back to Arc Raiders, but Embark still tries to manage expectations: 'We probably won't get everything right the first time'",
+    "source": "PC Gamer",
+    "summary": "You know what? I'll take it.",
+    "date": "Mon, 30 Nov 2026 17:14:20 +0000",
+    "link": "https://www.pcgamer.com/games/third-person-shooter/pve-is-finally-coming-back-to-arc-raiders-but-embark-still-tries-to-manage-expectations-we-probably-wont-get-everything-right-the-first-time/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.09,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 16,
+    "title": "Deus Ex: Invisible War's Xbox-y levels almost kicked its best part out of the game",
+    "source": "PC Gamer",
+    "summary": "Don't talk to me till I've had my Queequeg's.",
+    "date": "Mon, 30 Nov 2026 17:06:49 +0000",
+    "link": "https://www.pcgamer.com/games/action/deus-ex-invisible-wars-xbox-y-levels-almost-kicked-its-best-part-out-of-the-game/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.3,
+      "badge": "success"
+    },
+    "tags": [
+      "Xbox"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 17,
+    "title": "Ubisoft Has Hidden $500,000’s Worth Of Treasure Somewhere In The Caribbean",
+    "source": "GameSpot",
+    "summary": "Ubisoft is challenging every pirate out there to solve puzzles and locate a chest buried in the Caribbean that's worth $500,000 in a treasure hunt inspired by Assassin's Creed: Black Flag Resynced.\nIn partnership with the Paris-based treasure hunt company Unsolved Hunts, the French publisher has unv...",
+    "date": "Mon, 30 Nov 2026 17:22:20 +0000",
+    "link": "https://www.gamespot.com/articles/ubisoft-has-hidden-500000s-worth-of-treasure-somewhere-in-the-caribbean/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.13,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 18,
+    "title": "RuneScape Dev Urges Players To Change Passwords After Holiday Data Breach",
+    "source": "GameSpot",
+    "summary": "While everyone was full of turkey after the Thanksgiving holiday, developer Jagex was working to contain a data breach that exposed the emails and (potentially) passwords of RuneScape players. \nOn November 28, Jagex confirmed that the login servers for both RuneScape and Old School RuneScape went of...",
+    "date": "Mon, 30 Nov 2026 16:08:03 +0000",
+    "link": "https://www.gamespot.com/articles/runescape-dev-urges-players-to-change-passwords-after-holiday-data-breach/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.21,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 19,
+    "title": "GTA 6’s New Patch May Have Killed An Xbox 60fps Trick",
+    "source": "GameSpot",
+    "summary": "Grand Theft Auto 6 runs smoothly most of the time, but like any game with so many moving parts, it does have a few issues. This week’s new GTA 6 01.003.000 update takes aim at them, but the bad news is that it also addresses some of the fun exploits that players had discovered, including how to glit...",
+    "date": "Mon, 30 Nov 2026 14:16:53 +0000",
+    "link": "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.06,
+      "badge": "info"
+    },
+    "tags": [
+      "Xbox",
+      "Patch"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 20,
-    "title": "Help Out Some Bumbling Penguins With This Week’s Epic Games Store Freebie",
+    "title": "GTA 6 Has Just Achieved Something Else No Other Video Game Has Ever Done",
     "source": "GameSpot",
-    "summary": "The Epic Games Store continues to give away a free game each week, and this week's offering is another nice find at a price that can't be beat. Every Thursday at 8 AM PT / 11 AM ET, Epic offers at least one free PC game (and sometimes even as many as two or three). All you need to do to claim the fr...",
-    "date": "Thu, 18 Jun 2026 15:01:00 +0000",
-    "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+    "summary": "Grand Theft Auto 6 has been breaking records since it launched earlier this month, and now the game can add a coveted world first to its list of accolades. The official GTA 6 soundtrack isn't just the first video game album to break into the Billboard 200 top 20; it's also the first video game sound...",
+    "date": "Mon, 30 Nov 2026 12:07:47 +0000",
+    "link": "https://www.gamespot.com/articles/gta-6-has-just-achieved-something-else-no-other-video-game-has-ever-done/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.11,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.05,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   }
