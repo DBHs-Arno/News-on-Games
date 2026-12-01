@@ -1,87 +1,86 @@
 [
   {
     "id": 1,
-    "title": "A Baldur's Gate 3 Fan Is Adding a Bunch of New Romance Content",
+    "title": "Less Than 24 Hours After Rockstar Patched Out GTA 6's First-Person Glitch, Players Have Discovered a New One",
     "source": "IGN",
-    "summary": "A Baldur's Gate 3 player had added the ability to cuddle up to your romance partner, and there's more content to come.",
-    "date": "Mon, 30 Nov 2026 16:25:04 +0000",
-    "link": "https://www.ign.com/articles/a-baldurs-gate-3-fan-is-adding-a-bunch-of-new-romance-content",
+    "summary": "GTA 6 players have discovered a new first-person glitch just hours after Rockstar patched out the original one.",
+    "date": "Tue, 1 Dec 2026 12:22:02 +0000",
+    "link": "https://www.ign.com/articles/gta-6-new-first-person-glitch-post-patch",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.32,
+      "score": 0.12,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "Better Than Black Friday: Save $400 off the Bose Smart Ultra Soundbar With Dolby Atmos for Cyber Monday",
+    "title": "Dragon Age: The Veilguard Protagonist Rook Was Supposed To Lead a New Trilogy, and the First Game Would Have Actually Been About Solas",
     "source": "IGN",
-    "summary": "Lowest price ever.",
-    "date": "Mon, 30 Nov 2026 16:20:00 +0000",
-    "link": "https://www.ign.com/articles/bose-smart-ultra-dolby-atmos-soundbar-deal-cyber-monday-sale-2026",
+    "summary": "Dragon Age: The Veilguard's player character, Rook, was originally envisioned as the lead of a new trilogy, according to former BioWare executive producer Mark Darrah.",
+    "date": "Tue, 1 Dec 2026 12:03:43 +0000",
+    "link": "https://www.ign.com/articles/dragon-age-the-veilguard-trilogy-rook",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.18,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "After Stealing the Show in GTA 6, Fans Revisit Lucia Actor's Original Performance in GTA Online's Casino",
+    "title": "GTA 6 Xbox Player Grinds 150 Hours Since Launch to Claim World First Mythic Achievement for 100% Completion",
     "source": "IGN",
-    "summary": "Players are going back to GTA Online now they’re finishing up with GTA 6. At least until Rockstar blesses us with the new version of GTA Online, that is. And while bathing in Los Santos nostalgia, they’re making trips to visit Lucia in another universe.",
-    "date": "Mon, 30 Nov 2026 16:03:29 +0000",
-    "link": "https://www.ign.com/articles/players-revisit-lucia-actor-gta-online-casino",
+    "summary": "It might have only been released on November 19, but people are already 100% completing GTA 6.",
+    "date": "Tue, 1 Dec 2026 11:51:34 +0000",
+    "link": "https://www.ign.com/articles/100-percent-completed-gta-6-on-xbox",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.05,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.12,
+      "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Xbox"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "Warhammer 40,000: Dawn of War 4 Review So Far",
+    "title": "Pokémon TCG: 30th Celebration & Destined Rivals ETBs Are Still At Market Price in Walmart’s Cyber Monday Sale",
     "source": "IGN",
-    "summary": "Dawn of War IV returns the franchise to its gritty real-time strategy roots and makes an incredibly strong impression out of the gate.",
-    "date": "Mon, 30 Nov 2026 16:00:00 +0000",
-    "link": "https://www.ign.com/articles/warhammer-40000-dawn-of-war-4-review",
+    "summary": "Check out Walmart’s best Pokémon TCG Cyber Monday deals, with huge savings on 30th Celebration, Destined Rivals, Prismatic Evolutions, and Delta Reign.",
+    "date": "Tue, 1 Dec 2026 10:30:00 +0000",
+    "link": "https://www.ign.com/articles/pokemon-tcg-walmart-cyber-monday-deals",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.18,
+      "score": 0.7,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 5,
-    "title": "Bethesda boss insists \"Nobody's forcing anybody to build anything they don't want to build\" following mass layoffs and reported Avowed 2 shelving",
+    "title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
     "source": "Eurogamer",
-    "summary": "Following mass layoffs and significant restructuring across Xbox studios - which saw Obsidian Entertainment become part of Bethesda amid reports its Avowed sequel had been shelved in favour of a new Fallout game - Jill Braff, president of Bethesda parent company ZeniMax Media, has insisted, \"Nobody'...",
-    "date": "Mon, 30 Nov 2026 18:24:50 +0000",
-    "link": "https://www.eurogamer.net/bethesda-president-nobodys-forcing-anybody-obsidian-avowed-fallout",
+    "summary": "Everyone knows Grand Theft Auto 6 sold incredibly well at launch - it shifted over 32.5m copies by Rockstar's count - but beyond the money and sales, it reportedly also managed a different sort of record as players dropped everything to focus on the highly anticipated game. Read more...",
+    "date": "Tue, 01 Dec 2026 13:37:20 +0000",
+    "link": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.02,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.28,
+      "badge": "success"
     },
     "tags": [
       "Xbox"
@@ -90,269 +89,269 @@
   },
   {
     "id": 6,
-    "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
+    "title": "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history",
     "source": "Eurogamer",
-    "summary": "Embark Studios' famously PvPvE extraction shooter Arc Raiders is adding a permanent PvE map condition next month, after the vast majority of surveyed players asked for a less aggressive way to play the game. Read more...",
-    "date": "Mon, 30 Nov 2026 17:59:30 +0000",
-    "link": "https://www.eurogamer.net/arc-raiders-pve-returns-permanent-map",
+    "summary": "While Warhammer 40,000: Dawn of War 4 doesn't get its general release until 3rd December, players who opted for its more expensive Commander Edition are already playing the real-time strategy game. And there are enough of them that this latest instalment has already set a new record for the Dawn of ...",
+    "date": "Tue, 01 Dec 2026 11:56:50 +0000",
+    "link": "https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.1,
+      "badge": "info"
+    },
+    "tags": [
+      "Steam"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop",
+    "source": "Eurogamer",
+    "summary": "Valve has announced that Steam Next Fest's upcoming February 2027 edition has been cancelled. Next Fests are events where game developers release demos to promote their upcoming games and solicit player feedback. Read more...",
+    "date": "Tue, 01 Dec 2026 09:04:20 +0000",
+    "link": "https://www.eurogamer.net/steam-next-fest-february-2027-cancelled",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.04,
+      "badge": "info"
+    },
+    "tags": [
+      "Steam",
+      "AI"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
+    "title": "World of Warcraft boss is now in charge of Blizzard's legacy games, including Starcraft and Diablo: \"I'm assembling a team\"",
+    "source": "Eurogamer",
+    "summary": "Some behind-the-scenes reshuffling will affect World of Warcraft's internal leadership. Long-time game director Ion Hazzikostas is WoW's new executive producer, taking over for Holly Longdale, who's now in charge of \"assembling a team\" dedicated to Blizzard's legacy games. Read more...",
+    "date": "Mon, 30 Nov 2026 22:37:10 +0000",
+    "link": "https://www.eurogamer.net/world-of-warcraft-boss-blizzard-legacy-games-starcraft-diablo",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.07,
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "Citizen Sleeper creator exploring comics and maybe an animated show, and offers update on tabletop role-playing game",
-    "source": "Eurogamer",
-    "summary": "Beloved indie sci-fi series Citizen Sleeper may become a comic and even, potentially, an animated series, creator Gareth Damian Martin has said. Speaking during an interview with Eurogamer for new game Signet City, they shared some significant updates about the in-development Citizen Sleeper tableto...",
-    "date": "Mon, 30 Nov 2026 17:02:10 +0000",
-    "link": "https://www.eurogamer.net/citizen-sleeper-animated-show-comic-ttrpg",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.08,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "Stranger Than Heaven boss says the game's controversial fighting controls are \"common sense\", despite how unusual they are",
-    "source": "Eurogamer",
-    "summary": "Stranger Than Heaven, the next game from Yakuza and Like a Dragon developer RGG Studio, has a particularly unusual control set-up for its brawling - here, individual limbs are mapped to a controller's shoulder buttons - and executive director Masayoshi Yokoyama has explained why. Read more...",
-    "date": "Mon, 30 Nov 2026 14:53:20 +0000",
-    "link": "https://www.eurogamer.net/stranger-than-heaven-unusual-controls-rgg-studio-explantion",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.04,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
-    "title": "Mass Effect Fans Officially Launch Effort to Save BioWare’s Legacy",
+    "title": "Pirates of the Caribbean Meets Tarantino in Shaq's First-Ever Comic Epic",
     "source": "Polygon",
-    "summary": "Fans restored BioWare’s official developer blog after Electronic Arts took the site down.",
-    "date": "Mon, 30 Nov 2026 17:57:37 GMT",
-    "link": "https://www.polygon.com/mass-effect-bioware-blog-website-shutdown-fan-archive/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.16,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "The Game Awards Announces Official Fan-Voted 2026 GOTY Nominees",
-    "source": "Polygon",
-    "summary": "The Game Awards has revealed all 30 nominees for the first round of fan-voted Players’ Voice GOTY",
-    "date": "Mon, 30 Nov 2026 17:06:57 GMT",
-    "link": "https://www.polygon.com/game-awards-2026-goty-players-voice-nominees-round-1-announced/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.19,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "First Official Star Wars Starfighter Trailer Finally Shows Where Star Wars Goes Next",
-    "source": "Polygon",
-    "summary": "Lucasfilm and Disney have finally unveiled the official 'Starfighter' trailer, offering a glimpse of what’s next for Star Wars.",
-    "date": "Mon, 30 Nov 2026 17:04:05 GMT",
-    "link": "https://www.polygon.com/star-wars-starfighter-official-trailer/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.05,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "It’s the End of an Era for Fallout and Elder Scrolls Publisher Zenimax",
-    "source": "Polygon",
-    "summary": "Fallout and Elder Scrolls publisher ZeniMax officially changes name to Bethesda Softworks under Xbox ownership",
-    "date": "Mon, 30 Nov 2026 16:33:19 GMT",
-    "link": "https://www.polygon.com/zenimax-bethesda-softworks-name-change-fallout-elder-scrolls/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Xbox"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "Exclusive deal: Score a 5% discount on CCL gaming PCs, including systems with the RTX 5070, RTX 5080, and Ryzen 9800X3D",
-    "source": "PC Gamer",
-    "summary": "Gaming PCs from budget £650 picks to absolute gaming beasts await with our exclusive discount code",
-    "date": "Mon, 30 Nov 2026 18:07:07 +0000",
-    "link": "https://www.pcgamer.com/hardware/gaming-pcs/exclusive-deal-score-a-5-discount-on-ccl-gaming-pcs-including-systems-with-the-rtx-5070-rtx-5080-and-ryzen-9800x3d/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.2,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "I've spent hours wearing these earbuds each day for the last 2 years, and you can grab them for $50 off for Cyber Monday",
-    "source": "PC Gamer",
-    "summary": "Banish Bluetooth delay with a 2.4 GHz toggle.",
-    "date": "Mon, 30 Nov 2026 17:59:35 +0000",
-    "link": "https://www.pcgamer.com/hardware/earbuds-headphones/ive-spent-hours-wearing-these-earbuds-each-day-for-the-last-2-years-and-you-can-grab-them-for-usd50-off-for-cyber-monday/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.05,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "PvE is finally coming back to Arc Raiders, but Embark still tries to manage expectations: 'We probably won't get everything right the first time'",
-    "source": "PC Gamer",
-    "summary": "You know what? I'll take it.",
-    "date": "Mon, 30 Nov 2026 17:14:20 +0000",
-    "link": "https://www.pcgamer.com/games/third-person-shooter/pve-is-finally-coming-back-to-arc-raiders-but-embark-still-tries-to-manage-expectations-we-probably-wont-get-everything-right-the-first-time/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.09,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "Deus Ex: Invisible War's Xbox-y levels almost kicked its best part out of the game",
-    "source": "PC Gamer",
-    "summary": "Don't talk to me till I've had my Queequeg's.",
-    "date": "Mon, 30 Nov 2026 17:06:49 +0000",
-    "link": "https://www.pcgamer.com/games/action/deus-ex-invisible-wars-xbox-y-levels-almost-kicked-its-best-part-out-of-the-game/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.3,
-      "badge": "success"
-    },
-    "tags": [
-      "Xbox"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 17,
-    "title": "Ubisoft Has Hidden $500,000’s Worth Of Treasure Somewhere In The Caribbean",
-    "source": "GameSpot",
-    "summary": "Ubisoft is challenging every pirate out there to solve puzzles and locate a chest buried in the Caribbean that's worth $500,000 in a treasure hunt inspired by Assassin's Creed: Black Flag Resynced.\nIn partnership with the Paris-based treasure hunt company Unsolved Hunts, the French publisher has unv...",
-    "date": "Mon, 30 Nov 2026 17:22:20 +0000",
-    "link": "https://www.gamespot.com/articles/ubisoft-has-hidden-500000s-worth-of-treasure-somewhere-in-the-caribbean/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.13,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 18,
-    "title": "RuneScape Dev Urges Players To Change Passwords After Holiday Data Breach",
-    "source": "GameSpot",
-    "summary": "While everyone was full of turkey after the Thanksgiving holiday, developer Jagex was working to contain a data breach that exposed the emails and (potentially) passwords of RuneScape players. \nOn November 28, Jagex confirmed that the login servers for both RuneScape and Old School RuneScape went of...",
-    "date": "Mon, 30 Nov 2026 16:08:03 +0000",
-    "link": "https://www.gamespot.com/articles/runescape-dev-urges-players-to-change-passwords-after-holiday-data-breach/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.21,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 19,
-    "title": "GTA 6’s New Patch May Have Killed An Xbox 60fps Trick",
-    "source": "GameSpot",
-    "summary": "Grand Theft Auto 6 runs smoothly most of the time, but like any game with so many moving parts, it does have a few issues. This week’s new GTA 6 01.003.000 update takes aim at them, but the bad news is that it also addresses some of the fun exploits that players had discovered, including how to glit...",
-    "date": "Mon, 30 Nov 2026 14:16:53 +0000",
-    "link": "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/",
+    "summary": "Check out pages from The Legend of Black Caesar",
+    "date": "Tue, 01 Dec 2026 14:01:19 GMT",
+    "link": "https://www.polygon.com/shaq-archie-comics-legend-of-black-caesar-preview/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.06,
       "badge": "info"
     },
     "tags": [
-      "Xbox",
-      "Patch"
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "Legendary Doctor Who Episode Officially Returns After Fan Backlash",
+    "source": "Polygon",
+    "summary": "After a brief time away, The Eleventh Doctor's best episode 'The God Complex' returns.",
+    "date": "Tue, 01 Dec 2026 13:41:29 GMT",
+    "link": "https://www.polygon.com/doctor-who-lost-episode-the-god-complex/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.42,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "Professor Layton Officially Heads to Japan in Newly Announced Game",
+    "source": "Polygon",
+    "summary": "Level-5 wants to focus on Japanese culture for its next entry in the Professor Layton series.",
+    "date": "Tue, 01 Dec 2026 13:13:17 GMT",
+    "link": "https://www.polygon.com/professor-layton-princess-kaguya-tsukiyomi-level-5-announces-title-in-japan/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.01,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "Critical Role Fans Officially Think They Know Who Travis Willingham Is Playing in Campaign 4",
+    "source": "Polygon",
+    "summary": "In an interview with Polygon, Aabria Iyengar let slip that some eagle-eyed fans know exactly who Travis's new Critical Role character is.",
+    "date": "Tue, 01 Dec 2026 13:00:18 GMT",
+    "link": "https://www.polygon.com/critical-role-travis-willingham-new-character/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.1,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "Manor Lords developer reveals that he doesn't use AI voice actors because there's a better option, and 'it turned out really well'",
+    "source": "PC Gamer",
+    "summary": "Where there's a will, and a voice recorder app, there's a way.",
+    "date": "Tue, 01 Dec 2026 13:52:14 +0000",
+    "link": "https://www.pcgamer.com/games/city-builder/manor-lords-developer-reveals-that-he-doesnt-use-ai-voice-actors-because-theres-a-better-option-and-it-turned-out-really-well/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.35,
+      "badge": "success"
+    },
+    "tags": [
+      "AI"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "QR codes on some Xerox printers redirect to a porn site, Xerox understandably switching them out",
+    "source": "PC Gamer",
+    "summary": "Thoughts and prayers to those who tried to access support for Xerox printers on their work accounts.",
+    "date": "Tue, 01 Dec 2026 12:28:09 +0000",
+    "link": "https://www.pcgamer.com/hardware/qr-codes-on-some-xerox-printers-redirect-to-a-porn-site-xerox-understandably-switching-them-out/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "Former WoW lead who pulled the MMO out of its dark age now in charge of 'a dedicated team' for Blizzard's legacy games",
+    "source": "PC Gamer",
+    "summary": "Holly Longdale took over as executive producer for World of Warcraft in 2022.",
+    "date": "Tue, 01 Dec 2026 11:38:11 +0000",
+    "link": "https://www.pcgamer.com/games/world-of-warcraft/former-wow-lead-who-pulled-the-mmo-out-of-its-dark-age-now-in-charge-of-a-dedicated-team-for-blizzards-legacy-games/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.02,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 16,
+    "title": "Next-gen GeForce cards flicker into view – leaker suggests plans are afoot for RTX Rubin",
+    "source": "PC Gamer",
+    "summary": "It's not much, but it's all we've got.",
+    "date": "Tue, 01 Dec 2026 11:11:26 +0000",
+    "link": "https://www.pcgamer.com/hardware/graphics-cards/next-gen-geforce-cards-flicker-into-view-leaker-suggests-plans-are-afoot-for-rtx-rubin/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.1,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 17,
+    "title": "Hideo Kojima Thinks OD Could Scare The Crap Out Of You, Literally",
+    "source": "GameSpot",
+    "summary": "Hideo Kojima is no stranger to the world of horror--big thanks to PT for spiking heart rates across the world--and with his upcoming project OD, the veteran game designer is pretty confident players might wet and crap their pants. The game is so terrifying that Kojima has even considered equipping p...",
+    "date": "Tue, 01 Dec 2026 13:31:23 +0000",
+    "link": "https://www.gamespot.com/articles/hideo-kojima-thinks-od-could-scare-the-crap-out-of-you-literally/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.26,
+      "badge": "danger"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 18,
+    "title": "Phantom Blade Zero’s Next Chapter Is Already In The Works",
+    "source": "GameSpot",
+    "summary": "Phantom Blade Zero had its work cut out for it when it launched in a packed October, but S-Game's action-heavy title proved a big commercial and critical hit. Unsurprisingly, the studio is working on new Phantom Blade Zero content, though it hasn't specified what form that will take.\n\"Phantom Blade ...",
+    "date": "Tue, 01 Dec 2026 10:42:52 +0000",
+    "link": "https://www.gamespot.com/articles/phantom-blade-zero-next-chapter-is-already-in-the-works/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.03,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 19,
+    "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
+    "source": "GameSpot",
+    "summary": "It's implied whenever you play a Grand Theft Auto game that you shouldn't try this at home, but one Washington DC-area man appeared to take things too far.\nA report from Fox 5 DC (via Kotaku) describes a man named Dutch Arlington Dowdell, 21, who allegedly went on a crime spree on Thanksgiving morni...",
+    "date": "Mon, 30 Nov 2026 22:17:01 +0000",
+    "link": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.02,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 20,
-    "title": "GTA 6 Has Just Achieved Something Else No Other Video Game Has Ever Done",
+    "title": "Remedy Says A Quantum Break Sequel Is Up To Microsoft, And We Totally Deserve It",
     "source": "GameSpot",
-    "summary": "Grand Theft Auto 6 has been breaking records since it launched earlier this month, and now the game can add a coveted world first to its list of accolades. The official GTA 6 soundtrack isn't just the first video game album to break into the Billboard 200 top 20; it's also the first video game sound...",
-    "date": "Mon, 30 Nov 2026 12:07:47 +0000",
-    "link": "https://www.gamespot.com/articles/gta-6-has-just-achieved-something-else-no-other-video-game-has-ever-done/",
+    "summary": "Developer Remedy Entertainment may be locked in on the Control universe, but don't forget that the narrative-shooter studio also developed the media-blending cover shooter Quantum Break--which could get a sequel if Microsoft ever decided on it.\nA random Remedy Entertainment fan took to X on November...",
+    "date": "Mon, 30 Nov 2026 21:52:07 +0000",
+    "link": "https://www.gamespot.com/articles/remedy-says-a-quantum-break-sequel-is-up-to-microsoft-and-we-totally-deserve-it/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.05,
-      "badge": "info"
+      "label": "Critical / Mixed",
+      "score": -0.13,
+      "badge": "danger"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   }
