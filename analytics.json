@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 14:02 UTC",
+  "last_updated": "2026-12-02 14:51 UTC",
   "total_articles": 20,
   "sources_breakdown": {
     "IGN": 4,
@@ -9,8 +9,8 @@
     "GameSpot": 4
   },
   "sentiment_distribution": {
-    "Positive / Hype": 6,
-    "Neutral / Informative": 12,
+    "Positive / Hype": 8,
+    "Neutral / Informative": 10,
     "Critical / Mixed": 2
   }
 }
