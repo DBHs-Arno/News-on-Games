@@ -1,32 +1,33 @@
 [
   {
     "id": 1,
-    "title": "Rayman Legends Retold Review",
+    "title": "Rockstar Hinted At GTA 6's Big Early Game Twist Without Any Of Us Realizing",
     "source": "IGN",
-    "summary": "A stunning remake that embellishes an already brilliant game.",
-    "date": "Wed, 2 Dec 2026 12:05:00 +0000",
-    "link": "https://www.ign.com/articles/rayman-legends-retold-review",
+    "summary": "GTA 6 pre-release screenshots of Lucia included a major clue that fans missed at the time.",
+    "date": "Thu, 3 Dec 2026 13:13:09 +0000",
+    "link": "https://www.ign.com/articles/rockstar-hinted-at-gta-6s-big-early-game-twist-without-any-of-us-realizing",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.33,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.06,
+      "badge": "info"
     },
     "tags": [
-      "Remake"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "The Man With the Bag Review",
+    "title": "November 1963 Review",
     "source": "IGN",
-    "summary": "Review: Alan Ritchson is winning as the bad dad in need of rad dad redemption, and Arnold Schwarzenegger's Santa is an earnest swing-and-a-miss, but mostly The Man With the Bag is a bunch of funny people with comedic muzzles on.",
-    "date": "Wed, 2 Dec 2026 08:01:00 +0000",
-    "link": "https://www.ign.com/articles/the-man-with-the-bag-review-arnold-schwarzenegger",
+    "summary": "Director Roland Joffé takes on the JFK assassination with November 1963, a by-the-numbers crime thriller that never resonates as much as it should despite boasting a solid ensemble cast that includes John Travolta and Robert Carlyle.",
+    "date": "Thu, 3 Dec 2026 13:00:00 +0000",
+    "link": "https://www.ign.com/articles/november-1963-movie-review",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.14,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.1,
+      "badge": "info"
     },
     "tags": [
       "News",
@@ -36,15 +37,15 @@
   },
   {
     "id": 3,
-    "title": "GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them",
+    "title": "GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal",
     "source": "IGN",
-    "summary": "GTA 6 players can't buy clear glasses from stores, so they're sharing the best random NPCs you can rob to get theirs.",
-    "date": "Wed, 2 Dec 2026 08:00:00 +0000",
-    "link": "https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses",
+    "summary": "A fresh report has revealed why Rockstar staff voted against a recognition agreement with the IWGB Game Workers Union.",
+    "date": "Thu, 3 Dec 2026 11:42:12 +0000",
+    "link": "https://www.ign.com/articles/gta-6-rockstar-unionizing-why-vote-failed",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.36,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.05,
+      "badge": "info"
     },
     "tags": [
       "News",
@@ -54,15 +55,15 @@
   },
   {
     "id": 4,
-    "title": "Invincible VS Has a Hilariously Messed Up Parody of Gwen Stacy's Spider-Man Death Scene",
+    "title": "New Call of Duty: Modern Warfare 4 Map is Just a Single Hallway of Quick-Scope Death",
     "source": "IGN",
-    "summary": "New footage of Agent Spider in Invincible VS has revealed a horrific and hilarious parody of Gwen Stacy's death scene from the Spider-Man comics.",
-    "date": "Tue, 1 Dec 2026 23:37:15 +0000",
-    "link": "https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
+    "summary": "Modern Warfare 4 gets two of the smallest maps in Call of Duty history this week, both of which make Nuketown look roomy.",
+    "date": "Thu, 3 Dec 2026 11:10:07 +0000",
+    "link": "https://www.ign.com/articles/new-call-of-duty-map-is-single-hallway",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.03,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.12,
+      "badge": "success"
     },
     "tags": [
       "News",
@@ -72,51 +73,15 @@
   },
   {
     "id": 5,
-    "title": "The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse",
+    "title": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game",
     "source": "Eurogamer",
-    "summary": "The number of games disclosing generative-AI use on Steam continues to rise. According to new analysis, of the 11,127 games released in November, 230 of which had gen-AI disclosures on their Steam store pages. Read more...",
-    "date": "Wed, 02 Dec 2026 13:44:00 +0000",
-    "link": "https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase",
+    "summary": "Following Microsoft's decision to hand the Halo series to Activision after it seemingly all but closed previous developer Halo Studios as part of Xbox CEO Asha Sharma's devastating business \"reset\", it's been announced that a newly acquired group of \"industry veterans\" will create the next Halo game...",
+    "date": "Thu, 03 Dec 2026 18:18:10 +0000",
+    "link": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.18,
-      "badge": "success"
-    },
-    "tags": [
-      "AI",
-      "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 6,
-    "title": "GTA 6 seems to be hinting at holiday-themed content, as players spot Thanksgiving-themed radio ad",
-    "source": "Eurogamer",
-    "summary": "Something unusual is happening in Grand Theft Auto 6. Either Rockstar has secretly added some new things to the game - perhaps in some of the recently released  patches - or the developer has intentionally hidden time-specific events that are only now starting to unlock. Read more...",
-    "date": "Wed, 02 Dec 2026 11:38:30 +0000",
-    "link": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.04,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "Xbox reportedly decides on buyer for Dishonored studio Arkane, and Marvel's Blade game will go ahead",
-    "source": "Eurogamer",
-    "summary": "Microsoft's Xbox division is apparently close to finalising a sell-off deal for Dishonored and Deathloop studio Arkane Lyon, nearly five months after Arkane entered a consultation period as part of Xbox's wide-ranging restructuring, which saw thousands of people lose their jobs and multiple studios ...",
-    "date": "Wed, 02 Dec 2026 11:35:00 +0000",
-    "link": "https://www.eurogamer.net/arkane-lyon-xbox-microsoft-buyer-deathloop-dishonored-blade",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.06,
-      "badge": "info"
+      "label": "Critical / Mixed",
+      "score": -0.29,
+      "badge": "danger"
     },
     "tags": [
       "Xbox"
@@ -124,136 +89,12 @@
     "read_time": "1 min read"
   },
   {
-    "id": 8,
-    "title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame",
+    "id": 6,
+    "title": "CD Projekt Red seems to confirm a Witcher 4 showing at next week's The Game Awards",
     "source": "Eurogamer",
-    "summary": "Steam's revenue dropped in November 2026 compared to the same period the year before - the first time Valve has ever recorded a loss for the year-to-year window, Alinea Analytics has reported. The virtual storefront had an estimated income of $1.59bn last month, which is 2.7 percent less than the $1...",
-    "date": "Wed, 02 Dec 2026 10:29:50 +0000",
-    "link": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.02,
-      "badge": "info"
-    },
-    "tags": [
-      "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 9,
-    "title": "Rockstar Co-Founder Announces New Satirical Open-World Adventure Game",
-    "source": "Polygon",
-    "summary": "Dan Houser, co-founder of Rockstar Games, just announced a new AAA open-world satirical game packed with unhinged characters.",
-    "date": "Wed, 02 Dec 2026 14:00:18 GMT",
-    "link": "https://www.polygon.com/rockstar-games-dan-houser-new-open-world-game-absurdaverse/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.13,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "Meet the New Critical Role Characters Officially Joining Campaign 4",
-    "source": "Polygon",
-    "summary": "The new Critical Role characters joining Campaign 4 have fans speculating about their roles and relationship to the cast.",
-    "date": "Wed, 02 Dec 2026 11:37:30 GMT",
-    "link": "https://www.polygon.com/critical-role-new-soldiers-table-campaign-4/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.07,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "Dune's Sandworm Comes to Life in Glorious Lego Set",
-    "source": "Polygon",
-    "summary": "The Sandworm of Arrakis is getting its own Lego set, and building it will be the perfect way to keep busy after Dune: Part Three.",
-    "date": "Wed, 02 Dec 2026 11:15:33 GMT",
-    "link": "https://www.polygon.com/dune-sandworm-arrakis-lego-set/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.57,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "Daggerheart's Adventure Anthology Will Push Critical Role's TTRPG to the Next Level",
-    "source": "Polygon",
-    "summary": "Daggerheart's first adventure anthology, supervised by Chris Perkins and Rob Hebert, is coming in Q2 2027.",
-    "date": "Wed, 02 Dec 2026 11:03:13 GMT",
-    "link": "https://www.polygon.com/daggerheart-treasury-of-adventures-release-2027-critical-role/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.08,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "Upcoming OLED gaming monitors look to be cheaper, brighter, and just generally more awesome, so roll on 2027",
-    "source": "PC Gamer",
-    "summary": "I'm digging the new esports panels, myself.",
-    "date": "Wed, 02 Dec 2026 14:31:55 +0000",
-    "link": "https://www.pcgamer.com/hardware/gaming-monitors/upcoming-oled-gaming-monitors-look-to-be-cheaper-brighter-and-just-generally-more-awesome-so-roll-on-2027/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.55,
-      "badge": "success"
-    },
-    "tags": [
-      "Esports"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "Finally some CPU action: Intel drops Core Ultra Series 4 teaser for Nova Lake CPUs – more to come at CES '27",
-    "source": "PC Gamer",
-    "summary": "Dare I say I'm a little excited to see what Intel's been cooking up?",
-    "date": "Wed, 02 Dec 2026 14:07:14 +0000",
-    "link": "https://www.pcgamer.com/hardware/processors/finally-some-cpu-action-intel-drops-core-ultra-series-4-teaser-for-nova-lake-cpus-more-to-come-at-ces-27/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.16,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "Apple Studio Display XDR monitor review",
-    "source": "PC Gamer",
-    "summary": "Apple’s most expensive screen has everything you need... as long as you’re using a Mac.",
-    "date": "Wed, 02 Dec 2026 12:08:46 +0000",
-    "link": "https://www.pcgamer.com/hardware/gaming-monitors/apple-studio-display-xdr-review/",
+    "summary": "It seems as though we're going to get a new look at The Witcher 4 during The Game Awards next week. Read more...",
+    "date": "Thu, 03 Dec 2026 17:13:30 +0000",
+    "link": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": -0.02,
@@ -266,15 +107,15 @@
     "read_time": "1 min read"
   },
   {
-    "id": 16,
-    "title": "Dressmaker is getting a huge update this week—it's so good that it makes me want to finish the game",
-    "source": "PC Gamer",
-    "summary": "That's my weekend plans sorted.",
-    "date": "Wed, 02 Dec 2026 11:54:43 +0000",
-    "link": "https://www.pcgamer.com/games/sim/dressmaker-is-getting-a-huge-update-this-week-its-so-good-that-it-makes-me-want-to-finish-the-game/",
+    "id": 7,
+    "title": "\"Flight, fight, forge\" - EA Motive is going all-in on Tony Stark as it aims to make \"the definitive Iron Man experience\"",
+    "source": "Eurogamer",
+    "summary": "EA has finally given us our first look at Marvel's Iron Man - the Motive-developed game that was first revealed four years ago. After the full reveal trailer was teased yesterday, EA today showed a full three-minute video giving us our first proper look at Tony Stark in action. \n Read more...",
+    "date": "Thu, 03 Dec 2026 16:01:20 +0000",
+    "link": "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.23,
+      "score": 0.1,
       "badge": "success"
     },
     "tags": [
@@ -284,66 +125,231 @@
     "read_time": "1 min read"
   },
   {
-    "id": 17,
-    "title": "Xbox Game Pass Loses These 13 Games In December 2026",
-    "source": "GameSpot",
-    "summary": "With the year drawing to a close, Xbox Game Pass is getting a final batch of games for 2026 later this month, while also cleaning up some space for all those new arrivals. December will see two batches of games depart, the first lot leaving on December 15 and the next batch leaving on December 31. S...",
-    "date": "Wed, 02 Dec 2026 10:09:59 +0000",
-    "link": "https://www.gamespot.com/articles/xbox-game-pass-loses-these-13-games-in-december-2026/",
+    "id": 8,
+    "title": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
+    "source": "Eurogamer",
+    "summary": "One of Grand Theft Auto 6's early big missions takes place at the end of Chapter 3. This is the game's first major heist, requiring a multi-step setup process before you could even attempt it, but one particular detail about the mission has left players confused. Read more...",
+    "date": "Thu, 03 Dec 2026 15:05:00 +0000",
+    "link": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.15,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 9,
+    "title": "The Game Awards 2026: All the Confirmed Game Announcements at This Year’s Show",
+    "source": "Polygon",
+    "summary": "The Game Awards 2026 has already confirmed updates for The Witcher 4 and Disney games",
+    "date": "Thu, 03 Dec 2026 19:07:55 GMT",
+    "link": "https://www.polygon.com/game-awards-2026-confirmed-announcements-reveals-witcher-4/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.08,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "Ryan Gosling's Sci-Fi Epic is Officially Named the Best Movie of 2026",
+    "source": "Polygon",
+    "summary": "Project Hail Mary received three honors from the National Board of Review, including best picture, best directors and best adapted screenplay.",
+    "date": "Thu, 03 Dec 2026 19:06:41 GMT",
+    "link": "https://www.polygon.com/ryan-gosling-project-hail-mary-best-film-2026/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.82,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "All makeup magazine locations for Lucia in GTA 6",
+    "source": "Polygon",
+    "summary": "You can unlock additional makeup styles for Lucia if you scan the right magazines in GTA 6. Here's where to find them.",
+    "date": "Thu, 03 Dec 2026 18:52:15 GMT",
+    "link": "https://www.polygon.com/gta-6-lucia-makeup-magazine-locations-all/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.29,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "GTA 6’s Single Best Mission Is a Ridiculous Ode to the Greatest Fast and Furious Movie",
+    "source": "Polygon",
+    "summary": "Grand Theft Auto 6 is full of great story missions, but the over-the-top Safe Word is a clear highlight.",
+    "date": "Thu, 03 Dec 2026 18:27:55 GMT",
+    "link": "https://www.polygon.com/gta-6-best-mission-safe-word/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.32,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "I just found my favorite car yet in GTA 6, and it's this Cuban Hermes throwback from GTA: Vice City",
+    "source": "PC Gamer",
+    "summary": "It's a real blast from the past.",
+    "date": "Thu, 03 Dec 2026 18:44:34 +0000",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cuban-hermes-throwback-location-gta-vice-city/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.15,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "Geoff Keighley teases a Witcher appearance at The Game Awards",
+    "source": "PC Gamer",
+    "summary": "But which?",
+    "date": "Thu, 03 Dec 2026 18:28:59 +0000",
+    "link": "https://www.pcgamer.com/games/the-witcher/geoff-keighley-teases-a-witcher-appearance-at-the-game-awards/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.4,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "EA gives its first look at Iron Man gameplay, but I'm not exactly feeling superheroic hype",
+    "source": "PC Gamer",
+    "summary": "Motive's armored Avenger game is launching in 2027.",
+    "date": "Thu, 03 Dec 2026 18:01:54 +0000",
+    "link": "https://www.pcgamer.com/games/action/ea-gives-its-first-look-at-iron-man-gameplay-but-im-not-exactly-feeling-superheroic-hype/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": -0.09,
       "badge": "info"
     },
     "tags": [
-      "Xbox"
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 16,
+    "title": "Activision's Halo will be made by newly-acquired Methodical Games, led by Call of Duty and Epic vets",
+    "source": "PC Gamer",
+    "summary": "\"We're excited to work with them to make a Halo game for all the longtime fans and for a new generation of gamers,\" said studio head Frank Gigliotti.",
+    "date": "Thu, 03 Dec 2026 17:05:00 +0000",
+    "link": "https://www.pcgamer.com/games/halo/activisions-halo-will-be-made-by-newly-acquired-methodical-games-led-by-call-of-duty-and-epic-vets/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.05,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 17,
+    "title": "GTA 6’s Motorcycles Have One Terrifyingly Realistic Feature That Riders Will Recognize",
+    "source": "GameSpot",
+    "summary": "We've been in awe of the small details in GTA 6 for weeks now, but if you ride a motorcycle, you're in for a treat when you hop on a pocket rocket. GTA 6 has no shortage of cool bikes--and there's even a series of missions where you pull off heists on scramblers--but it's the small touches that add ...",
+    "date": "Thu, 03 Dec 2026 17:27:09 +0000",
+    "link": "https://www.gamespot.com/articles/gta-6-motorcycles-have-one-terrifyingly-realistic-feature-that-riders-will-recognize/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 18,
-    "title": "Looking For Game Is Picking Up What Steam Next Fest Dropped",
+    "title": "Activision Reveals Who’s Making The Next Halo Game",
     "source": "GameSpot",
-    "summary": "Valve's unexpected and abrupt cancellation of Steam Next Fest has left a significant number of indie developers without an important opportunity to showcase their games. However, various initiatives seeking to plug the hole Next Fest left have started to emerge and, among them, Looking For Game is o...",
-    "date": "Tue, 01 Dec 2026 22:46:52 +0000",
-    "link": "https://www.gamespot.com/articles/looking-for-game-is-picking-up-what-steam-next-fest-dropped/",
+    "summary": "Methodical Games, a studio featuring veterans of franchises like Titanfall, Gears of War, and Destiny, has joined Activision to lead development on the Halo series. \nThe studio was originally founded in 2022. Based in Raleigh, North Carolina, Methodical also includes developers who previously worked...",
+    "date": "Thu, 03 Dec 2026 17:05:00 +0000",
+    "link": "https://www.gamespot.com/articles/activision-reveals-whos-making-the-next-halo-game/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.0,
+      "score": -0.05,
       "badge": "info"
     },
     "tags": [
-      "Steam"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 19,
-    "title": "Xbox Game Pass Kicks Off December With Horror, Cozy Adventures, And More",
+    "title": "Get This Week’s Epic Games Store Freebie Right Meow For Some Bookshop Fun",
     "source": "GameSpot",
-    "summary": "One last month of 2026 brings two more waves of Xbox Game Pass titles to close out the year. Subscribers can once again look forward to some new arrivals in the Xbox Game Pass library, ranging from gruesome co-op action to wholesome adventures featuring helpful mice on a mission. These announcements...",
-    "date": "Fri, 27 Nov 2026 10:58:44 +0000",
-    "link": "https://www.gamespot.com/articles/xbox-game-pass-kicks-off-december-with-horror-cozy-adventures-and-more/",
+    "summary": "The Epic Games Store continues to give away a free game each week, and this week's offering is another nice find at a price that can't be beat. Every Thursday at 8 AM PT / 11 AM ET, Epic offers at least one free PC game (and sometimes even as many as two or three). All you need to do to claim the fr...",
+    "date": "Thu, 18 Jun 2026 15:01:00 +0000",
+    "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.12,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.14,
+      "badge": "success"
     },
     "tags": [
-      "Xbox"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 20,
-    "title": "GTA 6 Could Get Bigger Much Faster Than You’d Expect",
+    "title": "Marvel’s Iron Man Takes Flight In First Trailer",
     "source": "GameSpot",
-    "summary": "Grand Theft Auto 6 has an absurdly massive world to explore--around the same playable area as Red Dead Redemption 2, GTA 4, and GTA 5 combined--and it could get even bigger over time. But the biggest surprise isn't just the potential for more GTA 6 in the future, but that new content might arrive mu...",
-    "date": "Tue, 01 Dec 2026 18:01:30 +0000",
-    "link": "https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/",
+    "summary": ":\nAfter being in development for several years, EA's Iron Man game has officially been revealed with a new trailer, as well as confirmation of a 2027 release window and a gameplay showcase on January 20. Check it out below, and for a closer look at the characters, armor, and gameplay, you can also e...",
+    "date": "Wed, 02 Dec 2026 16:11:10 +0000",
+    "link": "https://www.gamespot.com/articles/marvel-iron-man-trailer/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.09,
+      "score": -0.0,
       "badge": "info"
     },
     "tags": [
