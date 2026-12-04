@@ -1,15 +1,15 @@
 [
   {
     "id": 1,
-    "title": "Rockstar Hinted At GTA 6's Big Early Game Twist Without Any Of Us Realizing",
+    "title": "The Home Alone House Is Coming to Disney Dreamlight Valley",
     "source": "IGN",
-    "summary": "GTA 6 pre-release screenshots of Lucia included a major clue that fans missed at the time.",
-    "date": "Thu, 3 Dec 2026 13:13:09 +0000",
-    "link": "https://www.ign.com/articles/rockstar-hinted-at-gta-6s-big-early-game-twist-without-any-of-us-realizing",
+    "summary": "The house from Home Alone will be available in the Disney Dreamlight Valley store very soon.",
+    "date": "Fri, 4 Dec 2026 11:09:55 +0000",
+    "link": "https://www.ign.com/articles/disney-dreamlight-valleys-lilo-stitch-update-home-alone",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.06,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.3,
+      "badge": "success"
     },
     "tags": [
       "News",
@@ -19,15 +19,15 @@
   },
   {
     "id": 2,
-    "title": "November 1963 Review",
+    "title": "From Picking Up Lucia to Becoming Irredeemable, Here Are All the Ways People Are Already Speedrunning GTA 6",
     "source": "IGN",
-    "summary": "Director Roland Joffé takes on the JFK assassination with November 1963, a by-the-numbers crime thriller that never resonates as much as it should despite boasting a solid ensemble cast that includes John Travolta and Robert Carlyle.",
-    "date": "Thu, 3 Dec 2026 13:00:00 +0000",
-    "link": "https://www.ign.com/articles/november-1963-movie-review",
+    "summary": "The leaderboards for GTA 6 speedrunning open later this month. In the meantime, runners are practicing in their own creative categories.",
+    "date": "Fri, 4 Dec 2026 09:06:29 +0000",
+    "link": "https://www.ign.com/articles/gta-6-speedrunning-irredeemable-pick-up-lucia-1-million-dollars",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.1,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.31,
+      "badge": "success"
     },
     "tags": [
       "News",
@@ -37,262 +37,11 @@
   },
   {
     "id": 3,
-    "title": "GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal",
+    "title": "Attack on Titan 3 Review",
     "source": "IGN",
-    "summary": "A fresh report has revealed why Rockstar staff voted against a recognition agreement with the IWGB Game Workers Union.",
-    "date": "Thu, 3 Dec 2026 11:42:12 +0000",
-    "link": "https://www.ign.com/articles/gta-6-rockstar-unionizing-why-vote-failed",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.05,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "New Call of Duty: Modern Warfare 4 Map is Just a Single Hallway of Quick-Scope Death",
-    "source": "IGN",
-    "summary": "Modern Warfare 4 gets two of the smallest maps in Call of Duty history this week, both of which make Nuketown look roomy.",
-    "date": "Thu, 3 Dec 2026 11:10:07 +0000",
-    "link": "https://www.ign.com/articles/new-call-of-duty-map-is-single-hallway",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.12,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 5,
-    "title": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game",
-    "source": "Eurogamer",
-    "summary": "Following Microsoft's decision to hand the Halo series to Activision after it seemingly all but closed previous developer Halo Studios as part of Xbox CEO Asha Sharma's devastating business \"reset\", it's been announced that a newly acquired group of \"industry veterans\" will create the next Halo game...",
-    "date": "Thu, 03 Dec 2026 18:18:10 +0000",
-    "link": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.29,
-      "badge": "danger"
-    },
-    "tags": [
-      "Xbox"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 6,
-    "title": "CD Projekt Red seems to confirm a Witcher 4 showing at next week's The Game Awards",
-    "source": "Eurogamer",
-    "summary": "It seems as though we're going to get a new look at The Witcher 4 during The Game Awards next week. Read more...",
-    "date": "Thu, 03 Dec 2026 17:13:30 +0000",
-    "link": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.02,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "\"Flight, fight, forge\" - EA Motive is going all-in on Tony Stark as it aims to make \"the definitive Iron Man experience\"",
-    "source": "Eurogamer",
-    "summary": "EA has finally given us our first look at Marvel's Iron Man - the Motive-developed game that was first revealed four years ago. After the full reveal trailer was teased yesterday, EA today showed a full three-minute video giving us our first proper look at Tony Stark in action. \n Read more...",
-    "date": "Thu, 03 Dec 2026 16:01:20 +0000",
-    "link": "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.1,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
-    "source": "Eurogamer",
-    "summary": "One of Grand Theft Auto 6's early big missions takes place at the end of Chapter 3. This is the game's first major heist, requiring a multi-step setup process before you could even attempt it, but one particular detail about the mission has left players confused. Read more...",
-    "date": "Thu, 03 Dec 2026 15:05:00 +0000",
-    "link": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.15,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 9,
-    "title": "The Game Awards 2026: All the Confirmed Game Announcements at This Year’s Show",
-    "source": "Polygon",
-    "summary": "The Game Awards 2026 has already confirmed updates for The Witcher 4 and Disney games",
-    "date": "Thu, 03 Dec 2026 19:07:55 GMT",
-    "link": "https://www.polygon.com/game-awards-2026-confirmed-announcements-reveals-witcher-4/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.08,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "Ryan Gosling's Sci-Fi Epic is Officially Named the Best Movie of 2026",
-    "source": "Polygon",
-    "summary": "Project Hail Mary received three honors from the National Board of Review, including best picture, best directors and best adapted screenplay.",
-    "date": "Thu, 03 Dec 2026 19:06:41 GMT",
-    "link": "https://www.polygon.com/ryan-gosling-project-hail-mary-best-film-2026/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.82,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "All makeup magazine locations for Lucia in GTA 6",
-    "source": "Polygon",
-    "summary": "You can unlock additional makeup styles for Lucia if you scan the right magazines in GTA 6. Here's where to find them.",
-    "date": "Thu, 03 Dec 2026 18:52:15 GMT",
-    "link": "https://www.polygon.com/gta-6-lucia-makeup-magazine-locations-all/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.29,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "GTA 6’s Single Best Mission Is a Ridiculous Ode to the Greatest Fast and Furious Movie",
-    "source": "Polygon",
-    "summary": "Grand Theft Auto 6 is full of great story missions, but the over-the-top Safe Word is a clear highlight.",
-    "date": "Thu, 03 Dec 2026 18:27:55 GMT",
-    "link": "https://www.polygon.com/gta-6-best-mission-safe-word/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.32,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "I just found my favorite car yet in GTA 6, and it's this Cuban Hermes throwback from GTA: Vice City",
-    "source": "PC Gamer",
-    "summary": "It's a real blast from the past.",
-    "date": "Thu, 03 Dec 2026 18:44:34 +0000",
-    "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cuban-hermes-throwback-location-gta-vice-city/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.15,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "Geoff Keighley teases a Witcher appearance at The Game Awards",
-    "source": "PC Gamer",
-    "summary": "But which?",
-    "date": "Thu, 03 Dec 2026 18:28:59 +0000",
-    "link": "https://www.pcgamer.com/games/the-witcher/geoff-keighley-teases-a-witcher-appearance-at-the-game-awards/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.4,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "EA gives its first look at Iron Man gameplay, but I'm not exactly feeling superheroic hype",
-    "source": "PC Gamer",
-    "summary": "Motive's armored Avenger game is launching in 2027.",
-    "date": "Thu, 03 Dec 2026 18:01:54 +0000",
-    "link": "https://www.pcgamer.com/games/action/ea-gives-its-first-look-at-iron-man-gameplay-but-im-not-exactly-feeling-superheroic-hype/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.09,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "Activision's Halo will be made by newly-acquired Methodical Games, led by Call of Duty and Epic vets",
-    "source": "PC Gamer",
-    "summary": "\"We're excited to work with them to make a Halo game for all the longtime fans and for a new generation of gamers,\" said studio head Frank Gigliotti.",
-    "date": "Thu, 03 Dec 2026 17:05:00 +0000",
-    "link": "https://www.pcgamer.com/games/halo/activisions-halo-will-be-made-by-newly-acquired-methodical-games-led-by-call-of-duty-and-epic-vets/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.05,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 17,
-    "title": "GTA 6’s Motorcycles Have One Terrifyingly Realistic Feature That Riders Will Recognize",
-    "source": "GameSpot",
-    "summary": "We've been in awe of the small details in GTA 6 for weeks now, but if you ride a motorcycle, you're in for a treat when you hop on a pocket rocket. GTA 6 has no shortage of cool bikes--and there's even a series of missions where you pull off heists on scramblers--but it's the small touches that add ...",
-    "date": "Thu, 03 Dec 2026 17:27:09 +0000",
-    "link": "https://www.gamespot.com/articles/gta-6-motorcycles-have-one-terrifyingly-realistic-feature-that-riders-will-recognize/",
+    "summary": "Acrobatic action and dangerous world mostly make up for an otherwise bumpy expedition.",
+    "date": "Fri, 4 Dec 2026 08:00:00 +0000",
+    "link": "https://www.ign.com/articles/attack-on-titan-3-review",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.0,
@@ -305,15 +54,33 @@
     "read_time": "1 min read"
   },
   {
-    "id": 18,
-    "title": "Activision Reveals Who’s Making The Next Halo Game",
-    "source": "GameSpot",
-    "summary": "Methodical Games, a studio featuring veterans of franchises like Titanfall, Gears of War, and Destiny, has joined Activision to lead development on the Halo series. \nThe studio was originally founded in 2022. Based in Raleigh, North Carolina, Methodical also includes developers who previously worked...",
-    "date": "Thu, 03 Dec 2026 17:05:00 +0000",
-    "link": "https://www.gamespot.com/articles/activision-reveals-whos-making-the-next-halo-game/",
+    "id": 4,
+    "title": "Dispatch Season 2 Confirmed by AdHoc Studio in New Teaser Video",
+    "source": "IGN",
+    "summary": "Developer AdHoc Studio has confirmed that Dispatch Season 2 is officially in development.",
+    "date": "Fri, 4 Dec 2026 07:07:03 +0000",
+    "link": "https://www.ign.com/articles/dispatch-season-2-confirmed-by-adhoc-studio-in-new-teaser-video",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.31,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 5,
+    "title": "UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children",
+    "source": "Eurogamer",
+    "summary": "The campaign against loot boxes is gathering momentum, it seems.  The UK government has just announced the results of independent research into loot boxes - paid-for packs or containers containing randomised items - in games, concluding that the industry \"must strengthen protections\" because the cur...",
+    "date": "Fri, 04 Dec 2026 12:03:50 +0000",
+    "link": "https://www.eurogamer.net/uk-government-loot-boxes-report",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.05,
+      "score": 0.0,
       "badge": "info"
     },
     "tags": [
@@ -323,15 +90,244 @@
     "read_time": "1 min read"
   },
   {
-    "id": 19,
-    "title": "Get This Week’s Epic Games Store Freebie Right Meow For Some Bookshop Fun",
-    "source": "GameSpot",
-    "summary": "The Epic Games Store continues to give away a free game each week, and this week's offering is another nice find at a price that can't be beat. Every Thursday at 8 AM PT / 11 AM ET, Epic offers at least one free PC game (and sometimes even as many as two or three). All you need to do to claim the fr...",
-    "date": "Thu, 18 Jun 2026 15:01:00 +0000",
-    "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+    "id": 6,
+    "title": "Baldur's Gate 3 dev says there are so many choices in its new game, Divinity, it makes the 2023 RPG seem \"linear\" by comparison",
+    "source": "Eurogamer",
+    "summary": "Larian CEO Swen Vincke has given us some tantalising new information about the Baldur's Gate 3 studio's next game, Divinity. In a new mini-documentary first shown during the PC Gaming Show: Most Wanted livestream, Vincke revealed that the studio is doubling down on narrative freedom, suggesting its ...",
+    "date": "Fri, 04 Dec 2026 10:19:20 +0000",
+    "link": "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "RPG"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "Dispatch Season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story",
+    "source": "Eurogamer",
+    "summary": "Dispatch Season 2 has officially been announced. Developer AdHoc confirmed the news last night at the end of a Dispatch anniversary musical concert in Hollywood, Los Angeles. Actor Aaron Paul, who plays lead character Robert Robertson in Dispatch - and will reprise the role in Season 2 -  announced ...",
+    "date": "Fri, 04 Dec 2026 10:14:00 +0000",
+    "link": "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.14,
+      "score": 0.11,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
+    "title": "One of the prettiest and deepest retro RPGs in recent years, Roadwarden, is getting a spiritual sequel",
+    "source": "Eurogamer",
+    "summary": "Roadwarden, one of the best role-playing games we've played in recent years, is getting a spiritual sequel. It's called Roadless and it was announced by developer Moral Anxiety today. Read more...",
+    "date": "Thu, 03 Dec 2026 22:00:00 +0000",
+    "link": "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.21,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 9,
+    "title": "Arnold Schwarzenegger's Action Cult Classic Inspired the Wildest R-Rated Movie of 2026",
+    "source": "Polygon",
+    "summary": "Interviews with director Tommy Wirkola and stars David Harbour, Kristen Bell, and Joe Pantoliano about the mall setting of Violent Night 2",
+    "date": "Fri, 04 Dec 2026 12:00:18 GMT",
+    "link": "https://www.polygon.com/how-jingle-all-the-way-and-dawn-of-the-dead-influenced-violent-night-2/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.18,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "Classic Alien Trilogy Game Officially Returns With a Full Remaster",
+    "source": "Polygon",
+    "summary": "Nightdive Studios is bringing back the cult classic Alien Trilogy with a full remaster with updated graphics and quality-of-life improvements.",
+    "date": "Fri, 04 Dec 2026 10:54:05 GMT",
+    "link": "https://www.polygon.com/alien-trilogy-remaster-nightdive/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.02,
+      "badge": "info"
+    },
+    "tags": [
+      "Graphics"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "HBO's Game of Thrones Spinoff Reportedly Sets Release Date",
+    "source": "Polygon",
+    "summary": "The director of A Knight of the Seven Kingdoms reportedly leaked the show's release date by mistake.",
+    "date": "Fri, 04 Dec 2026 10:42:01 GMT",
+    "link": "https://www.polygon.com/game-of-thrones-a-knight-of-the-seven-kingdoms-season-2-release-date-leaked/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.4,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "Tim Burton's Forgotten 10/10 Fantasy Masterpiece is Officially Streaming on Netflix",
+    "source": "Polygon",
+    "summary": "Perhaps it's underrated because it barely even feels like a Tim Burton movie, but Big Fish is one of the director's best",
+    "date": "Fri, 04 Dec 2026 10:05:17 GMT",
+    "link": "https://www.polygon.com/tim-burton-big-fish-streaming-on-netflix-december-2026/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.35,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "One of Thief's most beloved fan-expansions is all spruced up and ready to go for Nightdive's remaster",
+    "source": "PC Gamer",
+    "summary": "Don't mind if I do.",
+    "date": "Fri, 04 Dec 2026 12:19:34 +0000",
+    "link": "https://www.pcgamer.com/games/sim/one-of-thiefs-most-beloved-fan-expansions-is-all-spruced-up-and-ready-to-go-for-nightdives-remaster/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.47,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "All Genshin Impact 7.3 livestream codes",
+    "source": "PC Gamer",
+    "summary": "Grab the latest Primogems from the special program.",
+    "date": "Fri, 04 Dec 2026 12:08:02 +0000",
+    "link": "https://www.pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.43,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "Google, Microsoft, Anthropic and OpenAI join the NSA in push for even more advanced encryption 'as soon as possible'",
+    "source": "PC Gamer",
+    "summary": "'We're all trying to find the guy who did this,' the AI companies say in perfect unison.",
+    "date": "Fri, 04 Dec 2026 11:26:44 +0000",
+    "link": "https://www.pcgamer.com/software/security/google-microsoft-anthropic-and-openai-join-the-nsa-in-push-for-even-more-advanced-encryption-as-soon-as-possible/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.47,
+      "badge": "success"
+    },
+    "tags": [
+      "AI"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 16,
+    "title": "Resident Evil Requiem producer confirms that 'development is proceeding smoothly' for its upcoming mystery DLC",
+    "source": "PC Gamer",
+    "summary": "What's nine more months?",
+    "date": "Fri, 04 Dec 2026 11:05:20 +0000",
+    "link": "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.03,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 17,
+    "title": "Sony Selling Preorders For Refurbished PS5 Consoles Is Proof We Live In Hell",
+    "source": "GameSpot",
+    "summary": "If you're looking for a PlayStation 5 this holiday season, your best bet might be to preorder a refurbished console directly through Sony. With all new consoles completely sold out, the stock situation is apparently so dire that Sony is now offering preorders on used hardware.\nSince the staggeringly...",
+    "date": "Fri, 04 Dec 2026 12:24:11 +0000",
+    "link": "https://www.gamespot.com/articles/sony-selling-preorders-for-refurbished-ps5-consoles-is-proof-we-live-in-hell/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.25,
+      "badge": "success"
+    },
+    "tags": [
+      "PlayStation"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 18,
+    "title": "With Steam Skipping February’s Next Fest, Here Are The Many Alternatives Popping Up",
+    "source": "GameSpot",
+    "summary": "Indie game developers have been reeling from the cancellation of Valve's February 2027 Steam Next Fest, but plenty of groups are taking the initiative to fill that void.\nGame makers are understandably distraught over the situation, as many of them have planned their marketing and development plans a...",
+    "date": "Thu, 03 Dec 2026 21:52:38 +0000",
+    "link": "https://www.gamespot.com/articles/with-steam-skipping-februarys-next-fest-here-are-the-many-alternatives-popping-up/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.05,
+      "badge": "info"
+    },
+    "tags": [
+      "Steam"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 19,
+    "title": "Mouse: P.I. For Hire DLC Releasing Early 2027",
+    "source": "GameSpot",
+    "summary": "In an un-brie-lievable update, Fumi Games and Playside Studios are releasing DLC for Mouse: P.I. For Hire in February 2027.\nOriginally released in April 2026, Mouse: P.I. made its inky splash with lovingly hand-drawn 1930’s rubber-hose animation, fluid shooter mechanics, and plenty of fittingly chee...",
+    "date": "Thu, 03 Dec 2026 21:48:38 +0000",
+    "link": "https://www.gamespot.com/articles/mouse-p-i-for-hire-invincible-trio-dlc/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.32,
       "badge": "success"
     },
     "tags": [
@@ -342,14 +338,14 @@
   },
   {
     "id": 20,
-    "title": "Marvel’s Iron Man Takes Flight In First Trailer",
+    "title": "GTA 6’s Motorcycles Have One Terrifyingly Realistic Feature That Riders Will Recognize",
     "source": "GameSpot",
-    "summary": ":\nAfter being in development for several years, EA's Iron Man game has officially been revealed with a new trailer, as well as confirmation of a 2027 release window and a gameplay showcase on January 20. Check it out below, and for a closer look at the characters, armor, and gameplay, you can also e...",
-    "date": "Wed, 02 Dec 2026 16:11:10 +0000",
-    "link": "https://www.gamespot.com/articles/marvel-iron-man-trailer/",
+    "summary": "We've been in awe of the small details in GTA 6 for weeks now, but if you ride a motorcycle, you're in for a treat when you hop on a pocket rocket. GTA 6 has no shortage of cool bikes--and there's even a series of missions where you pull off heists on scramblers--but it's the small touches that add ...",
+    "date": "Thu, 03 Dec 2026 17:27:09 +0000",
+    "link": "https://www.gamespot.com/articles/gta-6-motorcycles-have-one-terrifyingly-realistic-feature-that-riders-will-recognize/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.0,
+      "score": 0.0,
       "badge": "info"
     },
     "tags": [
