@@ -1,72 +1,71 @@
 [
   {
     "id": 1,
-    "title": "Ray Gunn, Pride and Prejudice, and 8 More of Our Most Anticipated TV Shows and Movies Streaming in December",
+    "title": "Vought Rising Reveals Early 2027 Release Date With Trailer Teasing America's Early Supe Struggles",
     "source": "IGN",
-    "summary": "From an animated noir adventure to a true crime docudrama and a new Jane Austen adaptation, here are our picks for what to stream this month.",
-    "date": "Sat, 5 Dec 2026 13:00:00 +0000",
-    "link": "https://www.ign.com/articles/ray-gunn-pride-and-prejudice-and-8-more-of-our-most-anticipated-tv-shows-and-movies-streaming-in-december",
+    "summary": "Prime Video's new Vought Rising trailer has teased even more from its return to The Boys universe by revealing a struggling Soldier Boy and an early 2027 release date.",
+    "date": "Sat, 5 Dec 2026 22:30:14 +0000",
+    "link": "https://www.ign.com/articles/vought-rising-reveals-early-2027-release-date-with-trailer-teasing-americas-early-supe-struggles",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.37,
+      "score": 0.19,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "Level 5 Boss Promises to Relax Professor Layton and the New World of Steam Streaming Restrictions Over Time Amid Backlash",
+    "title": "The Best Deals Today: Nintendo Switch 2 Console, Onimusha: Way of the Sword, Metaphor: ReFantazio, and More",
     "source": "IGN",
-    "summary": "Level 5 has come under fire for imposing strict spoiler guidelines on Professor Layton and The New World of Steam. Now, the boss of the company has responded.",
-    "date": "Sat, 5 Dec 2026 00:15:44 +0000",
-    "link": "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash",
+    "summary": "",
+    "date": "Sat, 5 Dec 2026 22:23:04 +0000",
+    "link": "https://www.ign.com/articles/best-deals-for-december-5-2026",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.14,
+      "score": 0.75,
       "badge": "success"
     },
     "tags": [
-      "Steam"
+      "Nintendo"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
+    "title": "Fortnite Breaks World Record After More Than 18 Million Players Tune in to Drake's Out of Time Concert",
     "source": "IGN",
-    "summary": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game.",
-    "date": "Sat, 5 Dec 2026 00:06:34 +0000",
-    "link": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
+    "summary": "Fortnite has broken a world record after an unbelievable 18 million players joined Drake's Out of Time concert.",
+    "date": "Sat, 5 Dec 2026 22:09:40 +0000",
+    "link": "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.37,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.05,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "Spider-Man: Beyond the Spider-Verse Teaser Suggests Brand New Day Post-Credits Scene Was Pointing to Miles Morales All Along",
+    "title": "Fortnite Infinite Everything Announced: Out of Time Reveals, New Map, Patch Notes, and More",
     "source": "IGN",
-    "summary": "A new teaser trailer for Spider-Man: Beyond the Spider-Verse suggests that Spider-Man: Brand New Day's Spidey Tracker post-credits scene was pointing at Miles Morales all along — and has sparked speculation that Miles may end up in the MCU.",
-    "date": "Fri, 4 Dec 2026 22:48:18 +0000",
-    "link": "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along",
+    "summary": "Epic Games has revealed Fortnite Infinite after the Out of Time event marked the beginning of a new era, and we've gathered everything you need to know right here.",
+    "date": "Sat, 5 Dec 2026 20:10:13 +0000",
+    "link": "https://www.ign.com/articles/fortnite-infinite-everything-announced-out-of-time-reveals-new-map-patch-notes-and-more",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.14,
+      "score": 0.21,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Patch"
     ],
     "read_time": "1 min read"
   },
@@ -100,8 +99,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -118,8 +117,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -142,149 +141,168 @@
   },
   {
     "id": 9,
-    "title": "50 Years Later, One of the Greatest Film Franchises of All Time Is Officially on HBO Max",
+    "title": "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'",
     "source": "Polygon",
-    "summary": "The Rocky and Creed films have arrived on HBO Max. Here is a rundown of each film,",
-    "date": "Sat, 05 Dec 2026 15:00:18 GMT",
-    "link": "https://www.polygon.com/rocky-creed-franchise-on-hbo-max/",
+    "summary": "Fortnite Infinite will be significantly shaking things up for players, including major gameplay elements like the Victory Royale.",
+    "date": "Sat, 05 Dec 2026 23:06:46 GMT",
+    "link": "https://www.polygon.com/fortnite-infinite-gameplay-changes-victory-royale/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.5,
+      "score": 0.22,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 10,
-    "title": "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards",
+    "title": "GTA 6’s Soundtrack Falls Short in One Major Way",
     "source": "Polygon",
-    "summary": "Leaks can spoil a trailer's chances of being shown during The Game Awards, according to a new report about Marvel's Iron Man from EA",
-    "date": "Sat, 05 Dec 2026 14:37:32 GMT",
-    "link": "https://www.polygon.com/iron-man-not-in-game-awards/",
+    "summary": "GTA 6 has hundreds of licensed songs, but there is a distinct lack of modern heavy bands and artists.",
+    "date": "Sat, 05 Dec 2026 23:01:18 GMT",
+    "link": "https://www.polygon.com/gta-6-soundtrack-falls-short-one-major-way/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.27,
-      "badge": "danger"
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 11,
-    "title": "The 5 Best GTA 6 Story Missions, Ranked",
+    "title": "The Boys Prequel Vought Rising Officially Sets Early 2027 Release Date",
     "source": "Polygon",
-    "summary": "Grand Theft Auto 6 features 100 thrilling story missions. These are the best of the best.",
-    "date": "Sat, 05 Dec 2026 13:00:19 GMT",
-    "link": "https://www.polygon.com/gta-6-best-missions-ranked/",
+    "summary": "Vought Rising is set to premiere on Prime Video next March",
+    "date": "Sat, 05 Dec 2026 22:42:12 GMT",
+    "link": "https://www.polygon.com/the-boys-spinoff-vought-rising-officially-sets-early-2027-release-date-on-prime-video/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.75,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.05,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 12,
-    "title": "Joey Pants Reveals Why He Originally Turned Down 'Violent Night 2'",
+    "title": "Fortnite Officially Beats All-Time Player Peak with Drake Live Event",
     "source": "Polygon",
-    "summary": "An interview with actor Joe Pantoliano about his role in Violent Night 2, including why he initially turned the movie down.",
-    "date": "Sat, 05 Dec 2026 12:01:18 GMT",
-    "link": "https://www.polygon.com/violent-night-2-joey-pants-interview/",
+    "summary": "Nearly 20 million players tuned into Fortnite today for the final Treasure Hour and Drake event, shattering Epic's previous active player count.",
+    "date": "Sat, 05 Dec 2026 21:54:54 GMT",
+    "link": "https://www.polygon.com/fortnite-all-time-player-peak-chapter-7-finale-drake-event/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.26,
-      "badge": "danger"
+      "label": "Neutral / Informative",
+      "score": 0.01,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 13,
-    "title": "Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'",
+    "title": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'",
     "source": "PC Gamer",
-    "summary": "\"The next question was, well, could we approach them about creating something new?\"",
-    "date": "Sat, 05 Dec 2026 13:53:04 +0000",
-    "link": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
+    "summary": "\"Never had I expected to, one day, contribute to adding new things to my favorite game of all time in an official capacity.\"",
+    "date": "Sat, 05 Dec 2026 21:02:14 +0000",
+    "link": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.33,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.03,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 14,
-    "title": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
+    "title": "Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'",
     "source": "PC Gamer",
-    "summary": "\"My personal taste in writing is very close to how AI sounds.\"",
-    "date": "Sat, 05 Dec 2026 12:39:45 +0000",
-    "link": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+    "summary": "The lightest of touches.",
+    "date": "Sat, 05 Dec 2026 20:46:28 +0000",
+    "link": "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.11,
+      "score": 0.53,
       "badge": "success"
     },
     "tags": [
-      "AI"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 15,
-    "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
+    "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
     "source": "PC Gamer",
-    "summary": "Something called \"Soul\" will supposedly put all of our lives on a new trajectory.",
-    "date": "Sat, 05 Dec 2026 00:41:02 +0000",
-    "link": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
+    "summary": "Unfinished recipe.",
+    "date": "Sat, 05 Dec 2026 18:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.03,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.3,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 16,
-    "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
+    "title": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was",
     "source": "PC Gamer",
-    "summary": "Stephen Gillett is taking over Twitch in January, and some users have concerns about where the company is headed.",
-    "date": "Fri, 04 Dec 2026 23:38:18 +0000",
-    "link": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
+    "summary": "This is like the burning of the Library of Alexandria, to me.",
+    "date": "Sat, 05 Dec 2026 18:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.13,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.04,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 17,
+    "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
+    "source": "GameSpot",
+    "summary": "Several years ago, the GameSpot video team ran a series of Red Dead Redemption 2 Dirty Arty videos with one goal in mind: Turning Arthur Morgan into the grossest, vilest, most low-down piece of human garbage the world has ever seen. Fast-forward a few years, and while times may have changed, the urg...",
+    "date": "Sat, 05 Dec 2026 19:00:00 +0000",
+    "link": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.19,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 18,
     "title": "In GTA 6, The Most Dangerous Crime Is Texting And Driving",
     "source": "GameSpot",
     "summary": "The first few times I took out my cell phone while driving in Grand Theft Auto 6 gave me minor jump scares. As anyone who's played the game knows, bringing up Jason or Lucia's phone screen snaps you to a first-person mode, which initially comes across as a disorienting and incongruous design choice....",
@@ -296,13 +314,13 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 18,
+    "id": 19,
     "title": "Here’s Everything We Know Will Be At The Game Awards This Year (So Far)",
     "source": "GameSpot",
     "summary": "With the holidays comes The Game Awards, the annual awards show/trailer extravaganza hosted by Geoff Keighley. The 2026 edition of TGA is coming December 10, but the social media teaser have already begun to sprout--some by the companies making the games, and some by Keighley himself.\nWe're gatherin...",
@@ -314,13 +332,13 @@
       "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 19,
+    "id": 20,
     "title": "Acclaimed Tabletop Co-Op Card Game Arkham Horror Is Going Digital",
     "source": "GameSpot",
     "summary": "Since its release in 2016, Arkham Horror: The Card Game has brought eldritch horror to board game nights around the world. Today, during the Fantasy Flight panel at PAX Unplugged, Tree Fort Games and publisher Secret Plan revealed Arkham Horror: The Card Game - Digital Edition, a fully digital recre...",
@@ -332,26 +350,8 @@
       "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 20,
-    "title": "Marvel’s Wolverine’s New Permadeath Mode Is A Particularly Cruel Joke",
-    "source": "GameSpot",
-    "summary": "A new update is out for Marvel's Wolverine, and it brings sizable changes to Insomniac's take on the not-so-merry mutant. Overall, players can expect a new suit, Nightmare Trials, combat updates, quality-of-life improvements, and--ironically for a game about an almost-unkillable mutant--a new permad...",
-    "date": "Fri, 04 Dec 2026 16:54:34 +0000",
-    "link": "https://www.gamespot.com/articles/marvel-wolverine-new-permadeath-mode-is-a-particularly-cruel-joke/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.12,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   }
