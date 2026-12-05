@@ -1,265 +1,87 @@
 [
   {
     "id": 1,
-    "title": "The Home Alone House Is Coming to Disney Dreamlight Valley",
+    "title": "Spider-Man: Beyond the Spider-Verse Teaser Suggests Brand New Day Post-Credits Scene Was Pointing to Miles Morales All Along",
     "source": "IGN",
-    "summary": "The house from Home Alone will be available in the Disney Dreamlight Valley store very soon.",
-    "date": "Fri, 4 Dec 2026 11:09:55 +0000",
-    "link": "https://www.ign.com/articles/disney-dreamlight-valleys-lilo-stitch-update-home-alone",
+    "summary": "A new teaser trailer for Spider-Man: Beyond the Spider-Verse suggests that Spider-Man: Brand New Day's Spidey Tracker post-credits scene was pointing at Miles Morales all along — and has sparked speculation that Miles may end up in the MCU.",
+    "date": "Fri, 4 Dec 2026 22:48:18 +0000",
+    "link": "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.3,
+      "score": 0.14,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "From Picking Up Lucia to Becoming Irredeemable, Here Are All the Ways People Are Already Speedrunning GTA 6",
+    "title": "Above the Below Review",
     "source": "IGN",
-    "summary": "The leaderboards for GTA 6 speedrunning open later this month. In the meantime, runners are practicing in their own creative categories.",
-    "date": "Fri, 4 Dec 2026 09:06:29 +0000",
-    "link": "https://www.ign.com/articles/gta-6-speedrunning-irredeemable-pick-up-lucia-1-million-dollars",
+    "summary": "Review: Idris Elba's Above the Below is a kind of odd, kind of boring, but not necessarily bad survival adventure story.",
+    "date": "Fri, 4 Dec 2026 22:47:25 +0000",
+    "link": "https://www.ign.com/articles/above-the-below-review",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.31,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.05,
+      "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "Attack on Titan 3 Review",
+    "title": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
     "source": "IGN",
-    "summary": "Acrobatic action and dangerous world mostly make up for an otherwise bumpy expedition.",
-    "date": "Fri, 4 Dec 2026 08:00:00 +0000",
-    "link": "https://www.ign.com/articles/attack-on-titan-3-review",
+    "summary": "A report from Bloomberg suggests the debut trailer for EA’s Iron Man was originally intended to air at The Game Awards next week but was removed from the event’s programming after a gameplay leak surfaced in August.",
+    "date": "Fri, 4 Dec 2026 21:34:32 +0000",
+    "link": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.0,
+      "score": -0.09,
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "Dispatch Season 2 Confirmed by AdHoc Studio in New Teaser Video",
+    "title": "First Trailer for Spider-Man: Beyond the Spider-Verse Showing in Certain Spider-Man: Brand New Day Screenings",
     "source": "IGN",
-    "summary": "Developer AdHoc Studio has confirmed that Dispatch Season 2 is officially in development.",
-    "date": "Fri, 4 Dec 2026 07:07:03 +0000",
-    "link": "https://www.ign.com/articles/dispatch-season-2-confirmed-by-adhoc-studio-in-new-teaser-video",
+    "summary": "The first official trailer for Spider-Man: Beyond the Spider-Verse is set to show in select theaters and IMAX screenings of Spider-Man: Brand New Day’s theatrical re-release.",
+    "date": "Fri, 4 Dec 2026 21:29:56 +0000",
+    "link": "https://www.ign.com/articles/first-trailer-for-spider-man-beyond-the-spider-verse-showing-in-certain-spider-man-brand-new-day-screenings",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.31,
+      "score": 0.16,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 5,
-    "title": "UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children",
+    "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
     "source": "Eurogamer",
-    "summary": "The campaign against loot boxes is gathering momentum, it seems.  The UK government has just announced the results of independent research into loot boxes - paid-for packs or containers containing randomised items - in games, concluding that the industry \"must strengthen protections\" because the cur...",
-    "date": "Fri, 04 Dec 2026 12:03:50 +0000",
-    "link": "https://www.eurogamer.net/uk-government-loot-boxes-report",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 6,
-    "title": "Baldur's Gate 3 dev says there are so many choices in its new game, Divinity, it makes the 2023 RPG seem \"linear\" by comparison",
-    "source": "Eurogamer",
-    "summary": "Larian CEO Swen Vincke has given us some tantalising new information about the Baldur's Gate 3 studio's next game, Divinity. In a new mini-documentary first shown during the PC Gaming Show: Most Wanted livestream, Vincke revealed that the studio is doubling down on narrative freedom, suggesting its ...",
-    "date": "Fri, 04 Dec 2026 10:19:20 +0000",
-    "link": "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.07,
-      "badge": "info"
-    },
-    "tags": [
-      "RPG"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "Dispatch Season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story",
-    "source": "Eurogamer",
-    "summary": "Dispatch Season 2 has officially been announced. Developer AdHoc confirmed the news last night at the end of a Dispatch anniversary musical concert in Hollywood, Los Angeles. Actor Aaron Paul, who plays lead character Robert Robertson in Dispatch - and will reprise the role in Season 2 -  announced ...",
-    "date": "Fri, 04 Dec 2026 10:14:00 +0000",
-    "link": "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.11,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "One of the prettiest and deepest retro RPGs in recent years, Roadwarden, is getting a spiritual sequel",
-    "source": "Eurogamer",
-    "summary": "Roadwarden, one of the best role-playing games we've played in recent years, is getting a spiritual sequel. It's called Roadless and it was announced by developer Moral Anxiety today. Read more...",
-    "date": "Thu, 03 Dec 2026 22:00:00 +0000",
-    "link": "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.21,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 9,
-    "title": "Arnold Schwarzenegger's Action Cult Classic Inspired the Wildest R-Rated Movie of 2026",
-    "source": "Polygon",
-    "summary": "Interviews with director Tommy Wirkola and stars David Harbour, Kristen Bell, and Joe Pantoliano about the mall setting of Violent Night 2",
-    "date": "Fri, 04 Dec 2026 12:00:18 GMT",
-    "link": "https://www.polygon.com/how-jingle-all-the-way-and-dawn-of-the-dead-influenced-violent-night-2/",
+    "summary": "Crusader Kings 3's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase. Game director Alexander Oltner has now said the scenes in question were handled by him, they're being removed, and the studi...",
+    "date": "Fri, 04 Dec 2026 20:08:50 +0000",
+    "link": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
     "sentiment": {
       "label": "Critical / Mixed",
-      "score": -0.18,
+      "score": -0.15,
       "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "Classic Alien Trilogy Game Officially Returns With a Full Remaster",
-    "source": "Polygon",
-    "summary": "Nightdive Studios is bringing back the cult classic Alien Trilogy with a full remaster with updated graphics and quality-of-life improvements.",
-    "date": "Fri, 04 Dec 2026 10:54:05 GMT",
-    "link": "https://www.polygon.com/alien-trilogy-remaster-nightdive/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.02,
-      "badge": "info"
-    },
-    "tags": [
-      "Graphics"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "HBO's Game of Thrones Spinoff Reportedly Sets Release Date",
-    "source": "Polygon",
-    "summary": "The director of A Knight of the Seven Kingdoms reportedly leaked the show's release date by mistake.",
-    "date": "Fri, 04 Dec 2026 10:42:01 GMT",
-    "link": "https://www.polygon.com/game-of-thrones-a-knight-of-the-seven-kingdoms-season-2-release-date-leaked/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.4,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "Tim Burton's Forgotten 10/10 Fantasy Masterpiece is Officially Streaming on Netflix",
-    "source": "Polygon",
-    "summary": "Perhaps it's underrated because it barely even feels like a Tim Burton movie, but Big Fish is one of the director's best",
-    "date": "Fri, 04 Dec 2026 10:05:17 GMT",
-    "link": "https://www.polygon.com/tim-burton-big-fish-streaming-on-netflix-december-2026/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.35,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "One of Thief's most beloved fan-expansions is all spruced up and ready to go for Nightdive's remaster",
-    "source": "PC Gamer",
-    "summary": "Don't mind if I do.",
-    "date": "Fri, 04 Dec 2026 12:19:34 +0000",
-    "link": "https://www.pcgamer.com/games/sim/one-of-thiefs-most-beloved-fan-expansions-is-all-spruced-up-and-ready-to-go-for-nightdives-remaster/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.47,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "All Genshin Impact 7.3 livestream codes",
-    "source": "PC Gamer",
-    "summary": "Grab the latest Primogems from the special program.",
-    "date": "Fri, 04 Dec 2026 12:08:02 +0000",
-    "link": "https://www.pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.43,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "Google, Microsoft, Anthropic and OpenAI join the NSA in push for even more advanced encryption 'as soon as possible'",
-    "source": "PC Gamer",
-    "summary": "'We're all trying to find the guy who did this,' the AI companies say in perfect unison.",
-    "date": "Fri, 04 Dec 2026 11:26:44 +0000",
-    "link": "https://www.pcgamer.com/software/security/google-microsoft-anthropic-and-openai-join-the-nsa-in-push-for-even-more-advanced-encryption-as-soon-as-possible/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.47,
-      "badge": "success"
     },
     "tags": [
       "AI"
@@ -267,33 +89,51 @@
     "read_time": "1 min read"
   },
   {
-    "id": 16,
-    "title": "Resident Evil Requiem producer confirms that 'development is proceeding smoothly' for its upcoming mystery DLC",
-    "source": "PC Gamer",
-    "summary": "What's nine more months?",
-    "date": "Fri, 04 Dec 2026 11:05:20 +0000",
-    "link": "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
+    "id": 6,
+    "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
+    "source": "Eurogamer",
+    "summary": "GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar to Liberty City for a simple, fleeting side activity. Read more...",
+    "date": "Fri, 04 Dec 2026 19:12:30 +0000",
+    "link": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.03,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.23,
+      "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 17,
-    "title": "Sony Selling Preorders For Refurbished PS5 Consoles Is Proof We Live In Hell",
-    "source": "GameSpot",
-    "summary": "If you're looking for a PlayStation 5 this holiday season, your best bet might be to preorder a refurbished console directly through Sony. With all new consoles completely sold out, the stock situation is apparently so dire that Sony is now offering preorders on used hardware.\nSince the staggeringly...",
-    "date": "Fri, 04 Dec 2026 12:24:11 +0000",
-    "link": "https://www.gamespot.com/articles/sony-selling-preorders-for-refurbished-ps5-consoles-is-proof-we-live-in-hell/",
+    "id": 7,
+    "title": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more",
+    "source": "Eurogamer",
+    "summary": "The lukewarm and often divisive reaction to Marvel's Wolverine hasn't deterred developer Insomniac Games. A new update has now taken a few swipes at the game's combat and introduced several fresh ways to play. Read more...",
+    "date": "Fri, 04 Dec 2026 17:58:20 +0000",
+    "link": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
+    "title": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter",
+    "source": "Eurogamer",
+    "summary": "The biggest drawback of the Lego PlayStation kit released earlier this year is that for all it looks like the real thing, it doesn't play games. But a new invention called BrickStation allows you to change that. Read more...",
+    "date": "Fri, 04 Dec 2026 16:57:40 +0000",
+    "link": "https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.25,
+      "score": 0.17,
       "badge": "success"
     },
     "tags": [
@@ -302,55 +142,218 @@
     "read_time": "1 min read"
   },
   {
-    "id": 18,
-    "title": "With Steam Skipping February’s Next Fest, Here Are The Many Alternatives Popping Up",
-    "source": "GameSpot",
-    "summary": "Indie game developers have been reeling from the cancellation of Valve's February 2027 Steam Next Fest, but plenty of groups are taking the initiative to fill that void.\nGame makers are understandably distraught over the situation, as many of them have planned their marketing and development plans a...",
-    "date": "Thu, 03 Dec 2026 21:52:38 +0000",
-    "link": "https://www.gamespot.com/articles/with-steam-skipping-februarys-next-fest-here-are-the-many-alternatives-popping-up/",
+    "id": 9,
+    "title": "Spider-Man: Beyond the Spider-Verse Officially Reveals New Teaser and Story Details",
+    "source": "Polygon",
+    "summary": "Sony reveals a new teaser, poster, and plot details on Spider-Man: Beyond the Spider-Verse, which brings back Miles Morales as Spidey and the Prowler.",
+    "date": "Fri, 04 Dec 2026 23:18:27 GMT",
+    "link": "https://www.polygon.com/spider-man-beyond-the-spider-verse-teaser-poster-official-synopsis/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.05,
+      "score": 0.09,
       "badge": "info"
     },
     "tags": [
-      "Steam"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 19,
-    "title": "Mouse: P.I. For Hire DLC Releasing Early 2027",
-    "source": "GameSpot",
-    "summary": "In an un-brie-lievable update, Fumi Games and Playside Studios are releasing DLC for Mouse: P.I. For Hire in February 2027.\nOriginally released in April 2026, Mouse: P.I. made its inky splash with lovingly hand-drawn 1930’s rubber-hose animation, fluid shooter mechanics, and plenty of fittingly chee...",
-    "date": "Thu, 03 Dec 2026 21:48:38 +0000",
-    "link": "https://www.gamespot.com/articles/mouse-p-i-for-hire-invincible-trio-dlc/",
+    "id": 10,
+    "title": "How to get the resource crusher in Subnautica 2",
+    "source": "Polygon",
+    "summary": "Tracking down Subnautica 2's crusher blueprint is a tricky task. Here's where to find the crusher in Subnautica 2",
+    "date": "Fri, 04 Dec 2026 22:28:34 GMT",
+    "link": "https://www.polygon.com/subnautica-2-resource-crusher-blueprint-how-to-get/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.32,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.16,
+      "badge": "danger"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 20,
-    "title": "GTA 6’s Motorcycles Have One Terrifyingly Realistic Feature That Riders Will Recognize",
-    "source": "GameSpot",
-    "summary": "We've been in awe of the small details in GTA 6 for weeks now, but if you ride a motorcycle, you're in for a treat when you hop on a pocket rocket. GTA 6 has no shortage of cool bikes--and there's even a series of missions where you pull off heists on scramblers--but it's the small touches that add ...",
-    "date": "Thu, 03 Dec 2026 17:27:09 +0000",
-    "link": "https://www.gamespot.com/articles/gta-6-motorcycles-have-one-terrifyingly-realistic-feature-that-riders-will-recognize/",
+    "id": 11,
+    "title": "The Rise of Cozy Driving",
+    "source": "Polygon",
+    "summary": "Games like Over the Hill and Slow Roads change the context of driving games from racing to something more chill",
+    "date": "Fri, 04 Dec 2026 22:06:59 GMT",
+    "link": "https://www.polygon.com/cozy-driving-games-over-the-hill/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.0,
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 4-6)",
+    "source": "Polygon",
+    "summary": "In this week's streaming column, there are two major blockbusters available to rent, a Netflix awards contender, and more.",
+    "date": "Fri, 04 Dec 2026 22:01:18 GMT",
+    "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-4-6/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.27,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
+    "source": "PC Gamer",
+    "summary": "Stephen Gillett is taking over Twitch in January, and some users have concerns about where the company is headed.",
+    "date": "Fri, 04 Dec 2026 23:38:18 +0000",
+    "link": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.13,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
+    "source": "PC Gamer",
+    "summary": "A government filing says PlayerUnknown Productions had been looking for new financial backers since early 2025, but had come up empty.",
+    "date": "Fri, 04 Dec 2026 22:13:26 +0000",
+    "link": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.03,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'",
+    "source": "PC Gamer",
+    "summary": "\"There's a lot of responsibility to making a really good Meltagun.\"",
+    "date": "Fri, 04 Dec 2026 19:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.47,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 16,
+    "title": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
+    "source": "PC Gamer",
+    "summary": "\"Allies hit by your Neural Whip are gently encouraged.\"",
+    "date": "Fri, 04 Dec 2026 19:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.01,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 17,
+    "title": "In GTA 6, The Most Dangerous Crime Is Texting And Driving",
+    "source": "GameSpot",
+    "summary": "The first few times I took out my cell phone while driving in Grand Theft Auto 6 gave me minor jump scares. As anyone who's played the game knows, bringing up Jason or Lucia's phone screen snaps you to a first-person mode, which initially comes across as a disorienting and incongruous design choice....",
+    "date": "Fri, 04 Dec 2026 21:08:20 +0000",
+    "link": "https://www.gamespot.com/articles/in-gta-6-the-most-dangerous-crime-is-texting-and-driving/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 18,
+    "title": "Here’s Everything We Know Will Be At The Game Awards This Year (So Far)",
+    "source": "GameSpot",
+    "summary": "With the holidays comes The Game Awards, the annual awards show/trailer extravaganza hosted by Geoff Keighley. The 2026 edition of TGA is coming December 10, but the social media teaser have already begun to sprout--some by the companies making the games, and some by Keighley himself.\nWe're gatherin...",
+    "date": "Fri, 04 Dec 2026 20:53:01 +0000",
+    "link": "https://www.gamespot.com/articles/heres-everything-we-know-will-be-at-the-game-awards-this-year-so-far/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.17,
+      "badge": "danger"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 19,
+    "title": "Acclaimed Tabletop Co-Op Card Game Arkham Horror Is Going Digital",
+    "source": "GameSpot",
+    "summary": "Since its release in 2016, Arkham Horror: The Card Game has brought eldritch horror to board game nights around the world. Today, during the Fantasy Flight panel at PAX Unplugged, Tree Fort Games and publisher Secret Plan revealed Arkham Horror: The Card Game - Digital Edition, a fully digital recre...",
+    "date": "Fri, 04 Dec 2026 20:30:00 +0000",
+    "link": "https://www.gamespot.com/articles/acclaimed-tabletop-co-op-card-game-arkham-horror-is-going-digital/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.25,
+      "badge": "danger"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 20,
+    "title": "Marvel’s Wolverine’s New Permadeath Mode Is A Particularly Cruel Joke",
+    "source": "GameSpot",
+    "summary": "A new update is out for Marvel's Wolverine, and it brings sizable changes to Insomniac's take on the not-so-merry mutant. Overall, players can expect a new suit, Nightmare Trials, combat updates, quality-of-life improvements, and--ironically for a game about an almost-unkillable mutant--a new permad...",
+    "date": "Fri, 04 Dec 2026 16:54:34 +0000",
+    "link": "https://www.gamespot.com/articles/marvel-wolverine-new-permadeath-mode-is-a-particularly-cruel-joke/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.12,
+      "badge": "danger"
+    },
+    "tags": [
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   }
