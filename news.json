@@ -1,14 +1,14 @@
 [
   {
     "id": 1,
-    "title": "Vought Rising Reveals Early 2027 Release Date With Trailer Teasing America's Early Supe Struggles",
+    "title": "Road House 2 Release Date Set for March 2027 With Shirtless Jake Gyllenhaal Poster Ahead of First Trailer",
     "source": "IGN",
-    "summary": "Prime Video's new Vought Rising trailer has teased even more from its return to The Boys universe by revealing a struggling Soldier Boy and an early 2027 release date.",
-    "date": "Sat, 5 Dec 2026 22:30:14 +0000",
-    "link": "https://www.ign.com/articles/vought-rising-reveals-early-2027-release-date-with-trailer-teasing-americas-early-supe-struggles",
+    "summary": "Prime Video has revealed a shirtless Jake Gyllenhaal poster and a March 2027 release date for Road House 2 ahead of the premiere of its first trailer.",
+    "date": "Sun, 6 Dec 2026 00:31:59 +0000",
+    "link": "https://www.ign.com/articles/road-house-2-release-date-set-for-march-2027-with-shirtless-jake-gyllenhaal-poster-ahead-of-first-trailer",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.19,
+      "score": 0.25,
       "badge": "success"
     },
     "tags": [
@@ -19,6 +19,24 @@
   },
   {
     "id": 2,
+    "title": "Vought Rising Reveals Early 2027 Release Date With Trailer Teasing America's Early Supe Struggles",
+    "source": "IGN",
+    "summary": "Prime Video's new Vought Rising trailer has teased even more from its return to The Boys universe by revealing a fresh look at a struggling Soldier Boy and an early 2027 release date.",
+    "date": "Sat, 5 Dec 2026 22:30:14 +0000",
+    "link": "https://www.ign.com/articles/vought-rising-reveals-early-2027-release-date-with-trailer-teasing-americas-early-supe-struggles",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.21,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
     "title": "The Best Deals Today: Nintendo Switch 2 Console, Onimusha: Way of the Sword, Metaphor: ReFantazio, and More",
     "source": "IGN",
     "summary": "",
@@ -35,10 +53,10 @@
     "read_time": "1 min read"
   },
   {
-    "id": 3,
-    "title": "Fortnite Breaks World Record After More Than 18 Million Players Tune in to Drake's Out of Time Concert",
+    "id": 4,
+    "title": "Fortnite Breaks World Record After More Than 19 Million Players Tune in to Drake's Out of Time Concert",
     "source": "IGN",
-    "summary": "Fortnite has broken a world record after an unbelievable 18 million players joined Drake's Out of Time concert.",
+    "summary": "Fortnite has broken a world record after an unbelievable 19 million players joined Drake's Out of Time concert.",
     "date": "Sat, 5 Dec 2026 22:09:40 +0000",
     "link": "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert",
     "sentiment": {
@@ -49,23 +67,6 @@
     "tags": [
       "News",
       "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "Fortnite Infinite Everything Announced: Out of Time Reveals, New Map, Patch Notes, and More",
-    "source": "IGN",
-    "summary": "Epic Games has revealed Fortnite Infinite after the Out of Time event marked the beginning of a new era, and we've gathered everything you need to know right here.",
-    "date": "Sat, 5 Dec 2026 20:10:13 +0000",
-    "link": "https://www.ign.com/articles/fortnite-infinite-everything-announced-out-of-time-reveals-new-map-patch-notes-and-more",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.21,
-      "badge": "success"
-    },
-    "tags": [
-      "Patch"
     ],
     "read_time": "1 min read"
   },
@@ -141,47 +142,11 @@
   },
   {
     "id": 9,
-    "title": "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'",
+    "title": "Liam Neeson’s Tense Airplane Thriller Is Now Free to Watch on YouTube",
     "source": "Polygon",
-    "summary": "Fortnite Infinite will be significantly shaking things up for players, including major gameplay elements like the Victory Royale.",
-    "date": "Sat, 05 Dec 2026 23:06:46 GMT",
-    "link": "https://www.polygon.com/fortnite-infinite-gameplay-changes-victory-royale/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.22,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "GTA 6’s Soundtrack Falls Short in One Major Way",
-    "source": "Polygon",
-    "summary": "GTA 6 has hundreds of licensed songs, but there is a distinct lack of modern heavy bands and artists.",
-    "date": "Sat, 05 Dec 2026 23:01:18 GMT",
-    "link": "https://www.polygon.com/gta-6-soundtrack-falls-short-one-major-way/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.07,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "The Boys Prequel Vought Rising Officially Sets Early 2027 Release Date",
-    "source": "Polygon",
-    "summary": "Vought Rising is set to premiere on Prime Video next March",
-    "date": "Sat, 05 Dec 2026 22:42:12 GMT",
-    "link": "https://www.polygon.com/the-boys-spinoff-vought-rising-officially-sets-early-2027-release-date-on-prime-video/",
+    "summary": "Liam Neeson races to stop a killer aboard a transatlantic flight in Non-Stop, a tense action thriller co-starring Julianne Moore, now free on YouTube",
+    "date": "Sun, 06 Dec 2026 05:00:18 GMT",
+    "link": "https://www.polygon.com/non-stop-free-youtube/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.05,
@@ -194,15 +159,51 @@
     "read_time": "1 min read"
   },
   {
-    "id": 12,
-    "title": "Fortnite Officially Beats All-Time Player Peak with Drake Live Event",
+    "id": 10,
+    "title": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
     "source": "Polygon",
-    "summary": "Nearly 20 million players tuned into Fortnite today for the final Treasure Hour and Drake event, shattering Epic's previous active player count.",
-    "date": "Sat, 05 Dec 2026 21:54:54 GMT",
-    "link": "https://www.polygon.com/fortnite-all-time-player-peak-chapter-7-finale-drake-event/",
+    "summary": "Overwatch's Hudson is dripping with style, and his kit is a direct result of the noir-infused detective persona Blizzard envisioned for him",
+    "date": "Sun, 06 Dec 2026 04:30:17 GMT",
+    "link": "https://www.polygon.com/overwatch-hudson-preview/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.37,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "All new sprites in Fortnite Infinite Season 1",
+    "source": "Polygon",
+    "summary": "Sprites are back again in Fortnite Infinite Season 1. Here's a list of all the sprites, variants, and their abilities.",
+    "date": "Sun, 06 Dec 2026 02:11:21 GMT",
+    "link": "https://www.polygon.com/fortnite-infinite-season-1-sprites-list-abilities-variants/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.01,
+      "score": 0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "85 Years Later, Ingrid Bergman’s Gothic Thriller Masterpiece Is Waiting to Be Discovered on Streaming",
+    "source": "Polygon",
+    "summary": "A flawed, yet intriguing look at a timeless tale about good and evil.",
+    "date": "Sun, 06 Dec 2026 02:00:17 GMT",
+    "link": "https://www.polygon.com/jekyll-and-hyde-gothic-horror-streaming-hbo-max/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.1,
       "badge": "info"
     },
     "tags": [
@@ -213,6 +214,42 @@
   },
   {
     "id": 13,
+    "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+    "source": "PC Gamer",
+    "summary": "Which will make the people who hate Pierre happy.",
+    "date": "Sun, 06 Dec 2026 02:39:00 +0000",
+    "link": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
+    "source": "PC Gamer",
+    "summary": "That's 138 times he did not know something and 122 he did not recall.",
+    "date": "Sun, 06 Dec 2026 00:14:51 +0000",
+    "link": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
     "title": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'",
     "source": "PC Gamer",
     "summary": "\"Never had I expected to, one day, contribute to adding new things to my favorite game of all time in an official capacity.\"",
@@ -230,7 +267,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
+    "id": 16,
     "title": "Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'",
     "source": "PC Gamer",
     "summary": "The lightest of touches.",
@@ -240,42 +277,6 @@
       "label": "Positive / Hype",
       "score": 0.53,
       "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
-    "source": "PC Gamer",
-    "summary": "Unfinished recipe.",
-    "date": "Sat, 05 Dec 2026 18:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.3,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was",
-    "source": "PC Gamer",
-    "summary": "This is like the burning of the Library of Alexandria, to me.",
-    "date": "Sat, 05 Dec 2026 18:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.04,
-      "badge": "info"
     },
     "tags": [
       "News",
