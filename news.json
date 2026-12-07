@@ -1,86 +1,15 @@
 [
   {
     "id": 1,
-    "title": "Halo Co-Creator Marcus Lehto Says He's Open to Helping Methodical Games With the Franchise's Next Chapter",
+    "title": "Tim Sweeney Says Epic Is 'All in on AI' as Accusations Over Its Use in Fortnite Intensify",
     "source": "IGN",
-    "summary": "The next Halo game is being overseen by Xbox and Activision's Methodical Games, and franchise co-creator Marcus Lehto said he's willing to lend a hand if it wants the help.",
-    "date": "Mon, 7 Dec 2026 03:51:13 +0000",
-    "link": "https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
+    "summary": "Epic Games boss Tim Sweeney has said the developer is \"all in on AI\" after accusations over its use in Fortnite intensified over the weekend.",
+    "date": "Mon, 7 Dec 2026 17:24:38 +0000",
+    "link": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.01,
+      "score": 0.1,
       "badge": "info"
-    },
-    "tags": [
-      "Xbox"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 2,
-    "title": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
-    "source": "IGN",
-    "summary": "A terminally ill Skyrim fan was worried they wouldn't make it to the launch of The Elder Scrolls 6: Sentinel, so Bethesda flew them out to play it early.",
-    "date": "Sun, 6 Dec 2026 22:14:21 +0000",
-    "link": "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.25,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "The Best Deals Today: Pragmata, AirPods Pro 3, Kirby and the World Beyond, and More",
-    "source": "IGN",
-    "summary": "",
-    "date": "Sun, 6 Dec 2026 19:51:16 +0000",
-    "link": "https://www.ign.com/articles/best-deals-for-december-6-2026",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.75,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "Denis Villeneuve Tells Florence Pugh He's 'Thinking About It' After She Asked to Play the Next Bond Villain",
-    "source": "IGN",
-    "summary": "",
-    "date": "Sun, 6 Dec 2026 19:51:10 +0000",
-    "link": "https://www.ign.com/articles/denis-villeneuve-tells-florence-pugh-hes-thinking-about-it-after-she-asked-to-play-the-next-bond-villain",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 5,
-    "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
-    "source": "Eurogamer",
-    "summary": "Crusader Kings 3's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase. Game director Alexander Oltner has now said the scenes in question were handled by him, they're being removed, and the studi...",
-    "date": "Fri, 04 Dec 2026 20:08:50 +0000",
-    "link": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.15,
-      "badge": "danger"
     },
     "tags": [
       "AI"
@@ -88,51 +17,105 @@
     "read_time": "1 min read"
   },
   {
-    "id": 6,
-    "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
-    "source": "Eurogamer",
-    "summary": "GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar to Liberty City for a simple, fleeting side activity. Read more...",
-    "date": "Fri, 04 Dec 2026 19:12:30 +0000",
-    "link": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+    "id": 2,
+    "title": "LEGO Reveals New Modular Clock Tower Set Featuring a 3D-Printed Timepiece",
+    "source": "IGN",
+    "summary": "LEGO has revealed a new Clock Tower set (#11391) that features a 3D-printed mechanical clock and celebrates 20 years of Modular Buildings.",
+    "date": "Mon, 7 Dec 2026 16:32:27 +0000",
+    "link": "https://www.ign.com/articles/lego-clock-tower-set-announcement-modular-collection-anniversary",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.23,
+      "score": 0.14,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
+    "title": "Harry Potter’s New Professor McGonagall Has a Secret Tribute to Maggie Smith Hidden in Her Costume",
+    "source": "IGN",
+    "summary": "Janet McTeer says her McGonagall costumes in HBO's Harry Potter series include material from a costume Maggie Smith wore in the original films.",
+    "date": "Mon, 7 Dec 2026 16:30:00 +0000",
+    "link": "https://www.ign.com/articles/harry-potters-new-professor-mcgonagall-has-a-secret-tribute-to-maggie-smith-hidden-in-her-costume",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.01,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 4,
+    "title": "Harry Potter HBO Show Imagines Dolly Parton and Prince as Possible Secret Wizards",
+    "source": "IGN",
+    "summary": "Harry Potter's HBO series puts Dolly Parton and Prince posters in Diagon Alley, plus a David Bowie bust, Umbro, Lacoste and electric lights at Hogwarts.",
+    "date": "Mon, 7 Dec 2026 16:15:00 +0000",
+    "link": "https://www.ign.com/articles/harry-potter-hbo-show-imagines-dolly-parton-and-prince-as-secret-wizards",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.2,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 5,
+    "title": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
+    "source": "Eurogamer",
+    "summary": "There'll be no BlizzCon event in 2027, Blizzard has revealed. The next Blizzard fan convention will skip a year and return in 2028 on the weekend of 18th-19th November. Read more...",
+    "date": "Mon, 07 Dec 2026 18:00:00 +0000",
+    "link": "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.25,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
+    "title": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
+    "source": "Eurogamer",
+    "summary": "UPDATE 07/12/2026 18:40pm: EA has seemingly scrubbed any mention of generative AI from Iron Man's Steam page. \n\nOriginal Story: EA appears to be uncertain about whether generative AI was involved in the making of Marvel's Iron Man, according to a vague Steam disclosure that says the controversial te...",
+    "date": "Mon, 07 Dec 2026 17:57:40 +0000",
+    "link": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.05,
+      "badge": "info"
+    },
+    "tags": [
+      "AI",
+      "Steam"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 7,
-    "title": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more",
+    "title": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
     "source": "Eurogamer",
-    "summary": "The lukewarm and often divisive reaction to Marvel's Wolverine hasn't deterred developer Insomniac Games. A new update has now taken a few swipes at the game's combat and introduced several fresh ways to play. Read more...",
-    "date": "Fri, 04 Dec 2026 17:58:20 +0000",
-    "link": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.07,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter",
-    "source": "Eurogamer",
-    "summary": "The biggest drawback of the Lego PlayStation kit released earlier this year is that for all it looks like the real thing, it doesn't play games. But a new invention called BrickStation allows you to change that. Read more...",
-    "date": "Fri, 04 Dec 2026 16:57:40 +0000",
-    "link": "https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter",
+    "summary": "In what's no doubt a sign of the time, Sony has seemingly run out of PlayStation 5 consoles to sell - new ones that is. The company's own, official Direct hardware store has all new consoles listed simply as 'currently unavailable'. Read more...",
+    "date": "Mon, 07 Dec 2026 11:38:50 +0000",
+    "link": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.17,
+      "score": 0.18,
       "badge": "success"
     },
     "tags": [
@@ -141,217 +124,234 @@
     "read_time": "1 min read"
   },
   {
+    "id": 8,
+    "title": "Bethesda flies terminally ill Elder Scrolls fan to play in-development version of The Elder Scrolls 6: Sentinel",
+    "source": "Eurogamer",
+    "summary": "Bethesda appears to have flown a terminally ill fan of The Elder Scrolls series to its studio to play an in-development version of TES 6 Sentinel, making them possibly the first person outside of the company to have done so. This is following a heavily upvoted Reddit post which revealed the fan may ...",
+    "date": "Mon, 07 Dec 2026 11:24:50 +0000",
+    "link": "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.14,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
     "id": 9,
-    "title": "Final Fantasy Officially Returns to Midgar in New 2027 Release",
+    "title": "Nintendo Officially Reveals Major Switch 2 Holiday Sale",
     "source": "Polygon",
-    "summary": "The quest to save the planet comes full circle",
-    "date": "Mon, 07 Dec 2026 04:00:18 GMT",
-    "link": "https://www.polygon.com/final-fantasy-7-revelation-midgar-2027/",
+    "summary": "Nintendo just revealed a discount on the Switch 2 Sports Resort bundle as well as a rare sale on its first-party games.",
+    "date": "Mon, 07 Dec 2026 18:41:10 GMT",
+    "link": "https://www.polygon.com/nintendo-switch-2-sports-resort-bundle/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.16,
+      "score": 0.18,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Nintendo"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 10,
-    "title": "5 Platformers with Virtually Perfect Movement Systems",
+    "title": "BG3 Is the 'Perfect' D&D Experience, WOTC Boss Says. He's Completely Wrong",
     "source": "Polygon",
-    "summary": "These games fine-tune the art of jumping on blocks",
-    "date": "Mon, 07 Dec 2026 04:00:18 GMT",
-    "link": "https://www.polygon.com/5-platformers-perfect-movement-systems/",
+    "summary": "'Baldur's Gate 3' is a fantastic game, but the perfect Dungeons & Dragons experience it is not.",
+    "date": "Mon, 07 Dec 2026 18:30:18 GMT",
+    "link": "https://www.polygon.com/baldurs-gate-3-perfect-dnd-replacement-wizards-of-the-coast/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 1.0,
+      "score": 0.3,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 11,
-    "title": "The GI Joe Movie Reboot Officially Casts Its Duke",
+    "title": "All meditation spot locations in GTA 6",
     "source": "Polygon",
-    "summary": "Danny McBride's live-action reboot of the GI Joe film franchise for Paramount has cast its Duke in Bradley Cooper.",
-    "date": "Mon, 07 Dec 2026 03:40:17 GMT",
-    "link": "https://www.polygon.com/gi-joe-movie-casting-danny-mcbride/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "5 Most Unwatchable Episodes of 'The X-Files'",
-    "source": "Polygon",
-    "summary": "While The X-Files was a landmark sci-fi show in the 1990s, it was not without some bad epsidoes. Here are the five worst.",
-    "date": "Mon, 07 Dec 2026 03:00:27 GMT",
-    "link": "https://www.polygon.com/x-files-worst-episodes-ever/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.4,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
-    "source": "PC Gamer",
-    "summary": "Yep, you can play it solo too.",
-    "date": "Mon, 07 Dec 2026 01:41:42 +0000",
-    "link": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.27,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
-    "source": "PC Gamer",
-    "summary": "\"I know a lot of the complaints have been that 'Maybe they don't care about the game' but this team of people really take pride in and love the stuff they're making.\"",
-    "date": "Sun, 06 Dec 2026 23:17:36 +0000",
-    "link": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
+    "summary": "Here's you learn where you can find all meditation spots in GTA 6, how to meditate, and the prerequisites to complete the meditation log",
+    "date": "Mon, 07 Dec 2026 18:22:11 GMT",
+    "link": "https://www.polygon.com/gta-6-all-meditation-spot-location/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.1,
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "Where to get tree sap in Petit Planet",
+    "source": "Polygon",
+    "summary": "Here's the best way to gather tree sap in Petit Planet",
+    "date": "Mon, 07 Dec 2026 18:12:17 GMT",
+    "link": "https://www.polygon.com/petit-planet-tree-sap-locations-how-to-get/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 1.0,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "Windows will finally point the finger at which app's getting in the way of your dead folder deleting frenzy",
+    "source": "PC Gamer",
+    "summary": "Namin' and shamin' the programs holding you back.",
+    "date": "Mon, 07 Dec 2026 17:31:37 +0000",
+    "link": "https://www.pcgamer.com/hardware/windows-will-finally-point-the-finger-at-which-apps-getting-in-the-way-of-your-dead-folder-deleting-frenzy/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "Intel 13th Gen and 14th Gen CPUs confirmed to have yet more issues, this time thankfully not of the chip-killing variety",
+    "source": "PC Gamer",
+    "summary": "It's a problem with Hyper-Threading, apparently, and there is currently no fix.",
+    "date": "Mon, 07 Dec 2026 17:16:56 +0000",
+    "link": "https://www.pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.19,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 15,
-    "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
+    "title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
     "source": "PC Gamer",
-    "summary": "It's a weird time for enjoying games on the personal computer.",
-    "date": "Sun, 06 Dec 2026 19:39:10 +0000",
-    "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.04,
-      "badge": "info"
-    },
-    "tags": [
-      "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
-    "source": "PC Gamer",
-    "summary": "Neat.",
-    "date": "Sun, 06 Dec 2026 18:27:58 +0000",
-    "link": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.4,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 17,
-    "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
-    "source": "GameSpot",
-    "summary": "Several years ago, the GameSpot video team ran a series of Red Dead Redemption 2 Dirty Arty videos with one goal in mind: Turning Arthur Morgan into the grossest, vilest, most low-down piece of human garbage the world has ever seen. Fast-forward a few years, and while times may have changed, the urg...",
-    "date": "Sat, 05 Dec 2026 19:00:00 +0000",
-    "link": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.19,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 18,
-    "title": "In GTA 6, The Most Dangerous Crime Is Texting And Driving",
-    "source": "GameSpot",
-    "summary": "The first few times I took out my cell phone while driving in Grand Theft Auto 6 gave me minor jump scares. As anyone who's played the game knows, bringing up Jason or Lucia's phone screen snaps you to a first-person mode, which initially comes across as a disorienting and incongruous design choice....",
-    "date": "Fri, 04 Dec 2026 21:08:20 +0000",
-    "link": "https://www.gamespot.com/articles/in-gta-6-the-most-dangerous-crime-is-texting-and-driving/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 19,
-    "title": "Here’s Everything We Know Will Be At The Game Awards This Year (So Far)",
-    "source": "GameSpot",
-    "summary": "With the holidays comes The Game Awards, the annual awards show/trailer extravaganza hosted by Geoff Keighley. The 2026 edition of TGA is coming December 10, but the social media teaser have already begun to sprout--some by the companies making the games, and some by Keighley himself.\nWe're gatherin...",
-    "date": "Fri, 04 Dec 2026 20:53:01 +0000",
-    "link": "https://www.gamespot.com/articles/heres-everything-we-know-will-be-at-the-game-awards-this-year-so-far/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.17,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 20,
-    "title": "Acclaimed Tabletop Co-Op Card Game Arkham Horror Is Going Digital",
-    "source": "GameSpot",
-    "summary": "Since its release in 2016, Arkham Horror: The Card Game has brought eldritch horror to board game nights around the world. Today, during the Fantasy Flight panel at PAX Unplugged, Tree Fort Games and publisher Secret Plan revealed Arkham Horror: The Card Game - Digital Edition, a fully digital recre...",
-    "date": "Fri, 04 Dec 2026 20:30:00 +0000",
-    "link": "https://www.gamespot.com/articles/acclaimed-tabletop-co-op-card-game-arkham-horror-is-going-digital/",
+    "summary": "Impossible at first glance, but reveals hidden depths along the way.",
+    "date": "Mon, 07 Dec 2026 16:49:29 +0000",
+    "link": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/",
     "sentiment": {
       "label": "Critical / Mixed",
       "score": -0.25,
       "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 16,
+    "title": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before",
+    "source": "PC Gamer",
+    "summary": "Contrary to widespread claims, life is not necessarily better when wetter.",
+    "date": "Mon, 07 Dec 2026 16:08:29 +0000",
+    "link": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 17,
+    "title": "BlizzCon Will Skip 2027, But Franchise Showcases Will Return",
+    "source": "GameSpot",
+    "summary": "Developer Blizzard's fan convention BlizzCon will take 2027 off, but fans of its games will still get updates on what's next for World of Warcraft, Diablo, and Overwatch via dedicated showcases next year.\nBlizzard announced in a year-end blog there won't be a BlizzCon in 2027, but the convention wil...",
+    "date": "Mon, 07 Dec 2026 18:00:00 +0000",
+    "link": "https://www.gamespot.com/articles/blizzcon-will-skip-2027-but-franchise-showcases-will-return/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 18,
+    "title": "GTA 6 Is Bigger Than Christmas (Music)",
+    "source": "GameSpot",
+    "summary": "The latest Billboard charts have landed, and Grand Theft Auto 6's official album remained No. 1 on the Billboard 200 chart. In its first week, it was also No. 1, and that was notable because no other game soundtrack had ever debuted atop the charts.\nGTA 6's album is now the first soundtrack for anyt...",
+    "date": "Mon, 07 Dec 2026 17:59:30 +0000",
+    "link": "https://www.gamespot.com/articles/gta-6-is-bigger-than-christmas-music/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.21,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 19,
+    "title": "EA’s Iron Man “May Have” Used Generative AI",
+    "source": "GameSpot",
+    "summary": "EA's upcoming Iron Man game from Motive Studio \"may have\" been developed in part using generative AI technologies.\nA disclosure on the game's Steam page states, \"Generative AI may have been used in creating pre-rendered or live-generated content for this game.\"\nThe disclosure went on to note that an...",
+    "date": "Mon, 07 Dec 2026 17:58:53 +0000",
+    "link": "https://www.gamespot.com/articles/eas-iron-man-may-have-used-generative-ai/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.28,
+      "badge": "danger"
+    },
+    "tags": [
+      "AI",
+      "Steam"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 20,
+    "title": "Xbox Now Lets You Sign In The Way Most Platforms Do",
+    "source": "GameSpot",
+    "summary": "Microsoft is rolling out changes to the Xbox account system with the aim of making it faster and easier to create an account, sign in, and start playing.\nHow? According to an Xbox blog post, people can now create a new Xbox account using an Apple or Google account they already have. People can use t...",
+    "date": "Mon, 07 Dec 2026 17:58:09 +0000",
+    "link": "https://www.gamespot.com/articles/xbox-now-lets-you-sign-in-the-way-most-platforms-do/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.32,
+      "badge": "success"
+    },
+    "tags": [
+      "Xbox"
     ],
     "read_time": "1 min read"
   }
