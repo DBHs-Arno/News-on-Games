@@ -1,77 +1,131 @@
 [
   {
     "id": 1,
-    "title": "Tim Sweeney Says Epic Is 'All in on AI' as Accusations Over Its Use in Fortnite Intensify",
+    "title": "The 10 Best Gifts for Gamers Who Already Have Enough Games",
     "source": "IGN",
-    "summary": "Epic Games boss Tim Sweeney has said the developer is \"all in on AI\" after accusations over its use in Fortnite intensified over the weekend.",
-    "date": "Mon, 7 Dec 2026 17:24:38 +0000",
-    "link": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
+    "summary": "",
+    "date": "Tue, 8 Dec 2026 01:40:00 +0000",
+    "link": "https://www.ign.com/articles/best-gifts-for-gamers-2026",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.1,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.5,
+      "badge": "success"
     },
     "tags": [
-      "AI"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "LEGO Reveals New Modular Clock Tower Set Featuring a 3D-Printed Timepiece",
+    "title": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
     "source": "IGN",
-    "summary": "LEGO has revealed a new Clock Tower set (#11391) that features a 3D-printed mechanical clock and celebrates 20 years of Modular Buildings.",
-    "date": "Mon, 7 Dec 2026 16:32:27 +0000",
-    "link": "https://www.ign.com/articles/lego-clock-tower-set-announcement-modular-collection-anniversary",
+    "summary": "Also get $20 in bonus Audible credit good for your next audiobook purchase.",
+    "date": "Tue, 8 Dec 2026 01:35:00 +0000",
+    "link": "https://www.ign.com/articles/audible-holiday-sale-2026",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.14,
+      "score": 0.26,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "Harry Potter’s New Professor McGonagall Has a Secret Tribute to Maggie Smith Hidden in Her Costume",
+    "title": "Kai Cenat Is Streaming Fifteen Marvel Movies on Twitch to Get Audiences Hype for Avengers: Doomsday",
     "source": "IGN",
-    "summary": "Janet McTeer says her McGonagall costumes in HBO's Harry Potter series include material from a costume Maggie Smith wore in the original films.",
-    "date": "Mon, 7 Dec 2026 16:30:00 +0000",
-    "link": "https://www.ign.com/articles/harry-potters-new-professor-mcgonagall-has-a-secret-tribute-to-maggie-smith-hidden-in-her-costume",
+    "summary": "Kai Cenat, one of the most popular streamers in the world, is holding a Marvel movie marathon ahead of Avengers: Doomsday’s theatrical release on December 18.",
+    "date": "Tue, 8 Dec 2026 00:46:16 +0000",
+    "link": "https://www.ign.com/articles/kai-cenat-is-streaming-fifteen-marvel-movies-on-twitch-to-get-audiences-hype-for-avengers-doomsday",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.01,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.37,
+      "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "Harry Potter HBO Show Imagines Dolly Parton and Prince as Possible Secret Wizards",
+    "title": "Start Your Christmas Shopping Early and Save Big During the Sonos Recertified Sale",
     "source": "IGN",
-    "summary": "Harry Potter's HBO series puts Dolly Parton and Prince posters in Diagon Alley, plus a David Bowie bust, Umbro, Lacoste and electric lights at Hogwarts.",
-    "date": "Mon, 7 Dec 2026 16:15:00 +0000",
-    "link": "https://www.ign.com/articles/harry-potter-hbo-show-imagines-dolly-parton-and-prince-as-secret-wizards",
+    "summary": "Certified refurbished in retail packaging and the same 1 year warranty as buying new.",
+    "date": "Tue, 8 Dec 2026 00:45:00 +0000",
+    "link": "https://www.ign.com/articles/sonos-holiday-recertified-sale",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.2,
-      "badge": "danger"
+      "label": "Neutral / Informative",
+      "score": 0.06,
+      "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 5,
+    "title": "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack",
+    "source": "Eurogamer",
+    "summary": "Valve has disabled Portal 2's Find a Partner Online, the game's online co-op feature. Co-op was disabled in a small patch released Monday, though Valve didn't say why the feature was removed. Read more...",
+    "date": "Tue, 08 Dec 2026 09:20:40 +0000",
+    "link": "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.12,
+      "badge": "danger"
+    },
+    "tags": [
+      "Patch"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
+    "title": "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero",
+    "source": "Eurogamer",
+    "summary": "Overwatch is continuing its hot streak of unexpected collaborations, this time with an upcoming Fallout crossover that should be landing during the shooter's Season 6: Chasing Shadows. Read more...",
+    "date": "Mon, 07 Dec 2026 20:18:10 +0000",
+    "link": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.25,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio",
+    "source": "Eurogamer",
+    "summary": "Original Halo co-creator and art director Marcus Lehto - often cited as the father of Master Chief thanks to his work designing and re-designing the sci-fi mascot - is down to chat with the series' new stewards. Read more...",
+    "date": "Mon, 07 Dec 2026 19:31:30 +0000",
+    "link": "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.21,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
     "title": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
     "source": "Eurogamer",
     "summary": "There'll be no BlizzCon event in 2027, Blizzard has revealed. The next Blizzard fan convention will skip a year and return in 2028 on the weekend of 18th-19th November. Read more...",
@@ -83,209 +137,191 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 6,
-    "title": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
-    "source": "Eurogamer",
-    "summary": "UPDATE 07/12/2026 18:40pm: EA has seemingly scrubbed any mention of generative AI from Iron Man's Steam page. \n\nOriginal Story: EA appears to be uncertain about whether generative AI was involved in the making of Marvel's Iron Man, according to a vague Steam disclosure that says the controversial te...",
-    "date": "Mon, 07 Dec 2026 17:57:40 +0000",
-    "link": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.05,
-      "badge": "info"
-    },
-    "tags": [
-      "AI",
-      "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
-    "source": "Eurogamer",
-    "summary": "In what's no doubt a sign of the time, Sony has seemingly run out of PlayStation 5 consoles to sell - new ones that is. The company's own, official Direct hardware store has all new consoles listed simply as 'currently unavailable'. Read more...",
-    "date": "Mon, 07 Dec 2026 11:38:50 +0000",
-    "link": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.18,
-      "badge": "success"
-    },
-    "tags": [
-      "PlayStation"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "Bethesda flies terminally ill Elder Scrolls fan to play in-development version of The Elder Scrolls 6: Sentinel",
-    "source": "Eurogamer",
-    "summary": "Bethesda appears to have flown a terminally ill fan of The Elder Scrolls series to its studio to play an in-development version of TES 6 Sentinel, making them possibly the first person outside of the company to have done so. This is following a heavily upvoted Reddit post which revealed the fan may ...",
-    "date": "Mon, 07 Dec 2026 11:24:50 +0000",
-    "link": "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.14,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
-    "title": "Nintendo Officially Reveals Major Switch 2 Holiday Sale",
+    "title": "The R-Rated Batman Movie That Gets Bane Right Is Now Streaming on HBO Max",
     "source": "Polygon",
-    "summary": "Nintendo just revealed a discount on the Switch 2 Sports Resort bundle as well as a rare sale on its first-party games.",
-    "date": "Mon, 07 Dec 2026 18:41:10 GMT",
-    "link": "https://www.polygon.com/nintendo-switch-2-sports-resort-bundle/",
+    "summary": "The faithful adaptation of the classic comic does justice to one of Batman's most terrifying villains.",
+    "date": "Tue, 08 Dec 2026 09:04:18 GMT",
+    "link": "https://www.polygon.com/batman-knightfall-part-1-streaming-hbo-max-bane-dark-knight-rises/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.18,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.04,
+      "badge": "info"
     },
     "tags": [
-      "Nintendo"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 10,
-    "title": "BG3 Is the 'Perfect' D&D Experience, WOTC Boss Says. He's Completely Wrong",
+    "title": "GTA 6’s Capri Is a Perfect Parody of Snooty Boomer Enclaves",
     "source": "Polygon",
-    "summary": "'Baldur's Gate 3' is a fantastic game, but the perfect Dungeons & Dragons experience it is not.",
-    "date": "Mon, 07 Dec 2026 18:30:18 GMT",
-    "link": "https://www.polygon.com/baldurs-gate-3-perfect-dnd-replacement-wizards-of-the-coast/",
+    "summary": "GTA 6’s fanciest small town, Capri, located on the west coast of Leonida, is indulgent, infuriating, and enviable at once.",
+    "date": "Tue, 08 Dec 2026 00:30:17 GMT",
+    "link": "https://www.polygon.com/gta-6-capri-rich-boomers/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.3,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.05,
+      "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 11,
-    "title": "All meditation spot locations in GTA 6",
+    "title": "Ubisoft Gets Called Out Inside New Rayman Game With Hidden Anti-AI Screed",
     "source": "Polygon",
-    "summary": "Here's you learn where you can find all meditation spots in GTA 6, how to meditate, and the prerequisites to complete the meditation log",
-    "date": "Mon, 07 Dec 2026 18:22:11 GMT",
-    "link": "https://www.polygon.com/gta-6-all-meditation-spot-location/",
+    "summary": "Rayman Legends Retold includes a hidden message from a game dev that lashes out at publisher Ubisoft over AI and remote work.",
+    "date": "Mon, 07 Dec 2026 23:45:16 GMT",
+    "link": "https://www.polygon.com/rayman-legends-retold-easter-egg-anti-ai-ubisoft/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.1,
-      "badge": "info"
+      "label": "Critical / Mixed",
+      "score": -0.18,
+      "badge": "danger"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "AI"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 12,
-    "title": "Where to get tree sap in Petit Planet",
+    "title": "The Simpsons Officially Returns to Movie Theaters in 2027 to Battle The Simpsons",
     "source": "Polygon",
-    "summary": "Here's the best way to gather tree sap in Petit Planet",
-    "date": "Mon, 07 Dec 2026 18:12:17 GMT",
-    "link": "https://www.polygon.com/petit-planet-tree-sap-locations-how-to-get/",
+    "summary": "The Simpsons vs The Future: The Movie gets its first trailer and a new 2027 release date in the style of Avengers: Doomsday.",
+    "date": "Mon, 07 Dec 2026 22:02:52 GMT",
+    "link": "https://www.polygon.com/the-simpsons-movie-2-vs-the-future-2027/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 1.0,
+      "score": 0.13,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 13,
-    "title": "Windows will finally point the finger at which app's getting in the way of your dead folder deleting frenzy",
+    "title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
     "source": "PC Gamer",
-    "summary": "Namin' and shamin' the programs holding you back.",
-    "date": "Mon, 07 Dec 2026 17:31:37 +0000",
-    "link": "https://www.pcgamer.com/hardware/windows-will-finally-point-the-finger-at-which-apps-getting-in-the-way-of-your-dead-folder-deleting-frenzy/",
+    "summary": "The hidden message is unlocked with a complex cheat code and delivered via the text-to-speech accessibility feature.",
+    "date": "Tue, 08 Dec 2026 00:39:07 +0000",
+    "link": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": -0.07,
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "AI"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 14,
-    "title": "Intel 13th Gen and 14th Gen CPUs confirmed to have yet more issues, this time thankfully not of the chip-killing variety",
+    "title": "How to get the Buckingham Windsor Drop in GTA 6",
     "source": "PC Gamer",
-    "summary": "It's a problem with Hyper-Threading, apparently, and there is currently no fix.",
-    "date": "Mon, 07 Dec 2026 17:16:56 +0000",
-    "link": "https://www.pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety/",
+    "summary": "This stately ride is another luxury car on Randy's wishlist.",
+    "date": "Mon, 07 Dec 2026 23:37:10 +0000",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.19,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 15,
-    "title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
+    "title": "How to get the Pfister Growler in GTA 6",
     "source": "PC Gamer",
-    "summary": "Impossible at first glance, but reveals hidden depths along the way.",
-    "date": "Mon, 07 Dec 2026 16:49:29 +0000",
-    "link": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/",
+    "summary": "Randy wants this car and it's one of the easiest to get.",
+    "date": "Mon, 07 Dec 2026 22:47:19 +0000",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pfister-growler-location/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.25,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.2,
+      "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 16,
-    "title": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before",
+    "title": "BlizzCon won't be back until November 2028",
     "source": "PC Gamer",
-    "summary": "Contrary to widespread claims, life is not necessarily better when wetter.",
-    "date": "Mon, 07 Dec 2026 16:08:29 +0000",
-    "link": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
+    "summary": "After making its big return in 2026, Blizzard's big festival is going to be a no-show in '27.",
+    "date": "Mon, 07 Dec 2026 22:20:34 +0000",
+    "link": "https://www.pcgamer.com/games/blizzcon-wont-be-back-until-november-2028/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.0,
+      "score": 0.0,
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 17,
+    "title": "Obsession Star Inde Navarrette Played GTA 6 To “Calm Down” Ahead Of Golden Globe Nominations",
+    "source": "GameSpot",
+    "summary": "Actor Inde Navarrette received her first-ever Golden Globe nomination for her starring role in the indie horror hit Obsession, and the night before the nominations were revealed, she turned to video games to calm her nerves.\nSpeaking to Variety, Navarrette said she was \"so nervous\" on December 6, ju...",
+    "date": "Mon, 07 Dec 2026 21:07:37 +0000",
+    "link": "https://www.gamespot.com/articles/obsession-star-inde-navarrette-played-gta-6-to-calm-down-ahead-of-golden-globe-nominations/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.17,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 18,
+    "title": "You’ll Be Sitting In This Expensive Halo Chair For A Few Years Until The Next Game Arrives",
+    "source": "GameSpot",
+    "summary": "The future of Halo is coming into focus, as Microsoft has shifted the series to Activision and assigned a new team, Methodical Games, to make the next entry in the sci-fi series. It's going to be a while until that game arrives, but you don't have to wait much longer to order a slick-looking--and ve...",
+    "date": "Mon, 07 Dec 2026 20:13:35 +0000",
+    "link": "https://www.gamespot.com/articles/youll-be-sitting-in-this-expensive-halo-chair-for-a-few-years-until-the-next-game-arrives/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.13,
+      "badge": "danger"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 19,
     "title": "BlizzCon Will Skip 2027, But Franchise Showcases Will Return",
     "source": "GameSpot",
     "summary": "Developer Blizzard's fan convention BlizzCon will take 2027 off, but fans of its games will still get updates on what's next for World of Warcraft, Diablo, and Overwatch via dedicated showcases next year.\nBlizzard announced in a year-end blog there won't be a BlizzCon in 2027, but the convention wil...",
@@ -297,13 +333,13 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 18,
+    "id": 20,
     "title": "GTA 6 Is Bigger Than Christmas (Music)",
     "source": "GameSpot",
     "summary": "The latest Billboard charts have landed, and Grand Theft Auto 6's official album remained No. 1 on the Billboard 200 chart. In its first week, it was also No. 1, and that was notable because no other game soundtrack had ever debuted atop the charts.\nGTA 6's album is now the first soundtrack for anyt...",
@@ -315,43 +351,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 19,
-    "title": "EA’s Iron Man “May Have” Used Generative AI",
-    "source": "GameSpot",
-    "summary": "EA's upcoming Iron Man game from Motive Studio \"may have\" been developed in part using generative AI technologies.\nA disclosure on the game's Steam page states, \"Generative AI may have been used in creating pre-rendered or live-generated content for this game.\"\nThe disclosure went on to note that an...",
-    "date": "Mon, 07 Dec 2026 17:58:53 +0000",
-    "link": "https://www.gamespot.com/articles/eas-iron-man-may-have-used-generative-ai/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.28,
-      "badge": "danger"
-    },
-    "tags": [
-      "AI",
-      "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 20,
-    "title": "Xbox Now Lets You Sign In The Way Most Platforms Do",
-    "source": "GameSpot",
-    "summary": "Microsoft is rolling out changes to the Xbox account system with the aim of making it faster and easier to create an account, sign in, and start playing.\nHow? According to an Xbox blog post, people can now create a new Xbox account using an Apple or Google account they already have. People can use t...",
-    "date": "Mon, 07 Dec 2026 17:58:09 +0000",
-    "link": "https://www.gamespot.com/articles/xbox-now-lets-you-sign-in-the-way-most-platforms-do/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.32,
-      "badge": "success"
-    },
-    "tags": [
-      "Xbox"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   }
