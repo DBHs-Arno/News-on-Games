@@ -1,14 +1,14 @@
 [
   {
     "id": 1,
-    "title": "The 10 Best Gifts for Gamers Who Already Have Enough Games",
+    "title": "Save 30% On the LEGO Gingerbread AT-AT Walker and Score the True Find: Gingerbread Darth Vader",
     "source": "IGN",
-    "summary": "",
-    "date": "Tue, 8 Dec 2026 01:40:00 +0000",
-    "link": "https://www.ign.com/articles/best-gifts-for-gamers-2026",
+    "summary": "'Tis the season.",
+    "date": "Tue, 8 Dec 2026 19:55:00 +0000",
+    "link": "https://www.ign.com/articles/lego-gingerbread-at-at-walker-deal-holiday-gift-idea-2026",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.5,
+      "score": 0.35,
       "badge": "success"
     },
     "tags": [
@@ -19,14 +19,14 @@
   },
   {
     "id": 2,
-    "title": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
+    "title": "Marvel's Nova Movie Finds Its Director in Michael Waldron",
     "source": "IGN",
-    "summary": "Also get $20 in bonus Audible credit good for your next audiobook purchase.",
-    "date": "Tue, 8 Dec 2026 01:35:00 +0000",
-    "link": "https://www.ign.com/articles/audible-holiday-sale-2026",
+    "summary": "Marvel Studios has confirmed Loki and Doctor Strange in the Multiverse of Madness writer Michael Waldron as the director for its Nova movie.",
+    "date": "Tue, 8 Dec 2026 19:45:40 +0000",
+    "link": "https://www.ign.com/articles/marvels-nova-movie-finds-its-director-in-michael-waldron",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.26,
+      "score": 0.18,
       "badge": "success"
     },
     "tags": [
@@ -37,15 +37,15 @@
   },
   {
     "id": 3,
-    "title": "Kai Cenat Is Streaming Fifteen Marvel Movies on Twitch to Get Audiences Hype for Avengers: Doomsday",
+    "title": "GTA 6 Has a Massive Conspiracy That Is Sending Fans All Over the Map Trying to Connect the Dots",
     "source": "IGN",
-    "summary": "Kai Cenat, one of the most popular streamers in the world, is holding a Marvel movie marathon ahead of Avengers: Doomsday’s theatrical release on December 18.",
-    "date": "Tue, 8 Dec 2026 00:46:16 +0000",
-    "link": "https://www.ign.com/articles/kai-cenat-is-streaming-fifteen-marvel-movies-on-twitch-to-get-audiences-hype-for-avengers-doomsday",
+    "summary": "There's a massive GTA 6 conspiracy that is sending fans all around Leonida in hopes of tying various clues together.",
+    "date": "Tue, 8 Dec 2026 19:42:48 +0000",
+    "link": "https://www.ign.com/articles/gta-6-gliding-man-conspiracy-easter-egg-firewatch-towers",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.37,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
       "Gaming",
@@ -55,14 +55,14 @@
   },
   {
     "id": 4,
-    "title": "Start Your Christmas Shopping Early and Save Big During the Sonos Recertified Sale",
+    "title": "Leon Kennedy, Lucia Caminos Enter Pornhub’s Top 10 Most-Searched Video Game Characters of 2026",
     "source": "IGN",
-    "summary": "Certified refurbished in retail packaging and the same 1 year warranty as buying new.",
-    "date": "Tue, 8 Dec 2026 00:45:00 +0000",
-    "link": "https://www.ign.com/articles/sonos-holiday-recertified-sale",
+    "summary": "Leon Kennedy has officially made his way into the list of Pornhub’s most-searched video game characters of 2026, alongside newcomer Lucia Caminos thanks to her debut in GTA 6.",
+    "date": "Tue, 8 Dec 2026 19:34:31 +0000",
+    "link": "https://www.ign.com/articles/leon-kennedy-lucia-caminos-enter-pornhubs-top-10-most-searched-video-game-characters-of-2026",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.06,
+      "score": -0.03,
       "badge": "info"
     },
     "tags": [
@@ -73,15 +73,35 @@
   },
   {
     "id": 5,
-    "title": "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack",
+    "title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
     "source": "Eurogamer",
-    "summary": "Valve has disabled Portal 2's Find a Partner Online, the game's online co-op feature. Co-op was disabled in a small patch released Monday, though Valve didn't say why the feature was removed. Read more...",
-    "date": "Tue, 08 Dec 2026 09:20:40 +0000",
-    "link": "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit",
+    "summary": "Persona 4 Revival lands on Xbox, PlayStation and PC early next year, but Nintendo Switch 2 players are going to have to wait a little bit longer before they can get their hands on the game. Why? It seems like it's all down to a bit of fog. Read more...",
+    "date": "Tue, 08 Dec 2026 13:04:40 +0000",
+    "link": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
     "sentiment": {
       "label": "Critical / Mixed",
       "score": -0.12,
       "badge": "danger"
+    },
+    "tags": [
+      "Unreal Engine",
+      "PlayStation",
+      "Xbox",
+      "Nintendo"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
+    "title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
+    "source": "Eurogamer",
+    "summary": "Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the game's biggest missions. Read more...",
+    "date": "Tue, 08 Dec 2026 12:21:30 +0000",
+    "link": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.16,
+      "badge": "success"
     },
     "tags": [
       "Patch"
@@ -89,66 +109,46 @@
     "read_time": "1 min read"
   },
   {
-    "id": 6,
-    "title": "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero",
-    "source": "Eurogamer",
-    "summary": "Overwatch is continuing its hot streak of unexpected collaborations, this time with an upcoming Fallout crossover that should be landing during the shooter's Season 6: Chasing Shadows. Read more...",
-    "date": "Mon, 07 Dec 2026 20:18:10 +0000",
-    "link": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.25,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 7,
-    "title": "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio",
+    "title": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
     "source": "Eurogamer",
-    "summary": "Original Halo co-creator and art director Marcus Lehto - often cited as the father of Master Chief thanks to his work designing and re-designing the sci-fi mascot - is down to chat with the series' new stewards. Read more...",
-    "date": "Mon, 07 Dec 2026 19:31:30 +0000",
-    "link": "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio",
+    "summary": "Screenshots allegedly from the Star Wars: Knights of the Old Republic remake have appeared online ahead of the game's rumoured re-reveal at The Game Awards later this week. Read more...",
+    "date": "Tue, 08 Dec 2026 12:19:50 +0000",
+    "link": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.21,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.1,
+      "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Remake"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 8,
-    "title": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
+    "title": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
     "source": "Eurogamer",
-    "summary": "There'll be no BlizzCon event in 2027, Blizzard has revealed. The next Blizzard fan convention will skip a year and return in 2028 on the weekend of 18th-19th November. Read more...",
-    "date": "Mon, 07 Dec 2026 18:00:00 +0000",
-    "link": "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard",
+    "summary": "A sequel to Back 4 Blood, neatly titled Back 4 Blood 2, appears to have leaked. A listing of an upcoming closed beta test for the game popped up on Steam, suggesting an impending release. Read more...",
+    "date": "Tue, 08 Dec 2026 11:11:20 +0000",
+    "link": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.25,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.01,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Steam"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
-    "title": "The R-Rated Batman Movie That Gets Bane Right Is Now Streaming on HBO Max",
+    "title": "All active Petit Planet codes list",
     "source": "Polygon",
-    "summary": "The faithful adaptation of the classic comic does justice to one of Batman's most terrifying villains.",
-    "date": "Tue, 08 Dec 2026 09:04:18 GMT",
-    "link": "https://www.polygon.com/batman-knightfall-part-1-streaming-hbo-max-bane-dark-knight-rises/",
+    "summary": "Petit Planet codes give you free currency like Sea Whistles and Lucasprouts. These are all the active Petit Planet codes and how to redeem them",
+    "date": "Tue, 08 Dec 2026 22:22:02 GMT",
+    "link": "https://www.polygon.com/petit-planet-codes-list-redeem-how-to/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.04,
@@ -162,15 +162,15 @@
   },
   {
     "id": 10,
-    "title": "GTA 6’s Capri Is a Perfect Parody of Snooty Boomer Enclaves",
+    "title": "Where to find bulletproof cars in GTA 6",
     "source": "Polygon",
-    "summary": "GTA 6’s fanciest small town, Capri, located on the west coast of Leonida, is indulgent, infuriating, and enviable at once.",
-    "date": "Tue, 08 Dec 2026 00:30:17 GMT",
-    "link": "https://www.polygon.com/gta-6-capri-rich-boomers/",
+    "summary": "GTA 6's bulletproof cars make it easier to ride out difficult situations. Here's where to find bulletproof cars in GTA 6",
+    "date": "Tue, 08 Dec 2026 22:16:32 GMT",
+    "link": "https://www.polygon.com/gta-6-bulletproof-cars-how-to-get/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.05,
-      "badge": "info"
+      "label": "Critical / Mixed",
+      "score": -0.5,
+      "badge": "danger"
     },
     "tags": [
       "Gaming",
@@ -180,32 +180,32 @@
   },
   {
     "id": 11,
-    "title": "Ubisoft Gets Called Out Inside New Rayman Game With Hidden Anti-AI Screed",
+    "title": "PlayStation Officially Sets Final Deadline for Physical Game Discs",
     "source": "Polygon",
-    "summary": "Rayman Legends Retold includes a hidden message from a game dev that lashes out at publisher Ubisoft over AI and remote work.",
-    "date": "Mon, 07 Dec 2026 23:45:16 GMT",
-    "link": "https://www.polygon.com/rayman-legends-retold-easter-egg-anti-ai-ubisoft/",
+    "summary": "Sony has set a cutoff date for physical game discs production, cementing a digital-only future for 2028 and beyond.",
+    "date": "Tue, 08 Dec 2026 21:55:21 GMT",
+    "link": "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/",
     "sentiment": {
       "label": "Critical / Mixed",
-      "score": -0.18,
+      "score": -0.13,
       "badge": "danger"
     },
     "tags": [
-      "AI"
+      "PlayStation"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 12,
-    "title": "The Simpsons Officially Returns to Movie Theaters in 2027 to Battle The Simpsons",
+    "title": "Netflix's New Military Thriller Officially Becomes Massive Streaming Hit Against All Odds",
     "source": "Polygon",
-    "summary": "The Simpsons vs The Future: The Movie gets its first trailer and a new 2027 release date in the style of Avengers: Doomsday.",
-    "date": "Mon, 07 Dec 2026 22:02:52 GMT",
-    "link": "https://www.polygon.com/the-simpsons-movie-2-vs-the-future-2027/",
+    "summary": "Jed Mercurio’s Trinity is a Netflix hit, even as critics and audiences tear apart the new military thriller.",
+    "date": "Tue, 08 Dec 2026 21:08:14 GMT",
+    "link": "https://www.polygon.com/trinity-netflix-streaming-success-december-2026/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.13,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.01,
+      "badge": "info"
     },
     "tags": [
       "Gaming",
@@ -215,32 +215,32 @@
   },
   {
     "id": 13,
-    "title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
+    "title": "5 months after it was cut loose by Xbox, Compulsion Games gets some good news: 'South of Midnight is coming to TV!'",
     "source": "PC Gamer",
-    "summary": "The hidden message is unlocked with a complex cheat code and delivered via the text-to-speech accessibility feature.",
-    "date": "Tue, 08 Dec 2026 00:39:07 +0000",
-    "link": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
+    "summary": "The studio is partnering with Higher Ground Productions and Gina Prince-Bythewood's Undisputed Cinema on the project.",
+    "date": "Tue, 08 Dec 2026 22:33:13 +0000",
+    "link": "https://www.pcgamer.com/movies-tv/5-months-after-it-was-cut-loose-by-xbox-compulsion-games-gets-some-good-news-south-of-midnight-is-coming-to-tv/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.07,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.35,
+      "badge": "success"
     },
     "tags": [
-      "AI"
+      "Xbox"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 14,
-    "title": "How to get the Buckingham Windsor Drop in GTA 6",
+    "title": "Bungie's head of product says frustration over Destiny's fate is 'justified'",
     "source": "PC Gamer",
-    "summary": "This stately ride is another luxury car on Randy's wishlist.",
-    "date": "Mon, 07 Dec 2026 23:37:10 +0000",
-    "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location/",
+    "summary": "The studio's chief strategist says restoring Destiny is a \"life mission.\"",
+    "date": "Tue, 08 Dec 2026 22:19:30 +0000",
+    "link": "https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.4,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -250,33 +250,33 @@
   },
   {
     "id": 15,
-    "title": "How to get the Pfister Growler in GTA 6",
+    "title": "Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch",
     "source": "PC Gamer",
-    "summary": "Randy wants this car and it's one of the easiest to get.",
-    "date": "Mon, 07 Dec 2026 22:47:19 +0000",
-    "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pfister-growler-location/",
+    "summary": "Grinding Gear Games is preparing the action RPG to finally leave early access later this week.",
+    "date": "Tue, 08 Dec 2026 21:46:07 +0000",
+    "link": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.2,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.03,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "RPG",
+      "Patch"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 16,
-    "title": "BlizzCon won't be back until November 2028",
+    "title": "Amazon's Fallout reality show is going full Traitors, but in a Vault",
     "source": "PC Gamer",
-    "summary": "After making its big return in 2026, Blizzard's big festival is going to be a no-show in '27.",
-    "date": "Mon, 07 Dec 2026 22:20:34 +0000",
-    "link": "https://www.pcgamer.com/games/blizzcon-wont-be-back-until-november-2028/",
+    "summary": "Fallout Shelter: The Experiment begins in January.",
+    "date": "Tue, 08 Dec 2026 19:53:42 +0000",
+    "link": "https://www.pcgamer.com/movies-tv/amazons-fallout-reality-show-is-going-full-traitors-but-in-a-vault/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.35,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -286,50 +286,14 @@
   },
   {
     "id": 17,
-    "title": "Obsession Star Inde Navarrette Played GTA 6 To “Calm Down” Ahead Of Golden Globe Nominations",
+    "title": "South Of Midnight TV Show Announced, Obamas Producing Via Higher Ground",
     "source": "GameSpot",
-    "summary": "Actor Inde Navarrette received her first-ever Golden Globe nomination for her starring role in the indie horror hit Obsession, and the night before the nominations were revealed, she turned to video games to calm her nerves.\nSpeaking to Variety, Navarrette said she was \"so nervous\" on December 6, ju...",
-    "date": "Mon, 07 Dec 2026 21:07:37 +0000",
-    "link": "https://www.gamespot.com/articles/obsession-star-inde-navarrette-played-gta-6-to-calm-down-ahead-of-golden-globe-nominations/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.17,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 18,
-    "title": "You’ll Be Sitting In This Expensive Halo Chair For A Few Years Until The Next Game Arrives",
-    "source": "GameSpot",
-    "summary": "The future of Halo is coming into focus, as Microsoft has shifted the series to Activision and assigned a new team, Methodical Games, to make the next entry in the sci-fi series. It's going to be a while until that game arrives, but you don't have to wait much longer to order a slick-looking--and ve...",
-    "date": "Mon, 07 Dec 2026 20:13:35 +0000",
-    "link": "https://www.gamespot.com/articles/youll-be-sitting-in-this-expensive-halo-chair-for-a-few-years-until-the-next-game-arrives/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.13,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 19,
-    "title": "BlizzCon Will Skip 2027, But Franchise Showcases Will Return",
-    "source": "GameSpot",
-    "summary": "Developer Blizzard's fan convention BlizzCon will take 2027 off, but fans of its games will still get updates on what's next for World of Warcraft, Diablo, and Overwatch via dedicated showcases next year.\nBlizzard announced in a year-end blog there won't be a BlizzCon in 2027, but the convention wil...",
-    "date": "Mon, 07 Dec 2026 18:00:00 +0000",
-    "link": "https://www.gamespot.com/articles/blizzcon-will-skip-2027-but-franchise-showcases-will-return/",
+    "summary": "Compulsion Games has announced that its well-regarded action-adventure game South of Midnight has secured a transmedia deal for a TV version of the game. \nThe Canadian studio partnered with Higher Ground and Undisputed Cinema for the project, with Gina Prince-Bythewood (Love & Basketball) and Greg R...",
+    "date": "Tue, 08 Dec 2026 21:01:55 +0000",
+    "link": "https://www.gamespot.com/articles/south-of-midnight-tv-show-announced-obamas-producing-via-higher-ground/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.0,
+      "score": 0.04,
       "badge": "info"
     },
     "tags": [
@@ -339,15 +303,51 @@
     "read_time": "1 min read"
   },
   {
-    "id": 20,
-    "title": "GTA 6 Is Bigger Than Christmas (Music)",
+    "id": 18,
+    "title": "Warframe’s Rebb Ford Talks Surviving Live-Service Challenges Without “Turning Into A Piece Of Shit”",
     "source": "GameSpot",
-    "summary": "The latest Billboard charts have landed, and Grand Theft Auto 6's official album remained No. 1 on the Billboard 200 chart. In its first week, it was also No. 1, and that was notable because no other game soundtrack had ever debuted atop the charts.\nGTA 6's album is now the first soundtrack for anyt...",
-    "date": "Mon, 07 Dec 2026 17:59:30 +0000",
-    "link": "https://www.gamespot.com/articles/gta-6-is-bigger-than-christmas-music/",
+    "summary": "These days, live-service titles rarely die of old age. Instead, they burn out--oftentimes in a blaze of crunch, overly-optimistic roadmaps, and severed community trust. Yet nearly 14 years after Warframe first arrived onto PC as a scrappy, free-to-play \"Hail Mary\" from Digital Extremes, the game isn...",
+    "date": "Tue, 08 Dec 2026 20:54:22 +0000",
+    "link": "https://www.gamespot.com/articles/warframes-rebb-ford-talks-surviving-live-service-challenges-without-turning-into-a-piece-of-shit/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.02,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 19,
+    "title": "First Trailer For Fallout Reality Show Has 30 People Competing To Win $1 Million",
+    "source": "GameSpot",
+    "summary": "Prime Video has released the first trailer for Fallout Shelter: The Experiment, an upcoming reality competition series where 30 people take part in various post-apocalyptic drills until one person remains. That person will win $1 million.\nThe series features 30 people, and they're divided into two v...",
+    "date": "Tue, 08 Dec 2026 20:26:43 +0000",
+    "link": "https://www.gamespot.com/articles/first-trailer-for-fallout-reality-show-has-30-people-competing-to-win-1-million/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.21,
+      "score": 0.42,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 20,
+    "title": "Star Wars Is Magic: The Gathering’s Next Universes Beyond Expansion",
+    "source": "GameSpot",
+    "summary": "After a year with seven new expansions to Magic: The Gathering's card pool, players are now turning their attention to 2027. Four of the six planned expansions had been revealed, but today Wizards of the Coast has announced a fifth: Star Wars is coming to MTG next year.\nThe announcement came via a 4...",
+    "date": "Tue, 08 Dec 2026 19:33:02 +0000",
+    "link": "https://www.gamespot.com/articles/star-wars-is-magic-the-gatherings-next-universes-beyond-expansion/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.23,
       "badge": "success"
     },
     "tags": [
