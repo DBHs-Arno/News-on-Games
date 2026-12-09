@@ -1,73 +1,72 @@
 [
   {
     "id": 1,
-    "title": "Save 30% On the LEGO Gingerbread AT-AT Walker and Score the True Find: Gingerbread Darth Vader",
+    "title": "Marvel’s Spider-Man 2 Is on Sale for Just $20 in Best Buy’s 12 Days of Gaming Sale",
     "source": "IGN",
-    "summary": "'Tis the season.",
-    "date": "Tue, 8 Dec 2026 19:55:00 +0000",
-    "link": "https://www.ign.com/articles/lego-gingerbread-at-at-walker-deal-holiday-gift-idea-2026",
+    "summary": "As part of Best Buy's 12 Days of Gaming Sale, Marvel’s Spider-Man 2 on PS5 has been discounted to $19.99 for one day only. That's $50 off its original list price of $69.99.",
+    "date": "Wed, 9 Dec 2026 08:20:28 +0000",
+    "link": "https://www.ign.com/articles/marvels-spider-man-2-is-on-sale-for-just-20-in-best-buys-12-days-of-gaming-sale",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.35,
+      "score": 0.59,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "Marvel's Nova Movie Finds Its Director in Michael Waldron",
+    "title": "Save 25% Off SCUF's Valor Pro Wireless TMR Pro-Grade Gaming Controller for PC and Xbox",
     "source": "IGN",
-    "summary": "Marvel Studios has confirmed Loki and Doctor Strange in the Multiverse of Madness writer Michael Waldron as the director for its Nova movie.",
-    "date": "Tue, 8 Dec 2026 19:45:40 +0000",
-    "link": "https://www.ign.com/articles/marvels-nova-movie-finds-its-director-in-michael-waldron",
+    "summary": "There aren't many better gifts for the hardcore gamer than an endgame controller.",
+    "date": "Wed, 9 Dec 2026 01:50:00 +0000",
+    "link": "https://www.ign.com/articles/scuf-valor-pro-gaming-controller-deal-december-2026",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.18,
+      "score": 0.5,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Xbox"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "GTA 6 Has a Massive Conspiracy That Is Sending Fans All Over the Map Trying to Connect the Dots",
+    "title": "Ex-DC Studios Boss James Gunn Reportedly Attempted to Merge Robert Pattinson's Batman into His DC Universe, Upsetting Matt Reeves",
     "source": "IGN",
-    "summary": "There's a massive GTA 6 conspiracy that is sending fans all around Leonida in hopes of tying various clues together.",
-    "date": "Tue, 8 Dec 2026 19:42:48 +0000",
-    "link": "https://www.ign.com/articles/gta-6-gliding-man-conspiracy-easter-egg-firewatch-towers",
+    "summary": "The Batman director Matt Reeves reportedly had tensions with ex-DC Studios boss James Gunn and Peter Safran over using Robert Pattinson in the DCU.",
+    "date": "Wed, 9 Dec 2026 00:43:45 +0000",
+    "link": "https://www.ign.com/articles/ex-dc-studios-boss-james-gunn-reportedly-attempted-to-merge-robert-pattinsons-batman-into-his-dc-universe-upsetting-matt-reeves",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.0,
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "Leon Kennedy, Lucia Caminos Enter Pornhub’s Top 10 Most-Searched Video Game Characters of 2026",
+    "title": "Proton’s Holiday Deal Brings Our Favorite VPN Down to Its Lowest Price Yet",
     "source": "IGN",
-    "summary": "Leon Kennedy has officially made his way into the list of Pornhub’s most-searched video game characters of 2026, alongside newcomer Lucia Caminos thanks to her debut in GTA 6.",
-    "date": "Tue, 8 Dec 2026 19:34:31 +0000",
-    "link": "https://www.ign.com/articles/leon-kennedy-lucia-caminos-enter-pornhubs-top-10-most-searched-video-game-characters-of-2026",
+    "summary": "Get two years for 70% off.",
+    "date": "Wed, 9 Dec 2026 00:35:00 +0000",
+    "link": "https://www.ign.com/articles/proton-black-friday-deal-brings-our-favorite-vpn-down-to-its-lowest-price-yet",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.03,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.17,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -84,9 +83,9 @@
       "badge": "danger"
     },
     "tags": [
-      "Unreal Engine",
-      "PlayStation",
       "Xbox",
+      "PlayStation",
+      "Unreal Engine",
       "Nintendo"
     ],
     "read_time": "1 min read"
@@ -144,6 +143,42 @@
   },
   {
     "id": 9,
+    "title": "40 Years Ago, Frank Miller Wrote the Comic That Inspired Batman’s Most Brutal Movi",
+    "source": "Polygon",
+    "summary": "Revisit Frank Miller’s Batman legacy with The Dark Knight Returns, a brutal two-part animated adaptation you can watch for free on YouTube.",
+    "date": "Wed, 09 Dec 2026 09:04:18 GMT",
+    "link": "https://www.polygon.com/frank-miller-batman-the-dark-knight-returns-animated-movie-streaming/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.12,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "5 Best Forgotten 'Peanuts' Characters Who Deserved Better",
+    "source": "Polygon",
+    "summary": "Charles Schulz’s comic strip Peanuts featured many characters that were only there for a short time. Here are the 5 best forgotten characters.",
+    "date": "Wed, 09 Dec 2026 09:00:18 GMT",
+    "link": "https://www.polygon.com/peanuts-best-forgotten-characters/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.46,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
     "title": "All active Petit Planet codes list",
     "source": "Polygon",
     "summary": "Petit Planet codes give you free currency like Sea Whistles and Lucasprouts. These are all the active Petit Planet codes and how to redeem them",
@@ -155,13 +190,13 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 10,
+    "id": 12,
     "title": "Where to find bulletproof cars in GTA 6",
     "source": "Polygon",
     "summary": "GTA 6's bulletproof cars make it easier to ride out difficult situations. Here's where to find bulletproof cars in GTA 6",
@@ -173,48 +208,66 @@
       "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "PlayStation Officially Sets Final Deadline for Physical Game Discs",
-    "source": "Polygon",
-    "summary": "Sony has set a cutoff date for physical game discs production, cementing a digital-only future for 2028 and beyond.",
-    "date": "Tue, 08 Dec 2026 21:55:21 GMT",
-    "link": "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.13,
-      "badge": "danger"
-    },
-    "tags": [
-      "PlayStation"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "Netflix's New Military Thriller Officially Becomes Massive Streaming Hit Against All Odds",
-    "source": "Polygon",
-    "summary": "Jed Mercurio’s Trinity is a Netflix hit, even as critics and audiences tear apart the new military thriller.",
-    "date": "Tue, 08 Dec 2026 21:08:14 GMT",
-    "link": "https://www.polygon.com/trinity-netflix-streaming-success-december-2026/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.01,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 13,
+    "title": "Frank Miller, creator of Batman: The Dark Knight Returns, has died",
+    "source": "PC Gamer",
+    "summary": "His influence spread throughout popular culture.",
+    "date": "Wed, 09 Dec 2026 02:23:59 +0000",
+    "link": "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.22,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "Nvidia is being sued for rehiring Jensen Huang as CEO",
+    "source": "PC Gamer",
+    "summary": "The suit says Huang and the Nvidia board breached their fiduciary duty by lying about his affair with a suspected Chinese intelligence asset, and then hiring him back without a proper investigation.",
+    "date": "Tue, 08 Dec 2026 23:51:19 +0000",
+    "link": "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "Nvidia"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "Fresh from a Star Trek crossover, Magic: The Gathering announces multiple Star Wars sets are coming",
+    "source": "PC Gamer",
+    "summary": "\"I tap Tatooine and play High Ground on Biddy Blas.\"",
+    "date": "Tue, 08 Dec 2026 23:02:17 +0000",
+    "link": "https://www.pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.24,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 16,
     "title": "5 months after it was cut loose by Xbox, Compulsion Games gets some good news: 'South of Midnight is coming to TV!'",
     "source": "PC Gamer",
     "summary": "The studio is partnering with Higher Ground Productions and Gina Prince-Bythewood's Undisputed Cinema on the project.",
@@ -231,60 +284,6 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
-    "title": "Bungie's head of product says frustration over Destiny's fate is 'justified'",
-    "source": "PC Gamer",
-    "summary": "The studio's chief strategist says restoring Destiny is a \"life mission.\"",
-    "date": "Tue, 08 Dec 2026 22:19:30 +0000",
-    "link": "https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.4,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch",
-    "source": "PC Gamer",
-    "summary": "Grinding Gear Games is preparing the action RPG to finally leave early access later this week.",
-    "date": "Tue, 08 Dec 2026 21:46:07 +0000",
-    "link": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.03,
-      "badge": "info"
-    },
-    "tags": [
-      "RPG",
-      "Patch"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "Amazon's Fallout reality show is going full Traitors, but in a Vault",
-    "source": "PC Gamer",
-    "summary": "Fallout Shelter: The Experiment begins in January.",
-    "date": "Tue, 08 Dec 2026 19:53:42 +0000",
-    "link": "https://www.pcgamer.com/movies-tv/amazons-fallout-reality-show-is-going-full-traitors-but-in-a-vault/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.35,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 17,
     "title": "South Of Midnight TV Show Announced, Obamas Producing Via Higher Ground",
     "source": "GameSpot",
@@ -297,8 +296,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -315,8 +314,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -333,8 +332,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -351,8 +350,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   }
