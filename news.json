@@ -1,207 +1,11 @@
 [
   {
     "id": 1,
-    "title": "Marvel’s Spider-Man 2 Is on Sale for Just $20 in Best Buy’s 12 Days of Gaming Sale",
+    "title": "Anthony Mackie and Simu Liu Reveal One of Their Marvel Castmates Wore a 'Fake Butt' in Avengers: Doomsday",
     "source": "IGN",
-    "summary": "As part of Best Buy's 12 Days of Gaming Sale, Marvel’s Spider-Man 2 on PS5 has been discounted to $19.99 for one day only. That's $50 off its original list price of $69.99.",
-    "date": "Wed, 9 Dec 2026 08:20:28 +0000",
-    "link": "https://www.ign.com/articles/marvels-spider-man-2-is-on-sale-for-just-20-in-best-buys-12-days-of-gaming-sale",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.59,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 2,
-    "title": "Save 25% Off SCUF's Valor Pro Wireless TMR Pro-Grade Gaming Controller for PC and Xbox",
-    "source": "IGN",
-    "summary": "There aren't many better gifts for the hardcore gamer than an endgame controller.",
-    "date": "Wed, 9 Dec 2026 01:50:00 +0000",
-    "link": "https://www.ign.com/articles/scuf-valor-pro-gaming-controller-deal-december-2026",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.5,
-      "badge": "success"
-    },
-    "tags": [
-      "Xbox"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "Ex-DC Studios Boss James Gunn Reportedly Attempted to Merge Robert Pattinson's Batman into His DC Universe, Upsetting Matt Reeves",
-    "source": "IGN",
-    "summary": "The Batman director Matt Reeves reportedly had tensions with ex-DC Studios boss James Gunn and Peter Safran over using Robert Pattinson in the DCU.",
-    "date": "Wed, 9 Dec 2026 00:43:45 +0000",
-    "link": "https://www.ign.com/articles/ex-dc-studios-boss-james-gunn-reportedly-attempted-to-merge-robert-pattinsons-batman-into-his-dc-universe-upsetting-matt-reeves",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "Proton’s Holiday Deal Brings Our Favorite VPN Down to Its Lowest Price Yet",
-    "source": "IGN",
-    "summary": "Get two years for 70% off.",
-    "date": "Wed, 9 Dec 2026 00:35:00 +0000",
-    "link": "https://www.ign.com/articles/proton-black-friday-deal-brings-our-favorite-vpn-down-to-its-lowest-price-yet",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.17,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 5,
-    "title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
-    "source": "Eurogamer",
-    "summary": "Persona 4 Revival lands on Xbox, PlayStation and PC early next year, but Nintendo Switch 2 players are going to have to wait a little bit longer before they can get their hands on the game. Why? It seems like it's all down to a bit of fog. Read more...",
-    "date": "Tue, 08 Dec 2026 13:04:40 +0000",
-    "link": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.12,
-      "badge": "danger"
-    },
-    "tags": [
-      "Xbox",
-      "PlayStation",
-      "Unreal Engine",
-      "Nintendo"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 6,
-    "title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
-    "source": "Eurogamer",
-    "summary": "Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the game's biggest missions. Read more...",
-    "date": "Tue, 08 Dec 2026 12:21:30 +0000",
-    "link": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.16,
-      "badge": "success"
-    },
-    "tags": [
-      "Patch"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
-    "source": "Eurogamer",
-    "summary": "Screenshots allegedly from the Star Wars: Knights of the Old Republic remake have appeared online ahead of the game's rumoured re-reveal at The Game Awards later this week. Read more...",
-    "date": "Tue, 08 Dec 2026 12:19:50 +0000",
-    "link": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.1,
-      "badge": "danger"
-    },
-    "tags": [
-      "Remake"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
-    "source": "Eurogamer",
-    "summary": "A sequel to Back 4 Blood, neatly titled Back 4 Blood 2, appears to have leaked. A listing of an upcoming closed beta test for the game popped up on Steam, suggesting an impending release. Read more...",
-    "date": "Tue, 08 Dec 2026 11:11:20 +0000",
-    "link": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.01,
-      "badge": "info"
-    },
-    "tags": [
-      "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 9,
-    "title": "40 Years Ago, Frank Miller Wrote the Comic That Inspired Batman’s Most Brutal Movi",
-    "source": "Polygon",
-    "summary": "Revisit Frank Miller’s Batman legacy with The Dark Knight Returns, a brutal two-part animated adaptation you can watch for free on YouTube.",
-    "date": "Wed, 09 Dec 2026 09:04:18 GMT",
-    "link": "https://www.polygon.com/frank-miller-batman-the-dark-knight-returns-animated-movie-streaming/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.12,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "5 Best Forgotten 'Peanuts' Characters Who Deserved Better",
-    "source": "Polygon",
-    "summary": "Charles Schulz’s comic strip Peanuts featured many characters that were only there for a short time. Here are the 5 best forgotten characters.",
-    "date": "Wed, 09 Dec 2026 09:00:18 GMT",
-    "link": "https://www.polygon.com/peanuts-best-forgotten-characters/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.46,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "All active Petit Planet codes list",
-    "source": "Polygon",
-    "summary": "Petit Planet codes give you free currency like Sea Whistles and Lucasprouts. These are all the active Petit Planet codes and how to redeem them",
-    "date": "Tue, 08 Dec 2026 22:22:02 GMT",
-    "link": "https://www.polygon.com/petit-planet-codes-list-redeem-how-to/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.04,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "Where to find bulletproof cars in GTA 6",
-    "source": "Polygon",
-    "summary": "GTA 6's bulletproof cars make it easier to ride out difficult situations. Here's where to find bulletproof cars in GTA 6",
-    "date": "Tue, 08 Dec 2026 22:16:32 GMT",
-    "link": "https://www.polygon.com/gta-6-bulletproof-cars-how-to-get/",
+    "summary": "Anthony Mackie and Simu Liu exposed one of their castmates for wearing a prosthetic bum, crediting the built-in muscles of their superhero suit for making it look like they were draggin’ a wagon IRL.",
+    "date": "Thu, 10 Dec 2026 00:34:47 +0000",
+    "link": "https://www.ign.com/articles/anthony-mackie-and-simu-liu-reveal-one-of-their-marvel-castmates-wore-a-fake-butt-in-avengers-doomsday",
     "sentiment": {
       "label": "Critical / Mixed",
       "score": -0.5,
@@ -214,15 +18,210 @@
     "read_time": "1 min read"
   },
   {
-    "id": 13,
-    "title": "Frank Miller, creator of Batman: The Dark Knight Returns, has died",
-    "source": "PC Gamer",
-    "summary": "His influence spread throughout popular culture.",
-    "date": "Wed, 09 Dec 2026 02:23:59 +0000",
-    "link": "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/",
+    "id": 2,
+    "title": "Save 20% Off the LEGO One Piece The Baratie Floating Restaurant",
+    "source": "IGN",
+    "summary": "",
+    "date": "Thu, 10 Dec 2026 00:15:00 +0000",
+    "link": "https://www.ign.com/articles/lego-one-piece-baratie-floating-restaurant-deal-december-2026",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
+    "title": "The Elder Scrolls 3: Morrowind Joins Several Other Original Xbox Games in Getting Achievements",
+    "source": "IGN",
+    "summary": "The Elder Scrolls 3: Morrowind has joined a handful of other original Xbox games in getting achievements.",
+    "date": "Wed, 9 Dec 2026 23:25:06 +0000",
+    "link": "https://www.ign.com/articles/the-elder-scrolls-3-morrowind-joins-several-other-original-xbox-games-in-getting-achievements",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.1,
+      "badge": "info"
+    },
+    "tags": [
+      "Xbox"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 4,
+    "title": "Travis Scott Spotted Filming Music Video With GTA 6 Lucia Actress Manni L. Perez in Miami",
+    "source": "IGN",
+    "summary": "Travis Scott is filming a music video in Miami, and Manni L. Perez — the voice of Lucia Caminos from GTA 6 — is starring in it.",
+    "date": "Wed, 9 Dec 2026 23:19:38 +0000",
+    "link": "https://www.ign.com/articles/travis-scott-spotted-filming-music-video-with-gta-6-lucia-actress-manni-l-perez-in-miami",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 5,
+    "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
+    "source": "Eurogamer",
+    "summary": "Don't expect GTA 6 Online to come out until next summer at the earliest, according to a new report. Read more...",
+    "date": "Wed, 09 Dec 2026 20:19:10 +0000",
+    "link": "https://www.eurogamer.net/gta-6-online-summer-2027",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.22,
+      "score": 0.13,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
+    "title": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards",
+    "source": "Eurogamer",
+    "summary": "Marvel Rivals' next playable character is Dracula… or is he? A portion of the player base is convinced that Doctor Doom is actually next in line, waiting in the wings to claim his place on the roster during The Game Awards 2026 show. The evidence is certainly convincing, too. Read more...",
+    "date": "Wed, 09 Dec 2026 19:13:00 +0000",
+    "link": "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.05,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil",
+    "source": "Eurogamer",
+    "summary": "Almost ten years after Twin Peaks: The Return gave us perhaps the most extraordinary 18 hours of television ever made, Mark Frost and David Lynch's seminal TV series is being turned into a retro-inspired video game. Read more...",
+    "date": "Wed, 09 Dec 2026 19:12:10 +0000",
+    "link": "https://www.eurogamer.net/twin-peaks-the-game-announced",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
+    "title": "Here are our PS Plus Premium and Extra games for December",
+    "source": "Eurogamer",
+    "summary": "Sony has just revealed the games landing on PlayStation Plus Premium and Extra this December, and the newcomers include a good selection of newer favourites (like game of the year champ Astro Bot), as well a few bonafide classics (like Mass Effect: Legendary Edition.) Read more...",
+    "date": "Wed, 09 Dec 2026 17:45:40 +0000",
+    "link": "https://www.eurogamer.net/playstation-plus-december-2026-games",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.23,
+      "badge": "success"
+    },
+    "tags": [
+      "PlayStation"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 9,
+    "title": "10 Most Iconic Green Cards in Magic: The Gathering History",
+    "source": "Polygon",
+    "summary": "From sneaky combat tricks to board-shattering beasts, these 10 quintessential green cards show off Magic at its wildest.",
+    "date": "Thu, 10 Dec 2026 01:00:17 GMT",
+    "link": "https://www.polygon.com/mtg-best-green-cards-magic-the-gathering/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.27,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "The moment Mandy went viral... - GTA 6",
+    "source": "Polygon",
+    "summary": "What's the magic behind Mandy? Just ask her voice actress, Lexi Shoaibi!",
+    "date": "Thu, 10 Dec 2026 00:22:55 GMT",
+    "link": "https://www.polygon.com/video/the-moment-mandy-went-viral-gta-6/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027",
+    "source": "Polygon",
+    "summary": "Inscryption creator Daniel Mullins reveals new details on spiritual sequel Pony Island 2: Panda Circus at Day of the Devs.",
+    "date": "Wed, 09 Dec 2026 23:20:41 GMT",
+    "link": "https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.05,
+      "badge": "info"
+    },
+    "tags": [
+      "Steam"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "All outfits and how to unlock them in Pokémon Pokopia",
+    "source": "Polygon",
+    "summary": "If you want to fancy up your Ditto in Pokopia, here's where you can find the outfits and hairstyles around the island.",
+    "date": "Wed, 09 Dec 2026 22:01:19 GMT",
+    "link": "https://www.polygon.com/pokemon-pokopia-outfits-cosmetics-hair-unlock-locations/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect",
+    "source": "PC Gamer",
+    "summary": "Trailers, more trailers, and some trophies too.",
+    "date": "Thu, 10 Dec 2026 02:00:00 +0000",
+    "link": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.12,
       "badge": "success"
     },
     "tags": [
@@ -233,32 +232,33 @@
   },
   {
     "id": 14,
-    "title": "Nvidia is being sued for rehiring Jensen Huang as CEO",
+    "title": "How to pull off the perfect Cartel Heist in GTA 6",
     "source": "PC Gamer",
-    "summary": "The suit says Huang and the Nvidia board breached their fiduciary duty by lying about his affair with a suspected Chinese intelligence asset, and then hiring him back without a proper investigation.",
-    "date": "Tue, 08 Dec 2026 23:51:19 +0000",
-    "link": "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/",
+    "summary": "Steal more cash, keep the crew alive, and avoid long escape sequences.",
+    "date": "Thu, 10 Dec 2026 00:41:20 +0000",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.39,
+      "badge": "success"
     },
     "tags": [
-      "Nvidia"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 15,
-    "title": "Fresh from a Star Trek crossover, Magic: The Gathering announces multiple Star Wars sets are coming",
+    "title": "Lucasfilm Games veteran Hal Barwood has died",
     "source": "PC Gamer",
-    "summary": "\"I tap Tatooine and play High Ground on Biddy Blas.\"",
-    "date": "Tue, 08 Dec 2026 23:02:17 +0000",
-    "link": "https://www.pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming/",
+    "summary": "After helping George Lucas launch his film career, Barwood made the move to Lucasfilm Games where he headed up Indiana Jones and the Fate of Atlantis.",
+    "date": "Wed, 09 Dec 2026 21:52:13 +0000",
+    "link": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.24,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
       "News",
@@ -268,68 +268,67 @@
   },
   {
     "id": 16,
-    "title": "5 months after it was cut loose by Xbox, Compulsion Games gets some good news: 'South of Midnight is coming to TV!'",
+    "title": "Heck yeah, another word nerd game about deduction and translation has me hooked",
     "source": "PC Gamer",
-    "summary": "The studio is partnering with Higher Ground Productions and Gina Prince-Bythewood's Undisputed Cinema on the project.",
-    "date": "Tue, 08 Dec 2026 22:33:13 +0000",
-    "link": "https://www.pcgamer.com/movies-tv/5-months-after-it-was-cut-loose-by-xbox-compulsion-games-gets-some-good-news-south-of-midnight-is-coming-to-tv/",
+    "summary": "The Archives of Trevosa makes it so fun seeing my own \"king???\" appear in a bunch of mysterious documents.",
+    "date": "Wed, 09 Dec 2026 20:25:38 +0000",
+    "link": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.35,
+      "score": 0.12,
       "badge": "success"
     },
     "tags": [
-      "Xbox"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 17,
-    "title": "South Of Midnight TV Show Announced, Obamas Producing Via Higher Ground",
+    "title": "Black Friday 2026 Console Sales: Which Platform Did The Best?",
     "source": "GameSpot",
-    "summary": "Compulsion Games has announced that its well-regarded action-adventure game South of Midnight has secured a transmedia deal for a TV version of the game. \nThe Canadian studio partnered with Higher Ground and Undisputed Cinema for the project, with Gina Prince-Bythewood (Love & Basketball) and Greg R...",
-    "date": "Tue, 08 Dec 2026 21:01:55 +0000",
-    "link": "https://www.gamespot.com/articles/south-of-midnight-tv-show-announced-obamas-producing-via-higher-ground/",
+    "summary": "The Black Friday shopping period has come and gone, but which systems sold the best during the period? Circana has published new data that shows the Nintendo Switch 2 was No. 1 for the week that ended November 28.\nAs relayed by Mat Piscatella, the Switch 2 made up 45% of total Black Friday week unit...",
+    "date": "Wed, 09 Dec 2026 20:47:43 +0000",
+    "link": "https://www.gamespot.com/articles/black-friday-2026-console-sales-which-platform-did-the-best/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.23,
+      "badge": "success"
+    },
+    "tags": [
+      "Nintendo"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 18,
+    "title": "Cyberpunk 2077 Won’t Get Another Expansion, Dev Says, But The Studio Also Said That About Witcher 3",
+    "source": "GameSpot",
+    "summary": "CD Projekt Red has doubled down on its position that it will not release any more expansions for Cyberpunk 2077. However, some people are still holding out hope because the company said the same thing about The Witcher 3 and then announced a new expansion, Songs of the Past.\nCFO Piotr Nielubowicz to...",
+    "date": "Wed, 09 Dec 2026 19:55:21 +0000",
+    "link": "https://www.gamespot.com/articles/cyberpunk-2077-wont-get-another-expansion-dev-says-but-the-studio-also-said-that-about-witcher-3/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.04,
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 18,
-    "title": "Warframe’s Rebb Ford Talks Surviving Live-Service Challenges Without “Turning Into A Piece Of Shit”",
-    "source": "GameSpot",
-    "summary": "These days, live-service titles rarely die of old age. Instead, they burn out--oftentimes in a blaze of crunch, overly-optimistic roadmaps, and severed community trust. Yet nearly 14 years after Warframe first arrived onto PC as a scrappy, free-to-play \"Hail Mary\" from Digital Extremes, the game isn...",
-    "date": "Tue, 08 Dec 2026 20:54:22 +0000",
-    "link": "https://www.gamespot.com/articles/warframes-rebb-ford-talks-surviving-live-service-challenges-without-turning-into-a-piece-of-shit/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.02,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
+      "Cyberpunk"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 19,
-    "title": "First Trailer For Fallout Reality Show Has 30 People Competing To Win $1 Million",
+    "title": "A Longtime Mass Effect Fan Is Now Writing Amazon’s TV Adaptation",
     "source": "GameSpot",
-    "summary": "Prime Video has released the first trailer for Fallout Shelter: The Experiment, an upcoming reality competition series where 30 people take part in various post-apocalyptic drills until one person remains. That person will win $1 million.\nThe series features 30 people, and they're divided into two v...",
-    "date": "Tue, 08 Dec 2026 20:26:43 +0000",
-    "link": "https://www.gamespot.com/articles/first-trailer-for-fallout-reality-show-has-30-people-competing-to-win-1-million/",
+    "summary": "A Mass Effect TV series is in development at Prime Video, and we’ve learned another detail.\nAccording to Variety, Greg Rucka, a comic book veteran known for his work on Superman, Batman, and Wonder Woman, and the writer of the movie The Old Guard, is currently working on the Mass Effect show. \nRucka...",
+    "date": "Wed, 09 Dec 2026 17:16:07 +0000",
+    "link": "https://www.gamespot.com/articles/a-longtime-mass-effect-fan-is-now-writing-amazons-tv-adaptation/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.42,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.09,
+      "badge": "info"
     },
     "tags": [
       "News",
@@ -339,19 +338,18 @@
   },
   {
     "id": 20,
-    "title": "Star Wars Is Magic: The Gathering’s Next Universes Beyond Expansion",
+    "title": "PlayStation Plus Game Catalog Adds GOTY Winner Astro Bot In December",
     "source": "GameSpot",
-    "summary": "After a year with seven new expansions to Magic: The Gathering's card pool, players are now turning their attention to 2027. Four of the six planned expansions had been revealed, but today Wizards of the Coast has announced a fifth: Star Wars is coming to MTG next year.\nThe announcement came via a 4...",
-    "date": "Tue, 08 Dec 2026 19:33:02 +0000",
-    "link": "https://www.gamespot.com/articles/star-wars-is-magic-the-gatherings-next-universes-beyond-expansion/",
+    "summary": "The final batch of games for the PlayStation Plus Game Catalog in 2026 has been revealed, and this month, PS Plus Essential and Premium subscribers can grab nine games in total. These will be available starting December 15, but in the US and the UK, several of these games will be out a little later ...",
+    "date": "Wed, 09 Dec 2026 16:37:25 +0000",
+    "link": "https://www.gamespot.com/articles/playstation-plus-game-catalog-games-for-december-2026/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.23,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.06,
+      "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "PlayStation"
     ],
     "read_time": "1 min read"
   }
