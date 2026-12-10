@@ -1,51 +1,337 @@
 [
   {
     "id": 1,
-    "title": "Anthony Mackie and Simu Liu Reveal One of Their Marvel Castmates Wore a 'Fake Butt' in Avengers: Doomsday",
+    "title": "Indiana Jones and the Cult of the Impaler Begins a New Era for the Iconic Hero",
     "source": "IGN",
-    "summary": "Anthony Mackie and Simu Liu exposed one of their castmates for wearing a prosthetic bum, crediting the built-in muscles of their superhero suit for making it look like they were draggin’ a wagon IRL.",
-    "date": "Thu, 10 Dec 2026 00:34:47 +0000",
-    "link": "https://www.ign.com/articles/anthony-mackie-and-simu-liu-reveal-one-of-their-marvel-castmates-wore-a-fake-butt-in-avengers-doomsday",
+    "summary": "Marvel Comics is finally developing new Indiana Jones stories, and it all starts in March 2027 with the Vlad Dracula-themed Indiana Jones and the Cult of the Impaler.",
+    "date": "Thu, 10 Dec 2026 20:00:00 +0000",
+    "link": "https://www.ign.com/articles/indiana-jones-and-the-cult-of-the-impaler-marvel-comics-preview",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.5,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.19,
+      "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "Save 20% Off the LEGO One Piece The Baratie Floating Restaurant",
+    "title": "Avengers: Doomsday Was Finished 'Maybe a Week and a Half Ago,' Director Anthony Russo Says",
     "source": "IGN",
-    "summary": "",
-    "date": "Thu, 10 Dec 2026 00:15:00 +0000",
-    "link": "https://www.ign.com/articles/lego-one-piece-baratie-floating-restaurant-deal-december-2026",
+    "summary": "Avengers: Doomsday is out in one week, but according to director Anthony Russo, they only finished working on it \"maybe a week and a half ago.\"",
+    "date": "Thu, 10 Dec 2026 19:51:06 +0000",
+    "link": "https://www.ign.com/articles/avengers-doomsday-was-finished-maybe-a-week-and-a-half-ago-director-anthony-russo-says",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.11,
+      "badge": "danger"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
+    "title": "The 2026 MacBook Air With New Apple M5 Chip Drops Below $1,000 for the Holidays",
+    "source": "IGN",
+    "summary": "The best MacBook for most people.",
+    "date": "Thu, 10 Dec 2026 19:50:00 +0000",
+    "link": "https://www.ign.com/articles/macbook-air-deal-december-2026",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.55,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 4,
+    "title": "New LEGO Museum Exhibition Will Feature Never-Before-Seen Archived Materials",
+    "source": "IGN",
+    "summary": "The LEGO Group is diving into the archives for a new exhibition at the Design Museum.",
+    "date": "Thu, 10 Dec 2026 19:47:34 +0000",
+    "link": "https://www.ign.com/articles/new-lego-museum-exhibition-will-feature-never-before-seen-archived-materials",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.14,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 5,
+    "title": "Control Resonant gets Steam demo alongside major update, adding a new difficulty, QSSR support on PS5, Photo Mode, and more",
+    "source": "Eurogamer",
+    "summary": "Remedy Entertainment has released a huge update for Control Resonant on PC, PS5 and Xbox Series X/S, adding QSSR upscaling on PS5, a new Story Mode difficulty, a Photo Mode, and more. Read more...",
+    "date": "Thu, 10 Dec 2026 15:18:20 +0000",
+    "link": "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.32,
+      "badge": "success"
+    },
+    "tags": [
+      "Steam",
+      "Xbox"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
+    "title": "CD Projekt Red reportedly developing \"AI-based tools\" to improve efficiency, but everything the player sees \"is created by people for people\"",
+    "source": "Eurogamer",
+    "summary": "CD Projekt Red, one of the world's largest and most successful game developers, is reportedly developing AI-based tools to improve its efficiency. However, the company insisted that everything the player sees in its games will be \"created by people for people\". Read more...",
+    "date": "Thu, 10 Dec 2026 13:53:10 +0000",
+    "link": "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.23,
+      "badge": "success"
+    },
+    "tags": [
+      "AI"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
+    "source": "Eurogamer",
+    "summary": "Prepare your pots of coffee, it's The Game Awards 2026, which takes place tonight at an ungodly hour for Europeans (though a more palatable time if you're in the Americas) and we'll be covering the news and announcements live as they happen, right here. Read more...",
+    "date": "Thu, 10 Dec 2026 12:55:00 +0000",
+    "link": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
+    "title": "Marathon player-numbers bounce back as the new PvE mode goes live in the update Symbiosis",
+    "source": "Eurogamer",
+    "summary": "This week, Marathon received its biggest update yet, Symbiosis - the game's first step in a transformation from a purely PvPvE extraction shooter to one that caters to both PvE and PvP players. Read more...",
+    "date": "Thu, 10 Dec 2026 11:52:00 +0000",
+    "link": "https://www.eurogamer.net/marathon-steam-numbers-boost-symbiosis-pve-update",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.12,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 9,
+    "title": "Brandon Sanderson’s The Fires of December Ending Explained: Who Is the Prophet and What’s Next for the Cosmere?",
+    "source": "Polygon",
+    "summary": "The ending of Brandon Sanderson’s The Fires of December explained, from the Prophet’s identity and Hoid’s mission to what’s next for the Cosmere.",
+    "date": "Thu, 10 Dec 2026 19:00:18 GMT",
+    "link": "https://www.polygon.com/brandon-sanderson-fires-of-december-ending-explained-cosmere/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.0,
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 3,
-    "title": "The Elder Scrolls 3: Morrowind Joins Several Other Original Xbox Games in Getting Achievements",
-    "source": "IGN",
-    "summary": "The Elder Scrolls 3: Morrowind has joined a handful of other original Xbox games in getting achievements.",
-    "date": "Wed, 9 Dec 2026 23:25:06 +0000",
-    "link": "https://www.ign.com/articles/the-elder-scrolls-3-morrowind-joins-several-other-original-xbox-games-in-getting-achievements",
+    "id": 10,
+    "title": "GTA 6's Best Chapter Is the One Players Don’t Want to Finish",
+    "source": "Polygon",
+    "summary": "PS5 stats, alongside viral TikTok and Reddit posts show GTA 6 fans are refusing to leave a specific part of Rockstar's open-world game",
+    "date": "Thu, 10 Dec 2026 19:00:18 GMT",
+    "link": "https://www.polygon.com/gta-6-chapter-3-2-im-not-leaving-trend-tiktok-reddit-gameplay-changes/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.2,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "The Mummy Officially Gets a New Release Before Book of the Dead",
+    "source": "Polygon",
+    "summary": "The Mummy returns to theaters next year with Book of the Dead, but a new comic will unveil an untold story in the series first",
+    "date": "Thu, 10 Dec 2026 18:31:13 GMT",
+    "link": "https://www.polygon.com/mummy-raise-the-dead-announced/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.05,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "Should you kill or spare Felipe in GTA 6?",
+    "source": "Polygon",
+    "summary": "Here's what happens if you spare Felipe during the \"Bad Driver!\" mission in GTA 6",
+    "date": "Thu, 10 Dec 2026 18:26:36 GMT",
+    "link": "https://www.polygon.com/gta-6-should-you-kill-spare-felipe-bad-driver/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.87,
+      "badge": "danger"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "WoW: Forever's new raid is demolishing players more than Blizzard intended: 'I think it's pretty safe to say the raids were a bit harder than we expected'",
+    "source": "PC Gamer",
+    "summary": "Nerfs are coming soon.",
+    "date": "Thu, 10 Dec 2026 21:26:45 +0000",
+    "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-new-raid-is-demolishing-players-more-than-blizzard-intended-i-think-its-pretty-safe-to-say-the-raids-were-a-bit-harder-than-we-expected/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.18,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "Get the world's first 'quadruple-A' game for free in the Epic Games Store's 2026 Holiday Sale",
+    "source": "PC Gamer",
+    "summary": "Epic's annual blowout is live now.",
+    "date": "Thu, 10 Dec 2026 21:26:28 +0000",
+    "link": "https://www.pcgamer.com/games/get-the-worlds-first-quadruple-a-game-for-free-in-the-epic-games-stores-2026-holiday-sale/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.1,
       "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "Arkheron devs kick off a last-ditch effort to save the game after player numbers spike following closure announcement",
+    "source": "PC Gamer",
+    "summary": "Bonfire Studios announced its closure earlier this week, but now the team is taking one final run at it.",
+    "date": "Thu, 10 Dec 2026 19:55:01 +0000",
+    "link": "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.1,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 16,
+    "title": "Here's the Path of Exile 2 release time for your region",
+    "source": "PC Gamer",
+    "summary": "The jam-packed free-to-play action RPG is finally leaving early access.",
+    "date": "Thu, 10 Dec 2026 18:37:05 +0000",
+    "link": "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "RPG"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 17,
+    "title": "BioShock Legacy Updates Expand The Trilogy With New Collectibles And More",
+    "source": "GameSpot",
+    "summary": "Out of nowhere, publisher 2K dropped a new BioShock bundle that comes with some welcome quality-of-life improvements, such as 4K visuals and a 60fps option for all three games. It also ships with some new collectibles that build upon the game's lore, and it's available now on PC and console.\nThe Bio...",
+    "date": "Thu, 10 Dec 2026 19:05:50 +0000",
+    "link": "https://www.gamespot.com/articles/bioshock-legacy-updates-expand-the-trilogy-with-new-collectibles-and-more/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.21,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 18,
+    "title": "GTA 6 Online Might Not Be Here For A While, Report Says",
+    "source": "GameSpot",
+    "summary": "Grand Theft Auto 6 launched in November and has performed exceptionally well, reportedly reaching 60 million copies sold in just 21 days. But a lot of people are interested in and excited about what's to come in terms of multiplayer. Those people may want to get comfortable because the next version ...",
+    "date": "Thu, 10 Dec 2026 17:14:13 +0000",
+    "link": "https://www.gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.37,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 19,
+    "title": "Xbox’s New Doombox Console Is Dressed Better Than You Are",
+    "source": "GameSpot",
+    "summary": "Your Xbox games library might be doomed, as Xbox has announced the Doombox. As part of a tie-in for the release of Marvel Studios' Avengers: Doomsday on December 18, one winner will receive this one-of-a-kind Xbox Series X|S console, decked out in the finest Latverian fashion. But will that winner b...",
+    "date": "Thu, 10 Dec 2026 16:21:57 +0000",
+    "link": "https://www.gamespot.com/articles/xboxs-new-doombox-console-is-dressed-better-than-you-are/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.32,
+      "badge": "success"
     },
     "tags": [
       "Xbox"
@@ -53,303 +339,20 @@
     "read_time": "1 min read"
   },
   {
-    "id": 4,
-    "title": "Travis Scott Spotted Filming Music Video With GTA 6 Lucia Actress Manni L. Perez in Miami",
-    "source": "IGN",
-    "summary": "Travis Scott is filming a music video in Miami, and Manni L. Perez — the voice of Lucia Caminos from GTA 6 — is starring in it.",
-    "date": "Wed, 9 Dec 2026 23:19:38 +0000",
-    "link": "https://www.ign.com/articles/travis-scott-spotted-filming-music-video-with-gta-6-lucia-actress-manni-l-perez-in-miami",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 5,
-    "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
-    "source": "Eurogamer",
-    "summary": "Don't expect GTA 6 Online to come out until next summer at the earliest, according to a new report. Read more...",
-    "date": "Wed, 09 Dec 2026 20:19:10 +0000",
-    "link": "https://www.eurogamer.net/gta-6-online-summer-2027",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.13,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 6,
-    "title": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards",
-    "source": "Eurogamer",
-    "summary": "Marvel Rivals' next playable character is Dracula… or is he? A portion of the player base is convinced that Doctor Doom is actually next in line, waiting in the wings to claim his place on the roster during The Game Awards 2026 show. The evidence is certainly convincing, too. Read more...",
-    "date": "Wed, 09 Dec 2026 19:13:00 +0000",
-    "link": "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.05,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil",
-    "source": "Eurogamer",
-    "summary": "Almost ten years after Twin Peaks: The Return gave us perhaps the most extraordinary 18 hours of television ever made, Mark Frost and David Lynch's seminal TV series is being turned into a retro-inspired video game. Read more...",
-    "date": "Wed, 09 Dec 2026 19:12:10 +0000",
-    "link": "https://www.eurogamer.net/twin-peaks-the-game-announced",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.07,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "Here are our PS Plus Premium and Extra games for December",
-    "source": "Eurogamer",
-    "summary": "Sony has just revealed the games landing on PlayStation Plus Premium and Extra this December, and the newcomers include a good selection of newer favourites (like game of the year champ Astro Bot), as well a few bonafide classics (like Mass Effect: Legendary Edition.) Read more...",
-    "date": "Wed, 09 Dec 2026 17:45:40 +0000",
-    "link": "https://www.eurogamer.net/playstation-plus-december-2026-games",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.23,
-      "badge": "success"
-    },
-    "tags": [
-      "PlayStation"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 9,
-    "title": "10 Most Iconic Green Cards in Magic: The Gathering History",
-    "source": "Polygon",
-    "summary": "From sneaky combat tricks to board-shattering beasts, these 10 quintessential green cards show off Magic at its wildest.",
-    "date": "Thu, 10 Dec 2026 01:00:17 GMT",
-    "link": "https://www.polygon.com/mtg-best-green-cards-magic-the-gathering/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.27,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "The moment Mandy went viral... - GTA 6",
-    "source": "Polygon",
-    "summary": "What's the magic behind Mandy? Just ask her voice actress, Lexi Shoaibi!",
-    "date": "Thu, 10 Dec 2026 00:22:55 GMT",
-    "link": "https://www.polygon.com/video/the-moment-mandy-went-viral-gta-6/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027",
-    "source": "Polygon",
-    "summary": "Inscryption creator Daniel Mullins reveals new details on spiritual sequel Pony Island 2: Panda Circus at Day of the Devs.",
-    "date": "Wed, 09 Dec 2026 23:20:41 GMT",
-    "link": "https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.05,
-      "badge": "info"
-    },
-    "tags": [
-      "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "All outfits and how to unlock them in Pokémon Pokopia",
-    "source": "Polygon",
-    "summary": "If you want to fancy up your Ditto in Pokopia, here's where you can find the outfits and hairstyles around the island.",
-    "date": "Wed, 09 Dec 2026 22:01:19 GMT",
-    "link": "https://www.polygon.com/pokemon-pokopia-outfits-cosmetics-hair-unlock-locations/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect",
-    "source": "PC Gamer",
-    "summary": "Trailers, more trailers, and some trophies too.",
-    "date": "Thu, 10 Dec 2026 02:00:00 +0000",
-    "link": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.12,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "How to pull off the perfect Cartel Heist in GTA 6",
-    "source": "PC Gamer",
-    "summary": "Steal more cash, keep the crew alive, and avoid long escape sequences.",
-    "date": "Thu, 10 Dec 2026 00:41:20 +0000",
-    "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.39,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "Lucasfilm Games veteran Hal Barwood has died",
-    "source": "PC Gamer",
-    "summary": "After helping George Lucas launch his film career, Barwood made the move to Lucasfilm Games where he headed up Indiana Jones and the Fate of Atlantis.",
-    "date": "Wed, 09 Dec 2026 21:52:13 +0000",
-    "link": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "Heck yeah, another word nerd game about deduction and translation has me hooked",
-    "source": "PC Gamer",
-    "summary": "The Archives of Trevosa makes it so fun seeing my own \"king???\" appear in a bunch of mysterious documents.",
-    "date": "Wed, 09 Dec 2026 20:25:38 +0000",
-    "link": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.12,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 17,
-    "title": "Black Friday 2026 Console Sales: Which Platform Did The Best?",
-    "source": "GameSpot",
-    "summary": "The Black Friday shopping period has come and gone, but which systems sold the best during the period? Circana has published new data that shows the Nintendo Switch 2 was No. 1 for the week that ended November 28.\nAs relayed by Mat Piscatella, the Switch 2 made up 45% of total Black Friday week unit...",
-    "date": "Wed, 09 Dec 2026 20:47:43 +0000",
-    "link": "https://www.gamespot.com/articles/black-friday-2026-console-sales-which-platform-did-the-best/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.23,
-      "badge": "success"
-    },
-    "tags": [
-      "Nintendo"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 18,
-    "title": "Cyberpunk 2077 Won’t Get Another Expansion, Dev Says, But The Studio Also Said That About Witcher 3",
-    "source": "GameSpot",
-    "summary": "CD Projekt Red has doubled down on its position that it will not release any more expansions for Cyberpunk 2077. However, some people are still holding out hope because the company said the same thing about The Witcher 3 and then announced a new expansion, Songs of the Past.\nCFO Piotr Nielubowicz to...",
-    "date": "Wed, 09 Dec 2026 19:55:21 +0000",
-    "link": "https://www.gamespot.com/articles/cyberpunk-2077-wont-get-another-expansion-dev-says-but-the-studio-also-said-that-about-witcher-3/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.04,
-      "badge": "info"
-    },
-    "tags": [
-      "Cyberpunk"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 19,
-    "title": "A Longtime Mass Effect Fan Is Now Writing Amazon’s TV Adaptation",
-    "source": "GameSpot",
-    "summary": "A Mass Effect TV series is in development at Prime Video, and we’ve learned another detail.\nAccording to Variety, Greg Rucka, a comic book veteran known for his work on Superman, Batman, and Wonder Woman, and the writer of the movie The Old Guard, is currently working on the Mass Effect show. \nRucka...",
-    "date": "Wed, 09 Dec 2026 17:16:07 +0000",
-    "link": "https://www.gamespot.com/articles/a-longtime-mass-effect-fan-is-now-writing-amazons-tv-adaptation/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.09,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 20,
-    "title": "PlayStation Plus Game Catalog Adds GOTY Winner Astro Bot In December",
+    "title": "Ubisoft’s Skull And Bones Is This Week’s Epic Games Store Freebie",
     "source": "GameSpot",
-    "summary": "The final batch of games for the PlayStation Plus Game Catalog in 2026 has been revealed, and this month, PS Plus Essential and Premium subscribers can grab nine games in total. These will be available starting December 15, but in the US and the UK, several of these games will be out a little later ...",
-    "date": "Wed, 09 Dec 2026 16:37:25 +0000",
-    "link": "https://www.gamespot.com/articles/playstation-plus-game-catalog-games-for-december-2026/",
+    "summary": "The Epic Games Store continues to give away a free game each week, and this week's offering is another nice find at a price that can't be beat. Every Thursday at 8 AM PT / 11 AM ET, Epic offers at least one free PC game (and sometimes even as many as two or three). All you need to do to claim the fr...",
+    "date": "Thu, 18 Jun 2026 15:01:00 +0000",
+    "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.06,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.11,
+      "badge": "success"
     },
     "tags": [
-      "PlayStation"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   }
