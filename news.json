@@ -1,121 +1,48 @@
 [
   {
     "id": 1,
-    "title": "Indiana Jones and the Cult of the Impaler Begins a New Era for the Iconic Hero",
+    "title": "Knights of the Old Republic's Story Remains Part of Star Wars Legends, Despite Remake",
     "source": "IGN",
-    "summary": "Marvel Comics is finally developing new Indiana Jones stories, and it all starts in March 2027 with the Vlad Dracula-themed Indiana Jones and the Cult of the Impaler.",
-    "date": "Thu, 10 Dec 2026 20:00:00 +0000",
-    "link": "https://www.ign.com/articles/indiana-jones-and-the-cult-of-the-impaler-marvel-comics-preview",
+    "summary": "The KOTOR Remake is finally happened, but its story and characters are still relegated to the Star Wars Legends universe.",
+    "date": "Fri, 11 Dec 2026 12:10:38 +0000",
+    "link": "https://www.ign.com/articles/star-wars-kotor-remake-not-canon-legends",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.19,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.05,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Remake"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "Avengers: Doomsday Was Finished 'Maybe a Week and a Half Ago,' Director Anthony Russo Says",
+    "title": "Final Fantasy 7 Revelation Brings Back Level 4 Limit Breaks Like Omnislash As Well As Iconic Summon Knights of the Round Table",
     "source": "IGN",
-    "summary": "Avengers: Doomsday is out in one week, but according to director Anthony Russo, they only finished working on it \"maybe a week and a half ago.\"",
-    "date": "Thu, 10 Dec 2026 19:51:06 +0000",
-    "link": "https://www.ign.com/articles/avengers-doomsday-was-finished-maybe-a-week-and-a-half-ago-director-anthony-russo-says",
+    "summary": "The Final Fantasy 7 remake series is finally coming to an end soon with Final Fantasy 7 Revelation, launching on April 8, 2027. Expanding on the open zones of the previous game, this one allows you to explore an entire open world map aboard your airship, The Highwind, as Cloud and co explore the wor...",
+    "date": "Fri, 11 Dec 2026 11:48:10 +0000",
+    "link": "https://www.ign.com/articles/final-fantasy-7-revelation-level-4-limit-breaks-omnislash-knights-of-the-round",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.11,
-      "badge": "danger"
+      "label": "Neutral / Informative",
+      "score": -0.02,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Remake"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "The 2026 MacBook Air With New Apple M5 Chip Drops Below $1,000 for the Holidays",
+    "title": "BioShock Memento Mori: Five Major Details From the Trailer Explained",
     "source": "IGN",
-    "summary": "The best MacBook for most people.",
-    "date": "Thu, 10 Dec 2026 19:50:00 +0000",
-    "link": "https://www.ign.com/articles/macbook-air-deal-december-2026",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.55,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "New LEGO Museum Exhibition Will Feature Never-Before-Seen Archived Materials",
-    "source": "IGN",
-    "summary": "The LEGO Group is diving into the archives for a new exhibition at the Design Museum.",
-    "date": "Thu, 10 Dec 2026 19:47:34 +0000",
-    "link": "https://www.ign.com/articles/new-lego-museum-exhibition-will-feature-never-before-seen-archived-materials",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.14,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 5,
-    "title": "Control Resonant gets Steam demo alongside major update, adding a new difficulty, QSSR support on PS5, Photo Mode, and more",
-    "source": "Eurogamer",
-    "summary": "Remedy Entertainment has released a huge update for Control Resonant on PC, PS5 and Xbox Series X/S, adding QSSR upscaling on PS5, a new Story Mode difficulty, a Photo Mode, and more. Read more...",
-    "date": "Thu, 10 Dec 2026 15:18:20 +0000",
-    "link": "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.32,
-      "badge": "success"
-    },
-    "tags": [
-      "Steam",
-      "Xbox"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 6,
-    "title": "CD Projekt Red reportedly developing \"AI-based tools\" to improve efficiency, but everything the player sees \"is created by people for people\"",
-    "source": "Eurogamer",
-    "summary": "CD Projekt Red, one of the world's largest and most successful game developers, is reportedly developing AI-based tools to improve its efficiency. However, the company insisted that everything the player sees in its games will be \"created by people for people\". Read more...",
-    "date": "Thu, 10 Dec 2026 13:53:10 +0000",
-    "link": "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.23,
-      "badge": "success"
-    },
-    "tags": [
-      "AI"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
-    "source": "Eurogamer",
-    "summary": "Prepare your pots of coffee, it's The Game Awards 2026, which takes place tonight at an ungodly hour for Europeans (though a more palatable time if you're in the Americas) and we'll be covering the news and announcements live as they happen, right here. Read more...",
-    "date": "Thu, 10 Dec 2026 12:55:00 +0000",
-    "link": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
+    "summary": "BioShock is back with the newly revealed trailer for Memento Mori, but what is happening in this cryptic cinematic? We break it down.",
+    "date": "Fri, 11 Dec 2026 11:30:00 +0000",
+    "link": "https://www.ign.com/articles/bioshock-memento-mori-five-major-details-from-the-trailer-explained",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.07,
+      "score": 0.01,
       "badge": "info"
     },
     "tags": [
@@ -125,16 +52,67 @@
     "read_time": "1 min read"
   },
   {
-    "id": 8,
-    "title": "Marathon player-numbers bounce back as the new PvE mode goes live in the update Symbiosis",
-    "source": "Eurogamer",
-    "summary": "This week, Marathon received its biggest update yet, Symbiosis - the game's first step in a transformation from a purely PvPvE extraction shooter to one that caters to both PvE and PvP players. Read more...",
-    "date": "Thu, 10 Dec 2026 11:52:00 +0000",
-    "link": "https://www.eurogamer.net/marathon-steam-numbers-boost-symbiosis-pve-update",
+    "id": 4,
+    "title": "Microsoft Issues Statement in Response to Big Walk Dev's Xbox Boycott Speech at The Game Awards",
+    "source": "IGN",
+    "summary": "Microsoft has issued a statement in response to a developer’s call to boycott Xbox during an acceptance speech at The Game Awards.",
+    "date": "Fri, 11 Dec 2026 11:14:53 +0000",
+    "link": "https://www.ign.com/articles/microsoft-issues-statement-in-response-to-big-walk-devs-xbox-boycott-speech-at-the-game-awards",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.12,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.27,
+      "badge": "danger"
+    },
+    "tags": [
+      "Xbox"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 5,
+    "title": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
+    "source": "Eurogamer",
+    "summary": "House House co-founder and Big Walk designer Jake Strasser called for a boycott on Xbox products last night at The Game Awards 2026 ceremony, while expressing support for the Free Palestine movement. Read more...",
+    "date": "Fri, 11 Dec 2026 10:26:50 +0000",
+    "link": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.01,
+      "badge": "info"
+    },
+    "tags": [
+      "Xbox"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
+    "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
+    "source": "Eurogamer",
+    "summary": "A limited edition Nintendo Switch 2 themed after The Duskbloods is launching on the same day as FromSoftware's PvPvE multiplayer game, the console maker has announced, alongside a big Collector's Edition and a surprisingly cute amiibo. Read more...",
+    "date": "Fri, 11 Dec 2026 09:39:20 +0000",
+    "link": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.06,
+      "badge": "info"
+    },
+    "tags": [
+      "Nintendo"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
+    "source": "Eurogamer",
+    "summary": "The closure of BioWare and cancellation of Mass Effect 5 is bittersweet for the makers of Exodus, the developers leading the project have told me. On the one hand, they say they're sad about the outcome because they worked at BioWare for many years and it influenced both them and the game they're ma...",
+    "date": "Fri, 11 Dec 2026 09:00:00 +0000",
+    "link": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.22,
+      "badge": "danger"
     },
     "tags": [
       "Gaming",
@@ -143,12 +121,29 @@
     "read_time": "1 min read"
   },
   {
+    "id": 8,
+    "title": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
+    "source": "Eurogamer",
+    "summary": "The internet's most-wanted remake/remaster/revival is really, finally, real. Activision announced \"a modern take\" on The Simpsons: Hit & Run at last night's The Game Awards show. Read more...",
+    "date": "Fri, 11 Dec 2026 08:34:40 +0000",
+    "link": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.12,
+      "badge": "success"
+    },
+    "tags": [
+      "Remake"
+    ],
+    "read_time": "1 min read"
+  },
+  {
     "id": 9,
-    "title": "Brandon Sanderson’s The Fires of December Ending Explained: Who Is the Prophet and What’s Next for the Cosmere?",
+    "title": "'GTA 6' Fans Should Check Out Florida’s Funniest Crime Thrillers",
     "source": "Polygon",
-    "summary": "The ending of Brandon Sanderson’s The Fires of December explained, from the Prophet’s identity and Hoid’s mission to what’s next for the Cosmere.",
-    "date": "Thu, 10 Dec 2026 19:00:18 GMT",
-    "link": "https://www.polygon.com/brandon-sanderson-fires-of-december-ending-explained-cosmere/",
+    "summary": "Pick up one of Carl Hiaasen's bestselling novel or watch an acclaimed TV adaptation",
+    "date": "Fri, 11 Dec 2026 13:00:18 GMT",
+    "link": "https://www.polygon.com/gta-6-carl-hiaasen-florida-crime-thriller/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.0,
@@ -162,14 +157,14 @@
   },
   {
     "id": 10,
-    "title": "GTA 6's Best Chapter Is the One Players Don’t Want to Finish",
+    "title": "Paramount’s 4-Part Action Fantasy Epic Has One of the Best Seasons in TV History",
     "source": "Polygon",
-    "summary": "PS5 stats, alongside viral TikTok and Reddit posts show GTA 6 fans are refusing to leave a specific part of Rockstar's open-world game",
-    "date": "Thu, 10 Dec 2026 19:00:18 GMT",
-    "link": "https://www.polygon.com/gta-6-chapter-3-2-im-not-leaving-trend-tiktok-reddit-gameplay-changes/",
+    "summary": "In its third season, a beloved animated hero grows up the hard way, living with the fallout of her biggest choice and facing a chilling new villain.",
+    "date": "Fri, 11 Dec 2026 11:06:17 GMT",
+    "link": "https://www.polygon.com/legend-of-korra-season-3-best-season-avatar/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.2,
+      "score": 0.16,
       "badge": "success"
     },
     "tags": [
@@ -180,14 +175,14 @@
   },
   {
     "id": 11,
-    "title": "The Mummy Officially Gets a New Release Before Book of the Dead",
+    "title": "Nic Cage’s Unnerving 'Silence of the Lambs' Riff Officially Arrives on Netflix",
     "source": "Polygon",
-    "summary": "The Mummy returns to theaters next year with Book of the Dead, but a new comic will unveil an untold story in the series first",
-    "date": "Thu, 10 Dec 2026 18:31:13 GMT",
-    "link": "https://www.polygon.com/mummy-raise-the-dead-announced/",
+    "summary": "Osgood Perkins’ Longlegs is now streaming on Netflix. Maika Monroe plays an FBI agent hunting an elusive serial killer played by Nicolas Cage.",
+    "date": "Fri, 11 Dec 2026 11:01:18 GMT",
+    "link": "https://www.polygon.com/longlegs-streaming-netflix-nicolas-cage/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.05,
+      "score": 0.0,
       "badge": "info"
     },
     "tags": [
@@ -198,15 +193,15 @@
   },
   {
     "id": 12,
-    "title": "Should you kill or spare Felipe in GTA 6?",
+    "title": "Dungeons & Dragons' Best Setting Finally Gets the Spotlight in Official Show's New Season",
     "source": "Polygon",
-    "summary": "Here's what happens if you spare Felipe during the \"Bad Driver!\" mission in GTA 6",
-    "date": "Thu, 10 Dec 2026 18:26:36 GMT",
-    "link": "https://www.polygon.com/gta-6-should-you-kill-spare-felipe-bad-driver/",
+    "summary": "D&D's best campaign setting finally gets the spotlight it deserves in Dungeon Masters' new season, featuring the Baldur's Gate 3 cast.",
+    "date": "Fri, 11 Dec 2026 10:02:07 GMT",
+    "link": "https://www.polygon.com/dnd-dungeon-masters-new-campaign-baldurs-gate-icewind-dale-astarion-laezel/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.87,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.38,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -216,33 +211,33 @@
   },
   {
     "id": 13,
-    "title": "WoW: Forever's new raid is demolishing players more than Blizzard intended: 'I think it's pretty safe to say the raids were a bit harder than we expected'",
+    "title": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
     "source": "PC Gamer",
-    "summary": "Nerfs are coming soon.",
-    "date": "Thu, 10 Dec 2026 21:26:45 +0000",
-    "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-new-raid-is-demolishing-players-more-than-blizzard-intended-i-think-its-pretty-safe-to-say-the-raids-were-a-bit-harder-than-we-expected/",
+    "summary": "All in on the experimental AI.",
+    "date": "Fri, 11 Dec 2026 13:12:52 +0000",
+    "link": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.18,
+      "score": 0.23,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "AI",
+      "Unreal Engine"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 14,
-    "title": "Get the world's first 'quadruple-A' game for free in the Epic Games Store's 2026 Holiday Sale",
+    "title": "Valve is giving coal to toxic players for Deadlock's Christmas update: 'Santa's gifts only come to those who wound up on the Nice List'",
     "source": "PC Gamer",
-    "summary": "Epic's annual blowout is live now.",
-    "date": "Thu, 10 Dec 2026 21:26:28 +0000",
-    "link": "https://www.pcgamer.com/games/get-the-worlds-first-quadruple-a-game-for-free-in-the-epic-games-stores-2026-holiday-sale/",
+    "summary": "I'm on the Nice List btw.",
+    "date": "Fri, 11 Dec 2026 12:31:23 +0000",
+    "link": "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.1,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.4,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -252,15 +247,15 @@
   },
   {
     "id": 15,
-    "title": "Arkheron devs kick off a last-ditch effort to save the game after player numbers spike following closure announcement",
+    "title": "WoW: Forever nerfs its first raids' melee damage by 25%: 'Raid encounters should generally be approachable'",
     "source": "PC Gamer",
-    "summary": "Bonfire Studios announced its closure earlier this week, but now the team is taking one final run at it.",
-    "date": "Thu, 10 Dec 2026 19:55:01 +0000",
-    "link": "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/",
+    "summary": "The damage was too Hyjal.",
+    "date": "Fri, 11 Dec 2026 12:02:40 +0000",
+    "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-nerfs-its-first-raids-melee-damage-by-25-percent-raid-encounters-should-generally-be-approachable/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.1,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.13,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -270,32 +265,33 @@
   },
   {
     "id": 16,
-    "title": "Here's the Path of Exile 2 release time for your region",
+    "title": "How to get the Devil's Rope Gauntlet in GTA 6",
     "source": "PC Gamer",
-    "summary": "The jam-packed free-to-play action RPG is finally leaving early access.",
-    "date": "Thu, 10 Dec 2026 18:37:05 +0000",
-    "link": "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times/",
+    "summary": "A bulletproof standout based on the Bravado Gauntlet Hellfire.",
+    "date": "Fri, 11 Dec 2026 06:04:45 +0000",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.07,
-      "badge": "info"
+      "label": "Critical / Mixed",
+      "score": -0.2,
+      "badge": "danger"
     },
     "tags": [
-      "RPG"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 17,
-    "title": "BioShock Legacy Updates Expand The Trilogy With New Collectibles And More",
+    "title": "Resident Evil Requiem’s First Story DLC Revisits The Man Behind Umbrella’s Horrors",
     "source": "GameSpot",
-    "summary": "Out of nowhere, publisher 2K dropped a new BioShock bundle that comes with some welcome quality-of-life improvements, such as 4K visuals and a 60fps option for all three games. It also ships with some new collectibles that build upon the game's lore, and it's available now on PC and console.\nThe Bio...",
-    "date": "Thu, 10 Dec 2026 19:05:50 +0000",
-    "link": "https://www.gamespot.com/articles/bioshock-legacy-updates-expand-the-trilogy-with-new-collectibles-and-more/",
+    "summary": "Capcom came out swinging at The Game Awards, and amid several announcements, the company also revealed a first look at Resident Evil Requiem's story DLC, Echoes of Spencer.\nLaunching on March 19--a little over a year after Resident Evil Requiem was released--Echoes of Spencer takes place in 2021 and...",
+    "date": "Fri, 11 Dec 2026 10:11:51 +0000",
+    "link": "https://www.gamespot.com/articles/resident-evil-requiem-first-story-dlc-revisits-the-man-behind-umbrella-horrors/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.21,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.39,
+      "badge": "danger"
     },
     "tags": [
       "Gaming",
@@ -305,15 +301,15 @@
   },
   {
     "id": 18,
-    "title": "GTA 6 Online Might Not Be Here For A While, Report Says",
+    "title": "Wow, A “Save Mass Effect” At The Game Awards",
     "source": "GameSpot",
-    "summary": "Grand Theft Auto 6 launched in November and has performed exceptionally well, reportedly reaching 60 million copies sold in just 21 days. But a lot of people are interested in and excited about what's to come in terms of multiplayer. Those people may want to get comfortable because the next version ...",
-    "date": "Thu, 10 Dec 2026 17:14:13 +0000",
-    "link": "https://www.gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says/",
+    "summary": "I didn't expect for the #SaveMassEffect petition to be acknowledged at The Game Awards, but then the original trilogy's director, Casey Hudson, walked out onto the stage and here we are.\nAdmittedly, drawing attention to a fan petition to bring back a video game series isn't quite as powerful or cruc...",
+    "date": "Fri, 11 Dec 2026 05:18:58 +0000",
+    "link": "https://www.gamespot.com/articles/wow-a-save-mass-effect-at-the-game-awards/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.37,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.06,
+      "badge": "info"
     },
     "tags": [
       "Gaming",
@@ -323,32 +319,33 @@
   },
   {
     "id": 19,
-    "title": "Xbox’s New Doombox Console Is Dressed Better Than You Are",
+    "title": "The Game Awards 2026: All The Biggest Announcements And Games",
     "source": "GameSpot",
-    "summary": "Your Xbox games library might be doomed, as Xbox has announced the Doombox. As part of a tie-in for the release of Marvel Studios' Avengers: Doomsday on December 18, one winner will receive this one-of-a-kind Xbox Series X|S console, decked out in the finest Latverian fashion. But will that winner b...",
-    "date": "Thu, 10 Dec 2026 16:21:57 +0000",
-    "link": "https://www.gamespot.com/articles/xboxs-new-doombox-console-is-dressed-better-than-you-are/",
+    "summary": "As the holiday season approaches, so too does The Game Awards, the annual video game awards ceremony and trailer extravaganza hosted by Geoff Keighley. \nThis year's event saw multiple games teased in the days leading up to the event, including The Witcher 4, Spyro: A Realm Beyond, Exodus, and Reside...",
+    "date": "Fri, 11 Dec 2026 00:00:00 +0000",
+    "link": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.32,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.3,
+      "badge": "danger"
     },
     "tags": [
-      "Xbox"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 20,
-    "title": "Ubisoft’s Skull And Bones Is This Week’s Epic Games Store Freebie",
+    "title": "Crossfire Is More Than Just A Military Shooter, Turns Out",
     "source": "GameSpot",
-    "summary": "The Epic Games Store continues to give away a free game each week, and this week's offering is another nice find at a price that can't be beat. Every Thursday at 8 AM PT / 11 AM ET, Epic offers at least one free PC game (and sometimes even as many as two or three). All you need to do to claim the fr...",
-    "date": "Thu, 18 Jun 2026 15:01:00 +0000",
-    "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+    "summary": "When That's No Moon's upcoming shooter Crossfire was announced earlier this year, the announcement trailer showed what looked like a straightforward narrative military shooter. A new trailer revealed at The Game Awards has flipped that on its head, introducing an eerie supernatural threat known as t...",
+    "date": "Fri, 11 Dec 2026 04:15:15 +0000",
+    "link": "https://www.gamespot.com/articles/crossfire-is-more-than-just-a-military-shooter-turns-out/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.11,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.01,
+      "badge": "info"
     },
     "tags": [
       "Gaming",
