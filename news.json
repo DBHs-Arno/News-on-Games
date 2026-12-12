@@ -1,75 +1,95 @@
 [
   {
     "id": 1,
-    "title": "Knights of the Old Republic's Story Remains Part of Star Wars Legends, Despite Remake",
+    "title": "Avengers: Doomsday Fans Stunned After Marvel Actually Uses MF DOOM Song in Official Teaser",
     "source": "IGN",
-    "summary": "The KOTOR Remake is finally happened, but its story and characters are still relegated to the Star Wars Legends universe.",
-    "date": "Fri, 11 Dec 2026 12:10:38 +0000",
-    "link": "https://www.ign.com/articles/star-wars-kotor-remake-not-canon-legends",
+    "summary": "Marvel has released a new Avengers: Doomsday teaser that features an incredible MF DOOM needle drop, and fans can't believe they actually did it.",
+    "date": "Sat, 12 Dec 2026 02:01:55 +0000",
+    "link": "https://www.ign.com/articles/avengers-doomsday-fans-stunned-after-marvel-actually-uses-mf-doom-song-in-official-teaser",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.05,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.26,
+      "badge": "success"
     },
     "tags": [
-      "Remake"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "Final Fantasy 7 Revelation Brings Back Level 4 Limit Breaks Like Omnislash As Well As Iconic Summon Knights of the Round Table",
+    "title": "ICYMI: IGN Launched Its Own Gift Generator for the 2026 Holidays for Every Geek and Gamer on Your List",
     "source": "IGN",
-    "summary": "The Final Fantasy 7 remake series is finally coming to an end soon with Final Fantasy 7 Revelation, launching on April 8, 2027. Expanding on the open zones of the previous game, this one allows you to explore an entire open world map aboard your airship, The Highwind, as Cloud and co explore the wor...",
-    "date": "Fri, 11 Dec 2026 11:48:10 +0000",
-    "link": "https://www.ign.com/articles/final-fantasy-7-revelation-level-4-limit-breaks-omnislash-knights-of-the-round",
+    "summary": "From practical to fun, we've got something for everyone.",
+    "date": "Sat, 12 Dec 2026 01:37:50 +0000",
+    "link": "https://www.ign.com/articles/ign-new-2026-holiday-gift-generator-for-gamers-and-beyond",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.02,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.45,
+      "badge": "success"
     },
     "tags": [
-      "Remake"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "BioShock Memento Mori: Five Major Details From the Trailer Explained",
+    "title": "Professor Layton and the New World of Steam Review So Far",
     "source": "IGN",
-    "summary": "BioShock is back with the newly revealed trailer for Memento Mori, but what is happening in this cryptic cinematic? We break it down.",
-    "date": "Fri, 11 Dec 2026 11:30:00 +0000",
-    "link": "https://www.ign.com/articles/bioshock-memento-mori-five-major-details-from-the-trailer-explained",
+    "summary": "A brain teasing revival with a cautiously optimistic start.",
+    "date": "Sat, 12 Dec 2026 01:01:26 +0000",
+    "link": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.01,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.12,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Steam"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "Microsoft Issues Statement in Response to Big Walk Dev's Xbox Boycott Speech at The Game Awards",
+    "title": "Lady Gaga Films Her Witcher 4 Debut in Perfectly Creepy Behind-the-Scenes Video",
     "source": "IGN",
-    "summary": "Microsoft has issued a statement in response to a developer’s call to boycott Xbox during an acceptance speech at The Game Awards.",
-    "date": "Fri, 11 Dec 2026 11:14:53 +0000",
-    "link": "https://www.ign.com/articles/microsoft-issues-statement-in-response-to-big-walk-devs-xbox-boycott-speech-at-the-game-awards",
+    "summary": "CD Projekt Red officially cast Lady Gaga in The Witcher 4, and this creepy new behind-the-scenes video makes it look like she'll fit right in with its dark fantasy world.",
+    "date": "Fri, 11 Dec 2026 23:20:29 +0000",
+    "link": "https://www.ign.com/articles/lady-gaga-films-her-witcher-4-debut-in-perfectly-creepy-behind-the-scenes-video",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.27,
-      "badge": "danger"
+      "label": "Neutral / Informative",
+      "score": -0.05,
+      "badge": "info"
     },
     "tags": [
-      "Xbox"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 5,
+    "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
+    "source": "Eurogamer",
+    "summary": "More specifically, Rockstar's billion dollar crime caper secured the top spot across eight categories: GTA 6 won Game of the Year, Best Game Direction, Best Narrative, Best Score & Music, Best Audio Design, Best Action/Adventure Game, and was the top pick for the Player's Voice award. Additionally, ...",
+    "date": "Fri, 11 Dec 2026 15:09:20 +0000",
+    "link": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.35,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
     "title": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
     "source": "Eurogamer",
     "summary": "House House co-founder and Big Walk designer Jake Strasser called for a boycott on Xbox products last night at The Game Awards 2026 ceremony, while expressing support for the Free Palestine movement. Read more...",
@@ -86,7 +106,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 6,
+    "id": 7,
     "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
     "source": "Eurogamer",
     "summary": "A limited edition Nintendo Switch 2 themed after The Duskbloods is launching on the same day as FromSoftware's PvPvE multiplayer game, the console maker has announced, alongside a big Collector's Edition and a surprisingly cute amiibo. Read more...",
@@ -103,7 +123,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 7,
+    "id": 8,
     "title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
     "source": "Eurogamer",
     "summary": "The closure of BioWare and cancellation of Mass Effect 5 is bittersweet for the makers of Exodus, the developers leading the project have told me. On the one hand, they say they're sad about the outcome because they worked at BioWare for many years and it influenced both them and the game they're ma...",
@@ -115,21 +135,93 @@
       "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 8,
-    "title": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
-    "source": "Eurogamer",
-    "summary": "The internet's most-wanted remake/remaster/revival is really, finally, real. Activision announced \"a modern take\" on The Simpsons: Hit & Run at last night's The Game Awards show. Read more...",
-    "date": "Fri, 11 Dec 2026 08:34:40 +0000",
-    "link": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
+    "id": 9,
+    "title": "10 Funniest 'Far Side' Comics About Penguins That Prove Gary Larson Is Unbeatable",
+    "source": "Polygon",
+    "summary": "In addition to cows and dinosaurs, Gary Larson loved to make fun of penguins. Here are his 10 best penguin-focused Far Side comics",
+    "date": "Sat, 12 Dec 2026 09:04:17 GMT",
+    "link": "https://www.polygon.com/10-funniest-far-side-comics-about-penguins/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.12,
+      "score": 0.44,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "5 'Calvin and Hobbes' Sledding Comics That Make the Final Strip Even Better",
+    "source": "Polygon",
+    "summary": "Bill Watterson loved to depict Calvin and Hobbes sledding in the snow. Here are the five best.",
+    "date": "Sat, 12 Dec 2026 09:00:17 GMT",
+    "link": "https://www.polygon.com/calvin-and-hobbes-best-sledding-comics/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.55,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "Say Goodbye to a Major Streaming Service: Paramount Plus Is Officially Being Phased Out",
+    "source": "Polygon",
+    "summary": "HBO Max and Paramount Plus are officially becoming one streaming service under Skydance as the Warner Bros.-Paramount merger completes.",
+    "date": "Sat, 12 Dec 2026 02:30:17 GMT",
+    "link": "https://www.polygon.com/paramount-plus-hbo-max-streaming-service-skydance-warner-bros/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.26,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "Pokémon Go December Community Weekend 2026 event guide",
+    "source": "Polygon",
+    "summary": "Here's everything you need to know about Pokémon Go's 2026 December Community Day event.",
+    "date": "Sat, 12 Dec 2026 02:00:16 GMT",
+    "link": "https://www.polygon.com/pokemon-go-december-community-weekend-2026-event-shiny-best/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
+    "source": "PC Gamer",
+    "summary": "In case you've forgotten, it's been almost 20 years since the first BioShock, and technology has come a long way since then.",
+    "date": "Fri, 11 Dec 2026 22:48:52 +0000",
+    "link": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.11,
       "badge": "success"
     },
     "tags": [
@@ -138,218 +230,128 @@
     "read_time": "1 min read"
   },
   {
-    "id": 9,
-    "title": "'GTA 6' Fans Should Check Out Florida’s Funniest Crime Thrillers",
-    "source": "Polygon",
-    "summary": "Pick up one of Carl Hiaasen's bestselling novel or watch an acclaimed TV adaptation",
-    "date": "Fri, 11 Dec 2026 13:00:18 GMT",
-    "link": "https://www.polygon.com/gta-6-carl-hiaasen-florida-crime-thriller/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "Paramount’s 4-Part Action Fantasy Epic Has One of the Best Seasons in TV History",
-    "source": "Polygon",
-    "summary": "In its third season, a beloved animated hero grows up the hard way, living with the fallout of her biggest choice and facing a chilling new villain.",
-    "date": "Fri, 11 Dec 2026 11:06:17 GMT",
-    "link": "https://www.polygon.com/legend-of-korra-season-3-best-season-avatar/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.16,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "Nic Cage’s Unnerving 'Silence of the Lambs' Riff Officially Arrives on Netflix",
-    "source": "Polygon",
-    "summary": "Osgood Perkins’ Longlegs is now streaming on Netflix. Maika Monroe plays an FBI agent hunting an elusive serial killer played by Nicolas Cage.",
-    "date": "Fri, 11 Dec 2026 11:01:18 GMT",
-    "link": "https://www.polygon.com/longlegs-streaming-netflix-nicolas-cage/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "Dungeons & Dragons' Best Setting Finally Gets the Spotlight in Official Show's New Season",
-    "source": "Polygon",
-    "summary": "D&D's best campaign setting finally gets the spotlight it deserves in Dungeon Masters' new season, featuring the Baldur's Gate 3 cast.",
-    "date": "Fri, 11 Dec 2026 10:02:07 GMT",
-    "link": "https://www.polygon.com/dnd-dungeon-masters-new-campaign-baldurs-gate-icewind-dale-astarion-laezel/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.38,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
+    "id": 14,
+    "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
     "source": "PC Gamer",
-    "summary": "All in on the experimental AI.",
-    "date": "Fri, 11 Dec 2026 13:12:52 +0000",
-    "link": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
+    "summary": "The only thing better than bugs is bugs at sea—especially when they're free.",
+    "date": "Fri, 11 Dec 2026 20:56:18 +0000",
+    "link": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.23,
       "badge": "success"
     },
     "tags": [
-      "AI",
-      "Unreal Engine"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "Valve is giving coal to toxic players for Deadlock's Christmas update: 'Santa's gifts only come to those who wound up on the Nice List'",
-    "source": "PC Gamer",
-    "summary": "I'm on the Nice List btw.",
-    "date": "Fri, 11 Dec 2026 12:31:23 +0000",
-    "link": "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.4,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
+      "Steam",
+      "Patch"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 15,
-    "title": "WoW: Forever nerfs its first raids' melee damage by 25%: 'Raid encounters should generally be approachable'",
+    "title": "The 6 biggest no-shows of The Game Awards",
     "source": "PC Gamer",
-    "summary": "The damage was too Hyjal.",
-    "date": "Fri, 11 Dec 2026 12:02:40 +0000",
-    "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-nerfs-its-first-raids-melee-damage-by-25-percent-raid-encounters-should-generally-be-approachable/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.13,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "How to get the Devil's Rope Gauntlet in GTA 6",
-    "source": "PC Gamer",
-    "summary": "A bulletproof standout based on the Bravado Gauntlet Hellfire.",
-    "date": "Fri, 11 Dec 2026 06:04:45 +0000",
-    "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+    "summary": "Somehow Gabe didn't ride a superyacht through the back wall of the theater to announce Half-Life 3.",
+    "date": "Fri, 11 Dec 2026 20:19:01 +0000",
+    "link": "https://www.pcgamer.com/games/the-6-biggest-no-shows-of-the-game-awards/",
     "sentiment": {
       "label": "Critical / Mixed",
       "score": -0.2,
       "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 16,
+    "title": "GOG's Winter Sale has more than 600 games on sale for less than $2",
+    "source": "PC Gamer",
+    "summary": "You might be surprised by what you can get for a toonie. You know what a toonie is, right?",
+    "date": "Fri, 11 Dec 2026 20:06:20 +0000",
+    "link": "https://www.pcgamer.com/games/gogs-winter-sale-has-more-than-600-games-on-sale-for-less-than-usd2/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.18,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 17,
-    "title": "Resident Evil Requiem’s First Story DLC Revisits The Man Behind Umbrella’s Horrors",
+    "title": "Zombie Games Are So Back",
     "source": "GameSpot",
-    "summary": "Capcom came out swinging at The Game Awards, and amid several announcements, the company also revealed a first look at Resident Evil Requiem's story DLC, Echoes of Spencer.\nLaunching on March 19--a little over a year after Resident Evil Requiem was released--Echoes of Spencer takes place in 2021 and...",
-    "date": "Fri, 11 Dec 2026 10:11:51 +0000",
-    "link": "https://www.gamespot.com/articles/resident-evil-requiem-first-story-dlc-revisits-the-man-behind-umbrella-horrors/",
+    "summary": "I've said it many times in my writing career: I'll never grow bored of zombie games. Give me a new Left 4 Dead-like or a sprawling post-apocalypse like State of Decay or Days Gone annually, and I'll dive into each of them with the zeal of a kid on Christmas. That's why I try to take good care of our...",
+    "date": "Sat, 12 Dec 2026 00:24:52 +0000",
+    "link": "https://www.gamespot.com/articles/zombie-games-2027/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.39,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.14,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 18,
-    "title": "Wow, A “Save Mass Effect” At The Game Awards",
+    "title": "BioShock Movie Is Not A Cash Grab, Boss Says",
     "source": "GameSpot",
-    "summary": "I didn't expect for the #SaveMassEffect petition to be acknowledged at The Game Awards, but then the original trilogy's director, Casey Hudson, walked out onto the stage and here we are.\nAdmittedly, drawing attention to a fan petition to bring back a video game series isn't quite as powerful or cruc...",
-    "date": "Fri, 11 Dec 2026 05:18:58 +0000",
-    "link": "https://www.gamespot.com/articles/wow-a-save-mass-effect-at-the-game-awards/",
+    "summary": "BioShock series boss Rod Fergusson has provided an update on the long-in-development BioShock movie at Netflix, saying it's not a cash grab. \nSpeaking to Variety, Fergusson said director Francis Lawrence is a person who \"cares deeply about the franchise and is pushing to tell the best story possible...",
+    "date": "Fri, 11 Dec 2026 19:12:41 +0000",
+    "link": "https://www.gamespot.com/articles/bioshock-movie-is-not-a-cash-grab-boss-says/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.06,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.33,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 19,
-    "title": "The Game Awards 2026: All The Biggest Announcements And Games",
+    "title": "The BioShock Memento Mori Trailer Was Supposed To Confuse You, Dev Says",
     "source": "GameSpot",
-    "summary": "As the holiday season approaches, so too does The Game Awards, the annual video game awards ceremony and trailer extravaganza hosted by Geoff Keighley. \nThis year's event saw multiple games teased in the days leading up to the event, including The Witcher 4, Spyro: A Realm Beyond, Exodus, and Reside...",
-    "date": "Fri, 11 Dec 2026 00:00:00 +0000",
-    "link": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/",
+    "summary": "One of the big reveals from The Game Awards was the first trailer for the next BioShock game, Memento Mori. The trailer was puzzling to say the least, and that was by design, according to the developers.\nBioShock boss Rod Fergusson told Variety that the CG trailer was meant to \"speak for itself\" and...",
+    "date": "Fri, 11 Dec 2026 18:25:36 +0000",
+    "link": "https://www.gamespot.com/articles/the-bioshock-memento-mori-trailer-was-supposed-to-confuse-you-dev-says/",
     "sentiment": {
       "label": "Critical / Mixed",
-      "score": -0.3,
+      "score": -0.14,
       "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 20,
-    "title": "Crossfire Is More Than Just A Military Shooter, Turns Out",
+    "title": "God Bless The Ring, Tifa Is Bringing Ehrgeiz Back In Street Fighter 6",
     "source": "GameSpot",
-    "summary": "When That's No Moon's upcoming shooter Crossfire was announced earlier this year, the announcement trailer showed what looked like a straightforward narrative military shooter. A new trailer revealed at The Game Awards has flipped that on its head, introducing an eerie supernatural threat known as t...",
-    "date": "Fri, 11 Dec 2026 04:15:15 +0000",
-    "link": "https://www.gamespot.com/articles/crossfire-is-more-than-just-a-military-shooter-turns-out/",
+    "summary": "Capcom--when it wasn't busy not winning--dropped a new Street Fighter 6 trailer at The Game Awards, showing off Final Fantasy 7's Tifa Lockhart in action. As far as things go, this looked like a pretty standard Street Fighter 6 trailer, full of high-energy attacks, special moves, and meter-burning o...",
+    "date": "Fri, 11 Dec 2026 18:09:24 +0000",
+    "link": "https://www.gamespot.com/articles/god-bless-the-ring-tifa-is-bringing-ehrgeiz-back-in-street-fighter-6/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.01,
+      "score": 0.09,
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   }
