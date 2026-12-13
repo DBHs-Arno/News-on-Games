@@ -1,15 +1,32 @@
 [
   {
     "id": 1,
-    "title": "Avengers: Doomsday Fans Stunned After Marvel Actually Uses MF DOOM Song in Official Teaser",
+    "title": "Joe Carnahan Says He Wrote a Version of Bad Boys 5 in Just 3.5 Weeks, Thanks to AI",
     "source": "IGN",
-    "summary": "Marvel has released a new Avengers: Doomsday teaser that features an incredible MF DOOM needle drop, and fans can't believe they actually did it.",
-    "date": "Sat, 12 Dec 2026 02:01:55 +0000",
-    "link": "https://www.ign.com/articles/avengers-doomsday-fans-stunned-after-marvel-actually-uses-mf-doom-song-in-official-teaser",
+    "summary": "Bad Boys for Life writer Joe Carnahan has said he wrote a version of Bad Boys 5 in just three and a half weeks – and he used AI as a \"research assistant\" to help him do it.",
+    "date": "Sat, 12 Dec 2026 23:24:52 +0000",
+    "link": "https://www.ign.com/articles/joe-carnahan-says-he-wrote-a-version-of-bad-boys-5-in-just-35-weeks-thanks-to-ai",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.26,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.41,
+      "badge": "danger"
+    },
+    "tags": [
+      "AI"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
+    "title": "James Cameron Fires Back Against Claims He Has 'Bad Blood' With Disney Following Skydance Deal",
+    "source": "IGN",
+    "summary": "James Cameron has fired back against the claim that he has \"bad blood\" with Disney following the announcement of his new deal with Skydance.",
+    "date": "Sat, 12 Dec 2026 21:16:59 +0000",
+    "link": "https://www.ign.com/articles/james-cameron-fires-back-against-claims-he-has-bad-blood-with-disney-following-skydance-deal",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.18,
+      "badge": "danger"
     },
     "tags": [
       "News",
@@ -18,12 +35,12 @@
     "read_time": "1 min read"
   },
   {
-    "id": 2,
-    "title": "ICYMI: IGN Launched Its Own Gift Generator for the 2026 Holidays for Every Geek and Gamer on Your List",
+    "id": 3,
+    "title": "The Best Deals Today: Lego Batman: Legacy of the Dark Knight, Onimusha: Way of the Sword, and More",
     "source": "IGN",
-    "summary": "From practical to fun, we've got something for everyone.",
-    "date": "Sat, 12 Dec 2026 01:37:50 +0000",
-    "link": "https://www.ign.com/articles/ign-new-2026-holiday-gift-generator-for-gamers-and-beyond",
+    "summary": "",
+    "date": "Sat, 12 Dec 2026 21:15:49 +0000",
+    "link": "https://www.ign.com/articles/best-deals-for-december-12-2026",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.45,
@@ -36,171 +53,12 @@
     "read_time": "1 min read"
   },
   {
-    "id": 3,
-    "title": "Professor Layton and the New World of Steam Review So Far",
-    "source": "IGN",
-    "summary": "A brain teasing revival with a cautiously optimistic start.",
-    "date": "Sat, 12 Dec 2026 01:01:26 +0000",
-    "link": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.12,
-      "badge": "success"
-    },
-    "tags": [
-      "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 4,
-    "title": "Lady Gaga Films Her Witcher 4 Debut in Perfectly Creepy Behind-the-Scenes Video",
+    "title": "Charlie Cox Knows Marvel Could Recast Daredevil But Says 'It Doesn't Worry Me'",
     "source": "IGN",
-    "summary": "CD Projekt Red officially cast Lady Gaga in The Witcher 4, and this creepy new behind-the-scenes video makes it look like she'll fit right in with its dark fantasy world.",
-    "date": "Fri, 11 Dec 2026 23:20:29 +0000",
-    "link": "https://www.ign.com/articles/lady-gaga-films-her-witcher-4-debut-in-perfectly-creepy-behind-the-scenes-video",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.05,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 5,
-    "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
-    "source": "Eurogamer",
-    "summary": "More specifically, Rockstar's billion dollar crime caper secured the top spot across eight categories: GTA 6 won Game of the Year, Best Game Direction, Best Narrative, Best Score & Music, Best Audio Design, Best Action/Adventure Game, and was the top pick for the Player's Voice award. Additionally, ...",
-    "date": "Fri, 11 Dec 2026 15:09:20 +0000",
-    "link": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.35,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 6,
-    "title": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
-    "source": "Eurogamer",
-    "summary": "House House co-founder and Big Walk designer Jake Strasser called for a boycott on Xbox products last night at The Game Awards 2026 ceremony, while expressing support for the Free Palestine movement. Read more...",
-    "date": "Fri, 11 Dec 2026 10:26:50 +0000",
-    "link": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.01,
-      "badge": "info"
-    },
-    "tags": [
-      "Xbox"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
-    "source": "Eurogamer",
-    "summary": "A limited edition Nintendo Switch 2 themed after The Duskbloods is launching on the same day as FromSoftware's PvPvE multiplayer game, the console maker has announced, alongside a big Collector's Edition and a surprisingly cute amiibo. Read more...",
-    "date": "Fri, 11 Dec 2026 09:39:20 +0000",
-    "link": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.06,
-      "badge": "info"
-    },
-    "tags": [
-      "Nintendo"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
-    "source": "Eurogamer",
-    "summary": "The closure of BioWare and cancellation of Mass Effect 5 is bittersweet for the makers of Exodus, the developers leading the project have told me. On the one hand, they say they're sad about the outcome because they worked at BioWare for many years and it influenced both them and the game they're ma...",
-    "date": "Fri, 11 Dec 2026 09:00:00 +0000",
-    "link": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.22,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 9,
-    "title": "10 Funniest 'Far Side' Comics About Penguins That Prove Gary Larson Is Unbeatable",
-    "source": "Polygon",
-    "summary": "In addition to cows and dinosaurs, Gary Larson loved to make fun of penguins. Here are his 10 best penguin-focused Far Side comics",
-    "date": "Sat, 12 Dec 2026 09:04:17 GMT",
-    "link": "https://www.polygon.com/10-funniest-far-side-comics-about-penguins/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.44,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "5 'Calvin and Hobbes' Sledding Comics That Make the Final Strip Even Better",
-    "source": "Polygon",
-    "summary": "Bill Watterson loved to depict Calvin and Hobbes sledding in the snow. Here are the five best.",
-    "date": "Sat, 12 Dec 2026 09:00:17 GMT",
-    "link": "https://www.polygon.com/calvin-and-hobbes-best-sledding-comics/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.55,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "Say Goodbye to a Major Streaming Service: Paramount Plus Is Officially Being Phased Out",
-    "source": "Polygon",
-    "summary": "HBO Max and Paramount Plus are officially becoming one streaming service under Skydance as the Warner Bros.-Paramount merger completes.",
-    "date": "Sat, 12 Dec 2026 02:30:17 GMT",
-    "link": "https://www.polygon.com/paramount-plus-hbo-max-streaming-service-skydance-warner-bros/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.26,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "Pokémon Go December Community Weekend 2026 event guide",
-    "source": "Polygon",
-    "summary": "Here's everything you need to know about Pokémon Go's 2026 December Community Day event.",
-    "date": "Sat, 12 Dec 2026 02:00:16 GMT",
-    "link": "https://www.polygon.com/pokemon-go-december-community-weekend-2026-event-shiny-best/",
+    "summary": "Charlie Cox knows Marvel could recast Daredevil but said the idea of someone else playing the part \"doesn't worry me.\"",
+    "date": "Sat, 12 Dec 2026 19:15:56 +0000",
+    "link": "https://www.ign.com/articles/charlie-cox-knows-marvel-could-recast-daredevil-but-says-it-doesnt-worry-me",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.0,
@@ -213,51 +71,194 @@
     "read_time": "1 min read"
   },
   {
-    "id": 13,
-    "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
-    "source": "PC Gamer",
-    "summary": "In case you've forgotten, it's been almost 20 years since the first BioShock, and technology has come a long way since then.",
-    "date": "Fri, 11 Dec 2026 22:48:52 +0000",
-    "link": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
+    "id": 5,
+    "title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
+    "source": "Eurogamer",
+    "summary": "Eighteen members of the Cyberpunk 2077 modding community now have their names in the game's credits after CD Projekt Red recognised the people who built the tools and documentation that modders rely on. Read more...",
+    "date": "Sat, 12 Dec 2026 18:59:20 +0000",
+    "link": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.11,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.08,
+      "badge": "info"
     },
     "tags": [
-      "Remake"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
-    "source": "PC Gamer",
-    "summary": "The only thing better than bugs is bugs at sea—especially when they're free.",
-    "date": "Fri, 11 Dec 2026 20:56:18 +0000",
-    "link": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.23,
-      "badge": "success"
-    },
-    "tags": [
-      "Steam",
+      "Cyberpunk",
       "Patch"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 15,
-    "title": "The 6 biggest no-shows of The Game Awards",
-    "source": "PC Gamer",
-    "summary": "Somehow Gabe didn't ride a superyacht through the back wall of the theater to announce Half-Life 3.",
-    "date": "Fri, 11 Dec 2026 20:19:01 +0000",
-    "link": "https://www.pcgamer.com/games/the-6-biggest-no-shows-of-the-game-awards/",
+    "id": 6,
+    "title": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
+    "source": "Eurogamer",
+    "summary": "Crimson Desert's latest update raises the number of Honorary Greymanes you can hire from 30 to 100, and finally lets NPCs join you on your wedding day. Read more...",
+    "date": "Sat, 12 Dec 2026 18:20:20 +0000",
+    "link": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.2,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.3,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
+    "source": "Eurogamer",
+    "summary": "A video from YouTuber Ali-A that suggested Fortnite players could unlock the rumoured Infinite Token by entering his creator code in the item shop has been taken down, after Epic Games said it was \"misleading\" players. Read more...",
+    "date": "Sat, 12 Dec 2026 12:35:50 +0000",
+    "link": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.14,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
+    "title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
+    "source": "Eurogamer",
+    "summary": "Xbox employees feel less like they belong at the company and have less confidence in its leadership than they did earlier this year, according to the results of an internal Microsoft survey. Read more...",
+    "date": "Sat, 12 Dec 2026 11:44:40 +0000",
+    "link": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.03,
+      "badge": "info"
+    },
+    "tags": [
+      "Xbox"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 9,
+    "title": "5 Sci-Fi Sequels That Are 10/10 Masterpieces",
+    "source": "Polygon",
+    "summary": "These classic, time-tested picks never disappoint.",
+    "date": "Sun, 13 Dec 2026 01:00:17 GMT",
+    "link": "https://www.polygon.com/best-sci-fi-movie-sequels-perfect-masterpieces/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.17,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "5 Years Later, Oscar Isaac’s Best Dune Line Is Still the Greatest Quote About Power in Sci-Fi History",
+    "source": "Polygon",
+    "summary": "There are numerous quotes about power in sci-fi, but none capture what power means so perfectly as Oscar Isaac in 'Dune.'",
+    "date": "Sat, 12 Dec 2026 23:00:17 GMT",
+    "link": "https://www.polygon.com/dune-oscar-isaac-best-sci-fi-quote-about-power/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.6,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "GTA 6’s Boat Chases Do Not Need to Be So Annoying",
+    "source": "Polygon",
+    "summary": "The thrilling boat chases in Rockstar's latest lose just a bit of their shine thanks to some button-mapping shenanigans",
+    "date": "Sat, 12 Dec 2026 22:00:17 GMT",
+    "link": "https://www.polygon.com/gta-6-boat-chases/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.04,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series",
+    "source": "Polygon",
+    "summary": "To quote Captain Picard: \"Things are only impossible until they're not.\"",
+    "date": "Sat, 12 Dec 2026 21:28:17 GMT",
+    "link": "https://www.polygon.com/star-trek-for-all-mankind-on-apple-tv-streaming/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.13,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
+    "source": "PC Gamer",
+    "summary": "Thou shalt not.",
+    "date": "Sun, 13 Dec 2026 01:41:30 +0000",
+    "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'",
+    "source": "PC Gamer",
+    "summary": "New school witchering.",
+    "date": "Sat, 12 Dec 2026 23:15:23 +0000",
+    "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "Cyberpunk"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans",
+    "source": "PC Gamer",
+    "summary": "I'm telling you, The Legend of Melda has Lore Implications.",
+    "date": "Sat, 12 Dec 2026 21:02:18 +0000",
+    "link": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.05,
+      "badge": "info"
     },
     "tags": [
       "News",
@@ -267,19 +268,18 @@
   },
   {
     "id": 16,
-    "title": "GOG's Winter Sale has more than 600 games on sale for less than $2",
+    "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
     "source": "PC Gamer",
-    "summary": "You might be surprised by what you can get for a toonie. You know what a toonie is, right?",
-    "date": "Fri, 11 Dec 2026 20:06:20 +0000",
-    "link": "https://www.pcgamer.com/games/gogs-winter-sale-has-more-than-600-games-on-sale-for-less-than-usd2/",
+    "summary": "It's also considering options for a potential acquisition, as a treat.",
+    "date": "Sat, 12 Dec 2026 20:41:42 +0000",
+    "link": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.18,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "AI"
     ],
     "read_time": "1 min read"
   },
