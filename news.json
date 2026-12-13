@@ -1,6 +1,42 @@
 [
   {
     "id": 1,
+    "title": "Lee Majors, The Six Million Dollar Man Star, Dead at 87",
+    "source": "IGN",
+    "summary": "Lee Majors, the classic TV and movie star best known for The Six Million Dollar Man, has died at 87.",
+    "date": "Sun, 13 Dec 2026 18:31:48 +0000",
+    "link": "https://www.ign.com/articles/lee-majors-the-six-million-dollar-man-star-dead-at-87",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.32,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
+    "title": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat",
+    "source": "IGN",
+    "summary": "One of GTA 6's greatest side quests is manifested because it puts Lucia in the driver's seat.",
+    "date": "Sun, 13 Dec 2026 12:30:00 +0000",
+    "link": "https://www.ign.com/articles/one-of-gta-6s-best-side-quest-could-not-happen-without-lucia-in-the-drivers-seat",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 1.0,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
     "title": "Joe Carnahan Says He Wrote a Version of Bad Boys 5 in Just 3.5 Weeks, Thanks to AI",
     "source": "IGN",
     "summary": "Bad Boys for Life writer Joe Carnahan has said he wrote a version of Bad Boys 5 in just three and a half weeks – and he used AI as a \"research assistant\" to help him do it.",
@@ -17,7 +53,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 2,
+    "id": 4,
     "title": "James Cameron Fires Back Against Claims He Has 'Bad Blood' With Disney Following Skydance Deal",
     "source": "IGN",
     "summary": "James Cameron has fired back against the claim that he has \"bad blood\" with Disney following the announcement of his new deal with Skydance.",
@@ -29,257 +65,221 @@
       "badge": "danger"
     },
     "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "The Best Deals Today: Lego Batman: Legacy of the Dark Knight, Onimusha: Way of the Sword, and More",
-    "source": "IGN",
-    "summary": "",
-    "date": "Sat, 12 Dec 2026 21:15:49 +0000",
-    "link": "https://www.ign.com/articles/best-deals-for-december-12-2026",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.45,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "Charlie Cox Knows Marvel Could Recast Daredevil But Says 'It Doesn't Worry Me'",
-    "source": "IGN",
-    "summary": "Charlie Cox knows Marvel could recast Daredevil but said the idea of someone else playing the part \"doesn't worry me.\"",
-    "date": "Sat, 12 Dec 2026 19:15:56 +0000",
-    "link": "https://www.ign.com/articles/charlie-cox-knows-marvel-could-recast-daredevil-but-says-it-doesnt-worry-me",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 5,
-    "title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
+    "title": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
     "source": "Eurogamer",
-    "summary": "Eighteen members of the Cyberpunk 2077 modding community now have their names in the game's credits after CD Projekt Red recognised the people who built the tools and documentation that modders rely on. Read more...",
-    "date": "Sat, 12 Dec 2026 18:59:20 +0000",
-    "link": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
+    "summary": "Roger Craig Smith, who has just been confirmed as Batman in Injustice 3, will reportedly also voice the Caped Crusader in Rocksteady's next Batman: Arkham game. Read more...",
+    "date": "Sun, 13 Dec 2026 15:46:00 +0000",
+    "link": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.08,
+      "score": 0.01,
       "badge": "info"
     },
     "tags": [
-      "Cyberpunk",
-      "Patch"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 6,
-    "title": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
+    "title": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
     "source": "Eurogamer",
-    "summary": "Crimson Desert's latest update raises the number of Honorary Greymanes you can hire from 30 to 100, and finally lets NPCs join you on your wedding day. Read more...",
-    "date": "Sat, 12 Dec 2026 18:20:20 +0000",
-    "link": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.3,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
-    "source": "Eurogamer",
-    "summary": "A video from YouTuber Ali-A that suggested Fortnite players could unlock the rumoured Infinite Token by entering his creator code in the item shop has been taken down, after Epic Games said it was \"misleading\" players. Read more...",
-    "date": "Sat, 12 Dec 2026 12:35:50 +0000",
-    "link": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.14,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
-    "source": "Eurogamer",
-    "summary": "Xbox employees feel less like they belong at the company and have less confidence in its leadership than they did earlier this year, according to the results of an internal Microsoft survey. Read more...",
-    "date": "Sat, 12 Dec 2026 11:44:40 +0000",
-    "link": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.03,
-      "badge": "info"
-    },
-    "tags": [
-      "Xbox"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 9,
-    "title": "5 Sci-Fi Sequels That Are 10/10 Masterpieces",
-    "source": "Polygon",
-    "summary": "These classic, time-tested picks never disappoint.",
-    "date": "Sun, 13 Dec 2026 01:00:17 GMT",
-    "link": "https://www.polygon.com/best-sci-fi-movie-sequels-perfect-masterpieces/",
+    "summary": "Eve Online developer Fenris Creations has confirmed a data breach that exposed player account information, including, in some cases, details that link characters to the people who play them. Read more...",
+    "date": "Sun, 13 Dec 2026 13:32:00 +0000",
+    "link": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.17,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
+    "source": "Eurogamer",
+    "summary": "Sega is asking fans to vote on which of its classic series it should bring back into the spotlight next year as part of its Sega Universe project. Read more...",
+    "date": "Sun, 13 Dec 2026 13:04:20 +0000",
+    "link": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.15,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
+    "title": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
+    "source": "Eurogamer",
+    "summary": "Phasmophobia's final update of 2026 is out now, giving 42 Edgefield Road a makeover, overhauling how Player Characters look, and bringing Krampus back for the game's annual festive event, Winter's Jest. Read more...",
+    "date": "Sun, 13 Dec 2026 12:00:40 +0000",
+    "link": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.02,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 9,
+    "title": "Fire Emblem: Fortune’s Weave Fans Need to Play This Epic RPG With a Massive Cast",
+    "source": "Polygon",
+    "summary": "While you're waiting for story DLC, experience a cult-classic Konami RPG that has a lot in common with Fortune's Weave",
+    "date": "Sun, 13 Dec 2026 20:00:17 GMT",
+    "link": "https://www.polygon.com/fire-emblem-fortunes-weave-suikoden-2/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "RPG"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 10,
-    "title": "5 Years Later, Oscar Isaac’s Best Dune Line Is Still the Greatest Quote About Power in Sci-Fi History",
+    "title": "27 Years Later, One of the Best Animated Sci-Fi Movies Ever Made Is Now on HBO Max",
     "source": "Polygon",
-    "summary": "There are numerous quotes about power in sci-fi, but none capture what power means so perfectly as Oscar Isaac in 'Dune.'",
-    "date": "Sat, 12 Dec 2026 23:00:17 GMT",
-    "link": "https://www.polygon.com/dune-oscar-isaac-best-sci-fi-quote-about-power/",
+    "summary": "Brad Bird’s The Iron Giant is now on HBO Max. Revisit the animated sci-fi classic about a boy who befriends a giant robot during the Cold War.",
+    "date": "Sun, 13 Dec 2026 19:00:17 GMT",
+    "link": "https://www.polygon.com/the-iron-giant-streaming-hbo-max-december-2026/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.6,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.09,
+      "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 11,
-    "title": "GTA 6’s Boat Chases Do Not Need to Be So Annoying",
+    "title": "CD Projekt Red Officially Reveals How The Witcher 4 Landed Lady Gaga",
     "source": "Polygon",
-    "summary": "The thrilling boat chases in Rockstar's latest lose just a bit of their shine thanks to some button-mapping shenanigans",
-    "date": "Sat, 12 Dec 2026 22:00:17 GMT",
-    "link": "https://www.polygon.com/gta-6-boat-chases/",
+    "summary": "Lady Gaga in The Witcher 4 is one of those inspired casting decisions that's too perfect. CDPR tells Polygon in a new interview how it came about.",
+    "date": "Sun, 13 Dec 2026 18:57:01 GMT",
+    "link": "https://www.polygon.com/the-witcher-4-lady-gaga-aurelia-interview-cdpr/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.04,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.38,
+      "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 12,
-    "title": "Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series",
+    "title": "Post Malone's Weird Card Game Announcement Actually Makes A Lot Of Sense",
     "source": "Polygon",
-    "summary": "To quote Captain Picard: \"Things are only impossible until they're not.\"",
-    "date": "Sat, 12 Dec 2026 21:28:17 GMT",
-    "link": "https://www.polygon.com/star-trek-for-all-mankind-on-apple-tv-streaming/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.13,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
-    "source": "PC Gamer",
-    "summary": "Thou shalt not.",
-    "date": "Sun, 13 Dec 2026 01:41:30 +0000",
-    "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'",
-    "source": "PC Gamer",
-    "summary": "New school witchering.",
-    "date": "Sat, 12 Dec 2026 23:15:23 +0000",
-    "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.07,
-      "badge": "info"
-    },
-    "tags": [
-      "Cyberpunk"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans",
-    "source": "PC Gamer",
-    "summary": "I'm telling you, The Legend of Melda has Lore Implications.",
-    "date": "Sat, 12 Dec 2026 21:02:18 +0000",
-    "link": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
+    "summary": "Post Malone is bringing his love for Magic: The Gathering to a game with cowboy robots",
+    "date": "Sun, 13 Dec 2026 17:51:22 GMT",
+    "link": "https://www.polygon.com/post-malone-sundown-announcement-context/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": -0.05,
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
+    "source": "PC Gamer",
+    "summary": "In this excerpt from the new book Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade, id Software's founders discuss the early days of Doom's development.",
+    "date": "Sun, 13 Dec 2026 19:31:40 +0000",
+    "link": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.25,
+      "badge": "success"
+    },
+    "tags": [
+      "FPS"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
+    "source": "PC Gamer",
+    "summary": "One of the best ideas they had for Deadly Shadows.",
+    "date": "Sun, 13 Dec 2026 18:41:21 +0000",
+    "link": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.32,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
+    "source": "PC Gamer",
+    "summary": "Doing Leonida Justice.",
+    "date": "Sun, 13 Dec 2026 18:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.49,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 16,
-    "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
+    "title": "Anthony Gallegos, creative director of Subnautica 2, has 1,200 hours in Rainbow Six Siege: 'Because I work on Subnautica, people are like, oh, that dude must be some pacifist or something'",
     "source": "PC Gamer",
-    "summary": "It's also considering options for a potential acquisition, as a treat.",
-    "date": "Sat, 12 Dec 2026 20:41:42 +0000",
-    "link": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+    "summary": "The aquatic survival sim's captain sails us through the waters of his Steam library.",
+    "date": "Sun, 13 Dec 2026 17:00:00 +0000",
+    "link": "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.5,
+      "badge": "success"
     },
     "tags": [
-      "AI"
+      "Steam"
     ],
     "read_time": "1 min read"
   },
@@ -296,8 +296,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -314,8 +314,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -332,8 +332,8 @@
       "badge": "danger"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -350,8 +350,8 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   }
