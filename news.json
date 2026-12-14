@@ -1,158 +1,123 @@
 [
   {
     "id": 1,
-    "title": "Lee Majors, The Six Million Dollar Man Star, Dead at 87",
+    "title": "Microsoft Issues Statement After AI Moderation Incorrectly Banned Xbox Users for Unlocking Profanity-Riddled GTA 6 Achievement",
     "source": "IGN",
-    "summary": "Lee Majors, the classic TV and movie star best known for The Six Million Dollar Man, has died at 87.",
-    "date": "Sun, 13 Dec 2026 18:31:48 +0000",
-    "link": "https://www.ign.com/articles/lee-majors-the-six-million-dollar-man-star-dead-at-87",
+    "summary": "Microsoft has admitted its AI moderation tools incorrectly banned Xbox users for unlocking a profanity-riddled GTA 6 achievement after trolls hunted public profiles to report.",
+    "date": "Mon, 14 Dec 2026 07:25:26 +0000",
+    "link": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.32,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 2,
-    "title": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat",
-    "source": "IGN",
-    "summary": "One of GTA 6's greatest side quests is manifested because it puts Lucia in the driver's seat.",
-    "date": "Sun, 13 Dec 2026 12:30:00 +0000",
-    "link": "https://www.ign.com/articles/one-of-gta-6s-best-side-quest-could-not-happen-without-lucia-in-the-drivers-seat",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 1.0,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "Joe Carnahan Says He Wrote a Version of Bad Boys 5 in Just 3.5 Weeks, Thanks to AI",
-    "source": "IGN",
-    "summary": "Bad Boys for Life writer Joe Carnahan has said he wrote a version of Bad Boys 5 in just three and a half weeks – and he used AI as a \"research assistant\" to help him do it.",
-    "date": "Sat, 12 Dec 2026 23:24:52 +0000",
-    "link": "https://www.ign.com/articles/joe-carnahan-says-he-wrote-a-version-of-bad-boys-5-in-just-35-weeks-thanks-to-ai",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.41,
-      "badge": "danger"
-    },
-    "tags": [
+      "Xbox",
       "AI"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 4,
-    "title": "James Cameron Fires Back Against Claims He Has 'Bad Blood' With Disney Following Skydance Deal",
+    "id": 2,
+    "title": "nWay, Dev Behind Power Rangers: Battle for the Grid, Is Shutting Down",
     "source": "IGN",
-    "summary": "James Cameron has fired back against the claim that he has \"bad blood\" with Disney following the announcement of his new deal with Skydance.",
-    "date": "Sat, 12 Dec 2026 21:16:59 +0000",
-    "link": "https://www.ign.com/articles/james-cameron-fires-back-against-claims-he-has-bad-blood-with-disney-following-skydance-deal",
+    "summary": "nWay, the game developer behind 2019's Power Rangers: Battle for the Grid, has announced it is shutting down.",
+    "date": "Mon, 14 Dec 2026 00:19:00 +0000",
+    "link": "https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
     "sentiment": {
       "label": "Critical / Mixed",
-      "score": -0.18,
+      "score": -0.3,
       "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
+    "title": "Fortnite Dev Calls Ali-A Infinite Token Video 'Misleading,' Confirms It Has Been Taken Down",
+    "source": "IGN",
+    "summary": "Fortnite developer Epic Games has called an Ali-A video referencing a rumored Infinite Token \"misleading\" and confirmed it has been taken down following community outcry.",
+    "date": "Sun, 13 Dec 2026 23:16:21 +0000",
+    "link": "https://www.ign.com/articles/fortnite-dev-calls-ali-a-infinite-token-video-misleading-confirms-it-has-been-taken-down",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.04,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 4,
+    "title": "The Best Deals Today: Hyrule Warriors: Age of Imprisonment, Astro Bot, Control Resonant, and More",
+    "source": "IGN",
+    "summary": "",
+    "date": "Sun, 13 Dec 2026 22:38:58 +0000",
+    "link": "https://www.ign.com/articles/best-deals-for-december-13-2026",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.75,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 5,
-    "title": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
+    "title": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence",
     "source": "Eurogamer",
-    "summary": "Roger Craig Smith, who has just been confirmed as Batman in Injustice 3, will reportedly also voice the Caped Crusader in Rocksteady's next Batman: Arkham game. Read more...",
-    "date": "Sun, 13 Dec 2026 15:46:00 +0000",
-    "link": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
+    "summary": "Marathon's new PvE game mode - Expeditions - seems to be going down well. After leading the game to a new spike in players, Bungie is introducing this slightly-less-intense game mode to the challenging Cryo Archive. Read more...",
+    "date": "Mon, 14 Dec 2026 12:11:00 +0000",
+    "link": "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.11,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
+    "title": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
+    "source": "Eurogamer",
+    "summary": "Given its critical acclaim and commercial success, it's hard to imagine Pragmata as anything but a huge hit for Capcom. Things didn't always look so rosy, however, especially during the game's extended development period, when early player feedback wasn't encouraging. Read more...",
+    "date": "Mon, 14 Dec 2026 11:38:50 +0000",
+    "link": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.01,
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 6,
-    "title": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
-    "source": "Eurogamer",
-    "summary": "Eve Online developer Fenris Creations has confirmed a data breach that exposed player account information, including, in some cases, details that link characters to the people who play them. Read more...",
-    "date": "Sun, 13 Dec 2026 13:32:00 +0000",
-    "link": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.17,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 7,
-    "title": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
+    "title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
     "source": "Eurogamer",
-    "summary": "Sega is asking fans to vote on which of its classic series it should bring back into the spotlight next year as part of its Sega Universe project. Read more...",
-    "date": "Sun, 13 Dec 2026 13:04:20 +0000",
-    "link": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
+    "summary": "Action-RPG heavyweight Path of Exile 2 has launched, in full 1.0 form, breaking its player records in doing so, reaching nearly 1 million people concurrently. Read more...",
+    "date": "Mon, 14 Dec 2026 10:13:20 +0000",
+    "link": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.15,
+      "score": 0.28,
       "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
-    "source": "Eurogamer",
-    "summary": "Phasmophobia's final update of 2026 is out now, giving 42 Edgefield Road a makeover, overhauling how Player Characters look, and bringing Krampus back for the game's annual festive event, Winter's Jest. Read more...",
-    "date": "Sun, 13 Dec 2026 12:00:40 +0000",
-    "link": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.02,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 9,
-    "title": "Fire Emblem: Fortune’s Weave Fans Need to Play This Epic RPG With a Massive Cast",
-    "source": "Polygon",
-    "summary": "While you're waiting for story DLC, experience a cult-classic Konami RPG that has a lot in common with Fortune's Weave",
-    "date": "Sun, 13 Dec 2026 20:00:17 GMT",
-    "link": "https://www.polygon.com/fire-emblem-fortunes-weave-suikoden-2/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.07,
-      "badge": "info"
     },
     "tags": [
       "RPG"
@@ -160,126 +125,163 @@
     "read_time": "1 min read"
   },
   {
-    "id": 10,
-    "title": "27 Years Later, One of the Best Animated Sci-Fi Movies Ever Made Is Now on HBO Max",
-    "source": "Polygon",
-    "summary": "Brad Bird’s The Iron Giant is now on HBO Max. Revisit the animated sci-fi classic about a boy who befriends a giant robot during the Cold War.",
-    "date": "Sun, 13 Dec 2026 19:00:17 GMT",
-    "link": "https://www.polygon.com/the-iron-giant-streaming-hbo-max-december-2026/",
+    "id": 8,
+    "title": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says",
+    "source": "Eurogamer",
+    "summary": "Saber Interactive CCO Tim Willits has confirmed the Knights of the Old Republic remake will not launch in 2027 and hasn't yet got a 'Day One' Game Pass deal, despite leaked trailers indicating as much last week. Read more...",
+    "date": "Mon, 14 Dec 2026 10:11:50 +0000",
+    "link": "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.09,
+      "score": 0.04,
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Remake"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 9,
+    "title": "Garry's Mod Successor Goes Free-To-Play This Week",
+    "source": "Polygon",
+    "summary": "Facepunch Studios is making Garry's Mod's spiritual successor, s&box, free-to-play on Dec. 15.",
+    "date": "Mon, 14 Dec 2026 12:00:17 GMT",
+    "link": "https://www.polygon.com/sbox-free-to-play-garrys-mod-sequel-garry-newman-interview/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.13,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "Rocksteady's New Batman: Arkham Game Could Be Closer Than You Think",
+    "source": "Polygon",
+    "summary": "Leakers suggest that Rocksteady is working on a new Batman: Arkham game, and it could arrive by 2028.",
+    "date": "Mon, 14 Dec 2026 11:55:24 GMT",
+    "link": "https://www.polygon.com/batman-arkham-rocksteady-rumors/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.13,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 11,
-    "title": "CD Projekt Red Officially Reveals How The Witcher 4 Landed Lady Gaga",
+    "title": "Magic Fans Complain About the Game's Biggest Tournament Becoming 'Pay to Win'",
     "source": "Polygon",
-    "summary": "Lady Gaga in The Witcher 4 is one of those inspired casting decisions that's too perfect. CDPR tells Polygon in a new interview how it came about.",
-    "date": "Sun, 13 Dec 2026 18:57:01 GMT",
-    "link": "https://www.polygon.com/the-witcher-4-lady-gaga-aurelia-interview-cdpr/",
+    "summary": "Magic will introduce Arena Pro Tour Qualifiers in 2027, and they will allegedly feature best-of-one rules.",
+    "date": "Mon, 14 Dec 2026 11:08:26 GMT",
+    "link": "https://www.polygon.com/magic-arena-pro-tour-qualifiers-best-of-one-pay-to-win/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.38,
+      "score": 0.29,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 12,
-    "title": "Post Malone's Weird Card Game Announcement Actually Makes A Lot Of Sense",
+    "title": "Anya Taylor-Joy's Billion-Dollar Sci-Fi Epic Officially Dominates Netflix Streaming Charts",
     "source": "Polygon",
-    "summary": "Post Malone is bringing his love for Magic: The Gathering to a game with cowboy robots",
-    "date": "Sun, 13 Dec 2026 17:51:22 GMT",
-    "link": "https://www.polygon.com/post-malone-sundown-announcement-context/",
+    "summary": "This epic space blockbuster arrived on Netflix at the end of November.",
+    "date": "Mon, 14 Dec 2026 11:06:17 GMT",
+    "link": "https://www.polygon.com/anya-taylor-joy-sci-fi-netflix-super-mario-galaxy-movie-streaming-december-2026/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.05,
+      "score": 0.1,
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 13,
-    "title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
+    "title": "Ciri's new actor in The Witcher 4 says Geralt's VA Doug Cockle, was 'really down to earth' and is 'so committed to the games and the fan base'",
     "source": "PC Gamer",
-    "summary": "In this excerpt from the new book Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade, id Software's founders discuss the early days of Doom's development.",
-    "date": "Sun, 13 Dec 2026 19:31:40 +0000",
-    "link": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
+    "summary": "Ciara Berkeley's been getting her mocap legs.",
+    "date": "Mon, 14 Dec 2026 11:55:31 +0000",
+    "link": "https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.27,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "Final Fantasy 7 Revelation demands 250 GB of SSD space as a minimum requirement, causing me to exclaim: 'In this economy?!?'",
+    "source": "PC Gamer",
+    "summary": "Think of my precious gigabytes.",
+    "date": "Mon, 14 Dec 2026 11:48:25 +0000",
+    "link": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.25,
       "badge": "success"
     },
     "tags": [
-      "FPS"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
-    "source": "PC Gamer",
-    "summary": "One of the best ideas they had for Deadly Shadows.",
-    "date": "Sun, 13 Dec 2026 18:41:21 +0000",
-    "link": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.32,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 15,
-    "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
+    "title": "Escape from Tarkov servers down 'indefinitely' as unscheduled maintenance lasts over 12 hours",
     "source": "PC Gamer",
-    "summary": "Doing Leonida Justice.",
-    "date": "Sun, 13 Dec 2026 18:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
+    "summary": "The extraction shooter is experiencing \"unexpected technical issues on the backend\".",
+    "date": "Mon, 14 Dec 2026 11:13:39 +0000",
+    "link": "https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.49,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.02,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 16,
-    "title": "Anthony Gallegos, creative director of Subnautica 2, has 1,200 hours in Rainbow Six Siege: 'Because I work on Subnautica, people are like, oh, that dude must be some pacifist or something'",
+    "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
     "source": "PC Gamer",
-    "summary": "The aquatic survival sim's captain sails us through the waters of his Steam library.",
-    "date": "Sun, 13 Dec 2026 17:00:00 +0000",
-    "link": "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something/",
+    "summary": "\"The technology part became the noose that's tightening,\" as Daniel Thron said.",
+    "date": "Mon, 14 Dec 2026 01:00:46 +0000",
+    "link": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.5,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
-      "Steam"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -296,8 +298,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -314,8 +316,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -332,8 +334,8 @@
       "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -350,8 +352,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   }
