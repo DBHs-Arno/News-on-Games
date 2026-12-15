@@ -1,359 +1,359 @@
 [
   {
     "id": 1,
-    "title": "Microsoft Issues Statement After AI Moderation Incorrectly Banned Xbox Users for Unlocking Profanity-Riddled GTA 6 Achievement",
+    "title": "Sick of Running Away From the Cops in GTA 6? Just Spray Everyone With Poop",
     "source": "IGN",
-    "summary": "Microsoft has admitted its AI moderation tools incorrectly banned Xbox users for unlocking a profanity-riddled GTA 6 achievement after trolls hunted public profiles to report.",
-    "date": "Mon, 14 Dec 2026 07:25:26 +0000",
-    "link": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Xbox",
-      "AI"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 2,
-    "title": "nWay, Dev Behind Power Rangers: Battle for the Grid, Is Shutting Down",
-    "source": "IGN",
-    "summary": "nWay, the game developer behind 2019's Power Rangers: Battle for the Grid, has announced it is shutting down.",
-    "date": "Mon, 14 Dec 2026 00:19:00 +0000",
-    "link": "https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.3,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "Fortnite Dev Calls Ali-A Infinite Token Video 'Misleading,' Confirms It Has Been Taken Down",
-    "source": "IGN",
-    "summary": "Fortnite developer Epic Games has called an Ali-A video referencing a rumored Infinite Token \"misleading\" and confirmed it has been taken down following community outcry.",
-    "date": "Sun, 13 Dec 2026 23:16:21 +0000",
-    "link": "https://www.ign.com/articles/fortnite-dev-calls-ali-a-infinite-token-video-misleading-confirms-it-has-been-taken-down",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.04,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "The Best Deals Today: Hyrule Warriors: Age of Imprisonment, Astro Bot, Control Resonant, and More",
-    "source": "IGN",
-    "summary": "",
-    "date": "Sun, 13 Dec 2026 22:38:58 +0000",
-    "link": "https://www.ign.com/articles/best-deals-for-december-13-2026",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.75,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 5,
-    "title": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence",
-    "source": "Eurogamer",
-    "summary": "Marathon's new PvE game mode - Expeditions - seems to be going down well. After leading the game to a new spike in players, Bungie is introducing this slightly-less-intense game mode to the challenging Cryo Archive. Read more...",
-    "date": "Mon, 14 Dec 2026 12:11:00 +0000",
-    "link": "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.11,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 6,
-    "title": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
-    "source": "Eurogamer",
-    "summary": "Given its critical acclaim and commercial success, it's hard to imagine Pragmata as anything but a huge hit for Capcom. Things didn't always look so rosy, however, especially during the game's extended development period, when early player feedback wasn't encouraging. Read more...",
-    "date": "Mon, 14 Dec 2026 11:38:50 +0000",
-    "link": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.01,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
-    "source": "Eurogamer",
-    "summary": "Action-RPG heavyweight Path of Exile 2 has launched, in full 1.0 form, breaking its player records in doing so, reaching nearly 1 million people concurrently. Read more...",
-    "date": "Mon, 14 Dec 2026 10:13:20 +0000",
-    "link": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.28,
-      "badge": "success"
-    },
-    "tags": [
-      "RPG"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says",
-    "source": "Eurogamer",
-    "summary": "Saber Interactive CCO Tim Willits has confirmed the Knights of the Old Republic remake will not launch in 2027 and hasn't yet got a 'Day One' Game Pass deal, despite leaked trailers indicating as much last week. Read more...",
-    "date": "Mon, 14 Dec 2026 10:11:50 +0000",
-    "link": "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.04,
-      "badge": "info"
-    },
-    "tags": [
-      "Remake"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 9,
-    "title": "Garry's Mod Successor Goes Free-To-Play This Week",
-    "source": "Polygon",
-    "summary": "Facepunch Studios is making Garry's Mod's spiritual successor, s&box, free-to-play on Dec. 15.",
-    "date": "Mon, 14 Dec 2026 12:00:17 GMT",
-    "link": "https://www.polygon.com/sbox-free-to-play-garrys-mod-sequel-garry-newman-interview/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.13,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "Rocksteady's New Batman: Arkham Game Could Be Closer Than You Think",
-    "source": "Polygon",
-    "summary": "Leakers suggest that Rocksteady is working on a new Batman: Arkham game, and it could arrive by 2028.",
-    "date": "Mon, 14 Dec 2026 11:55:24 GMT",
-    "link": "https://www.polygon.com/batman-arkham-rocksteady-rumors/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.13,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "Magic Fans Complain About the Game's Biggest Tournament Becoming 'Pay to Win'",
-    "source": "Polygon",
-    "summary": "Magic will introduce Arena Pro Tour Qualifiers in 2027, and they will allegedly feature best-of-one rules.",
-    "date": "Mon, 14 Dec 2026 11:08:26 GMT",
-    "link": "https://www.polygon.com/magic-arena-pro-tour-qualifiers-best-of-one-pay-to-win/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.29,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "Anya Taylor-Joy's Billion-Dollar Sci-Fi Epic Officially Dominates Netflix Streaming Charts",
-    "source": "Polygon",
-    "summary": "This epic space blockbuster arrived on Netflix at the end of November.",
-    "date": "Mon, 14 Dec 2026 11:06:17 GMT",
-    "link": "https://www.polygon.com/anya-taylor-joy-sci-fi-netflix-super-mario-galaxy-movie-streaming-december-2026/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.1,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "Ciri's new actor in The Witcher 4 says Geralt's VA Doug Cockle, was 'really down to earth' and is 'so committed to the games and the fan base'",
-    "source": "PC Gamer",
-    "summary": "Ciara Berkeley's been getting her mocap legs.",
-    "date": "Mon, 14 Dec 2026 11:55:31 +0000",
-    "link": "https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.27,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "Final Fantasy 7 Revelation demands 250 GB of SSD space as a minimum requirement, causing me to exclaim: 'In this economy?!?'",
-    "source": "PC Gamer",
-    "summary": "Think of my precious gigabytes.",
-    "date": "Mon, 14 Dec 2026 11:48:25 +0000",
-    "link": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.25,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "Escape from Tarkov servers down 'indefinitely' as unscheduled maintenance lasts over 12 hours",
-    "source": "PC Gamer",
-    "summary": "The extraction shooter is experiencing \"unexpected technical issues on the backend\".",
-    "date": "Mon, 14 Dec 2026 11:13:39 +0000",
-    "link": "https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.02,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
-    "source": "PC Gamer",
-    "summary": "\"The technology part became the noose that's tightening,\" as Daniel Thron said.",
-    "date": "Mon, 14 Dec 2026 01:00:46 +0000",
-    "link": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 17,
-    "title": "Zombie Games Are So Back",
-    "source": "GameSpot",
-    "summary": "I've said it many times in my writing career: I'll never grow bored of zombie games. Give me a new Left 4 Dead-like or a sprawling post-apocalypse like State of Decay or Days Gone annually, and I'll dive into each of them with the zeal of a kid on Christmas. That's why I try to take good care of our...",
-    "date": "Sat, 12 Dec 2026 00:24:52 +0000",
-    "link": "https://www.gamespot.com/articles/zombie-games-2027/",
+    "summary": "In what might be the funniest GTA 6 discovery yet, the best way to rob a jewellery store is to cover it in manure.",
+    "date": "Tue, 15 Dec 2026 12:22:48 +0000",
+    "link": "https://www.ign.com/articles/sick-of-running-away-from-the-cops-in-gta-6-just-spray-everyone-with-poop",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.14,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
+    "title": "Star-Lord Actor Chris Pratt Outlines Vision for Guardians of the Galaxy 4",
+    "source": "IGN",
+    "summary": "Star-Lord actor Chris Pratt has outlined his vision for Guardians of the Galaxy 4, should Marvel Studios move forward with it.",
+    "date": "Tue, 15 Dec 2026 11:47:18 +0000",
+    "link": "https://www.ign.com/articles/star-lord-actor-chris-pratt-outlines-vision-for-guardians-of-the-galaxy-4",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
+    "title": "Find the Perfect Gift for Him From Foot Locker's Holiday Collection, Including Vans, Nike, Adidas and More",
+    "source": "IGN",
+    "summary": "",
+    "date": "Tue, 15 Dec 2026 01:44:48 +0000",
+    "link": "https://www.ign.com/articles/foot-locker-holiday-gift-ideas-for-him-2026-adidas-vans-nike-more",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.75,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 4,
+    "title": "Here's When Avengers: Doomsday Reviews Will Go Live",
+    "source": "IGN",
+    "summary": "Avengers: Doomsday is almost upon us. Here’s when the review embargoes lift so you can know when to check out what we thought of the film, or avoid potential spoilers on social media until you see it for yourself.",
+    "date": "Tue, 15 Dec 2026 01:20:03 +0000",
+    "link": "https://www.ign.com/articles/heres-when-avengers-doomsday-reviews-will-go-live",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.06,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 5,
+    "title": "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence",
+    "source": "Eurogamer",
+    "summary": "World of Warcraft's new executive producer Ion Hazzikostas has announced an end to the 8-week update cadence that has been in place for Blizzard's popular MMO. This comes following consecutive updates plagued with frustrating gameplay and graphical bugs. Read more...",
+    "date": "Tue, 15 Dec 2026 12:51:30 +0000",
+    "link": "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "Patch"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
+    "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
+    "source": "Eurogamer",
+    "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features powering recent Game Awards 2026 darling, Grand Theft Auto 6, are not out of the reach for the tech. Read more...",
+    "date": "Tue, 15 Dec 2026 11:28:50 +0000",
+    "link": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.16,
+      "badge": "success"
+    },
+    "tags": [
+      "AI"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
+    "source": "Eurogamer",
+    "summary": "Developers of the upcoming Star Wars: Knights of The Old Republic Remake have said they're not using generative-AI in making the game, which includes art and asset-creation, and even extends to code. Read more...",
+    "date": "Tue, 15 Dec 2026 11:20:00 +0000",
+    "link": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.06,
+      "badge": "info"
+    },
+    "tags": [
+      "AI",
+      "Remake"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
+    "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+    "source": "Eurogamer",
+    "summary": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for Xbox Series X/S, PlayStation 5, PC, and Nintendo Switch 2. And - after director Naoki Hamaguchi hinted that the game might need roughly 200GB...",
+    "date": "Tue, 15 Dec 2026 11:07:40 +0000",
+    "link": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "PlayStation",
+      "Nintendo",
+      "Xbox",
+      "Remake"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 9,
+    "title": "10 Incredible Fantasy TV Shows That Are 10/10 Masterpieces",
+    "source": "Polygon",
+    "summary": "You can’t call yourself a fantasy fan until you’ve watched all the episodes of these 10 fantasy masterpieces.",
+    "date": "Tue, 15 Dec 2026 13:00:18 GMT",
+    "link": "https://www.polygon.com/10-incredible-fantasy-tv-shows-that-are-masterpieces/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.9,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "‘Not Revisiting Nostalgia’: Star Wars: Starfighter Director Officially Sets the Tone for a New Era",
+    "source": "Polygon",
+    "summary": "The new direction of Star Wars seems promising, with the 'Starfighter' director promising not to rely on nostalgia.",
+    "date": "Tue, 15 Dec 2026 12:13:42 GMT",
+    "link": "https://www.polygon.com/star-wars-starfighter-director-slams-nostalgia/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.17,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "The Game Awards’ Biggest Reveal Makes Its Original Trilogy Under $10",
+    "source": "Polygon",
+    "summary": "If you're curious why Ace Attorney: Next Chapter was such a huge reveal at The Game Awards, check out the games that started it all",
+    "date": "Tue, 15 Dec 2026 12:00:17 GMT",
+    "link": "https://www.polygon.com/ace-attorney-trilogy-next-chapter/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.02,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "A New Era of Star Trek Is Coming to HBO",
+    "source": "Polygon",
+    "summary": "In the wake of the Alex Kurtzman era, Star Trek is reportedly getting a new TV series at HBO",
+    "date": "Tue, 15 Dec 2026 11:37:16 GMT",
+    "link": "https://www.polygon.com/star-trek-new-tv-series-hbo/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.14,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "Spyro: A Realm Beyond was made in 2 years without generative AI: 'We move like a speedboat'",
+    "source": "PC Gamer",
+    "summary": "\"We do things the way we do them.\"",
+    "date": "Tue, 15 Dec 2026 12:51:24 +0000",
+    "link": "https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "AI"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "Report says Lenovo's Legion Go Gen 2 will be getting Intel's top-of-the-line mobile chip, but there's a pricing-shaped elephant in the room",
+    "source": "PC Gamer",
+    "summary": "It is a very impressive chip.",
+    "date": "Tue, 15 Dec 2026 12:37:35 +0000",
+    "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 1.0,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'",
+    "source": "PC Gamer",
+    "summary": "Patch 12.2 is getting delayed, and further patches might take more time, too.",
+    "date": "Tue, 15 Dec 2026 11:21:21 +0000",
+    "link": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.04,
+      "badge": "info"
+    },
+    "tags": [
+      "Patch"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 16,
+    "title": "Task Manager might have been telling you the wrong CPU speeds since last month, according to MS",
+    "source": "PC Gamer",
+    "summary": "The bug doesn't affect CPU performance, apparently.",
+    "date": "Tue, 15 Dec 2026 11:17:08 +0000",
+    "link": "https://www.pcgamer.com/hardware/task-manager-might-have-been-telling-you-the-wrong-cpu-speeds-since-last-month-according-to-ms/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.15,
+      "badge": "danger"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 17,
+    "title": "The Witcher 4 Developer Isn’t Worried About Appealing To Everyone",
+    "source": "GameSpot",
+    "summary": "The Witcher franchise has grown over the years, starting with the original novels written by Andrzej Sapkowski and reaching new mediums like CD Projekt Red's critically acclaimed  video game adaptations. The last decade alone has seen The Witcher franchise reach new heights, especially with video ga...",
+    "date": "Tue, 15 Dec 2026 13:08:37 +0000",
+    "link": "https://www.gamespot.com/articles/the-witcher-4-developer-isnt-worried-about-appealing-to-everyone/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 18,
-    "title": "BioShock Movie Is Not A Cash Grab, Boss Says",
+    "title": "CD Projekt Red Wants The Witcher 4 To Be Bigger In All The Right Ways",
     "source": "GameSpot",
-    "summary": "BioShock series boss Rod Fergusson has provided an update on the long-in-development BioShock movie at Netflix, saying it's not a cash grab. \nSpeaking to Variety, Fergusson said director Francis Lawrence is a person who \"cares deeply about the franchise and is pushing to tell the best story possible...",
-    "date": "Fri, 11 Dec 2026 19:12:41 +0000",
-    "link": "https://www.gamespot.com/articles/bioshock-movie-is-not-a-cash-grab-boss-says/",
+    "summary": "The bar for open-world games rose with the release of Grand Theft Auto 6 this year, but if any studio is ready to meet that challenge head-on, it's The Witcher 4 developer CD Projekt Red. In November, CDPR joint CEO Michał Nowakowski spoke about how GTA 6 had been a source of inspiration, hoping fan...",
+    "date": "Tue, 15 Dec 2026 13:05:29 +0000",
+    "link": "https://www.gamespot.com/articles/cd-projekt-red-wants-the-witcher-4-to-be-bigger-in-all-the-right-ways/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.33,
+      "score": 0.22,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 19,
-    "title": "The BioShock Memento Mori Trailer Was Supposed To Confuse You, Dev Says",
+    "title": "Dead By Daylight’s Survivors Are Getting A Zombie Apocalypse Of Their Own",
     "source": "GameSpot",
-    "summary": "One of the big reveals from The Game Awards was the first trailer for the next BioShock game, Memento Mori. The trailer was puzzling to say the least, and that was by design, according to the developers.\nBioShock boss Rod Fergusson told Variety that the CG trailer was meant to \"speak for itself\" and...",
-    "date": "Fri, 11 Dec 2026 18:25:36 +0000",
-    "link": "https://www.gamespot.com/articles/the-bioshock-memento-mori-trailer-was-supposed-to-confuse-you-dev-says/",
+    "summary": "Another Dead by Daylight crossover has been announced, but this time, the popular online survival-horror game is the one that's making a leap into a different title. Starting December 15, State of Survival players on iOS and Android devices can expect to see a few familiar faces from Dead by Dayligh...",
+    "date": "Tue, 15 Dec 2026 11:00:00 +0000",
+    "link": "https://www.gamespot.com/articles/dead-by-daylight-survivors-are-getting-a-zombie-apocalypse-of-their-own/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.14,
-      "badge": "danger"
+      "label": "Neutral / Informative",
+      "score": 0.04,
+      "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 20,
-    "title": "God Bless The Ring, Tifa Is Bringing Ehrgeiz Back In Street Fighter 6",
+    "title": "The Witcher 4 Dev Discusses Moving On From Geralt",
     "source": "GameSpot",
-    "summary": "Capcom--when it wasn't busy not winning--dropped a new Street Fighter 6 trailer at The Game Awards, showing off Final Fantasy 7's Tifa Lockhart in action. As far as things go, this looked like a pretty standard Street Fighter 6 trailer, full of high-energy attacks, special moves, and meter-burning o...",
-    "date": "Fri, 11 Dec 2026 18:09:24 +0000",
-    "link": "https://www.gamespot.com/articles/god-bless-the-ring-tifa-is-bringing-ehrgeiz-back-in-street-fighter-6/",
+    "summary": "The Witcher 4 kicks off a new trilogy of The Witcher games that feature Ciri, not Geralt, as the main character. Geralt will still appear in The Witcher 4, and there are still more Geralt stories to come.\nGame director Philip Weber told GameSpot that The Witcher 3's Blood and Wine expansion establis...",
+    "date": "Mon, 14 Dec 2026 21:01:22 +0000",
+    "link": "https://www.gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.09,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.1,
+      "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   }
