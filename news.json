@@ -1,73 +1,72 @@
 [
   {
     "id": 1,
-    "title": "Sick of Running Away From the Cops in GTA 6? Just Spray Everyone With Poop",
+    "title": "Audible's Holiday Deal Is the Best Way to Prepare For the Dungeon Crawler Carl TV Series",
     "source": "IGN",
-    "summary": "In what might be the funniest GTA 6 discovery yet, the best way to rob a jewellery store is to cover it in manure.",
-    "date": "Tue, 15 Dec 2026 12:22:48 +0000",
-    "link": "https://www.ign.com/articles/sick-of-running-away-from-the-cops-in-gta-6-just-spray-everyone-with-poop",
+    "summary": "Get through the first half of the series for just $4.",
+    "date": "Wed, 16 Dec 2026 01:15:06 +0000",
+    "link": "https://www.ign.com/articles/audibles-holiday-deal-is-the-best-way-to-prepare-for-the-dungeon-crawler-carl-tv-series",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.14,
+      "score": 0.36,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "Star-Lord Actor Chris Pratt Outlines Vision for Guardians of the Galaxy 4",
+    "title": "Avengers: Doomsday Post-Credits Scene Limited to Infinity Vision Screenings Only",
     "source": "IGN",
-    "summary": "Star-Lord actor Chris Pratt has outlined his vision for Guardians of the Galaxy 4, should Marvel Studios move forward with it.",
-    "date": "Tue, 15 Dec 2026 11:47:18 +0000",
-    "link": "https://www.ign.com/articles/star-lord-actor-chris-pratt-outlines-vision-for-guardians-of-the-galaxy-4",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "Find the Perfect Gift for Him From Foot Locker's Holiday Collection, Including Vans, Nike, Adidas and More",
-    "source": "IGN",
-    "summary": "",
-    "date": "Tue, 15 Dec 2026 01:44:48 +0000",
-    "link": "https://www.ign.com/articles/foot-locker-holiday-gift-ideas-for-him-2026-adidas-vans-nike-more",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.75,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "Here's When Avengers: Doomsday Reviews Will Go Live",
-    "source": "IGN",
-    "summary": "Avengers: Doomsday is almost upon us. Here’s when the review embargoes lift so you can know when to check out what we thought of the film, or avoid potential spoilers on social media until you see it for yourself.",
-    "date": "Tue, 15 Dec 2026 01:20:03 +0000",
-    "link": "https://www.ign.com/articles/heres-when-avengers-doomsday-reviews-will-go-live",
+    "summary": "Disney has confirmed to IGN that Avengers: Doomsday’s post-credits scene is limited to Infinity Vision screenings of the film.",
+    "date": "Wed, 16 Dec 2026 00:45:38 +0000",
+    "link": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.06,
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
+    "title": "New York Game Awards 2027 Nominees Revealed Alongside Three New Categories",
+    "source": "IGN",
+    "summary": "The New York Game Awards Critics Circle has officially revealed the nominees for the 16th annual New York Game Awards.",
+    "date": "Wed, 16 Dec 2026 00:18:16 +0000",
+    "link": "https://www.ign.com/articles/new-york-game-awards-2027-nominees-revealed-alongside-three-new-categories",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.09,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 4,
+    "title": "Save 27% Off SCUF's Valor Pro Wireless TMR Pro-Grade Gaming Controller for PC and Xbox",
+    "source": "IGN",
+    "summary": "There aren't many better gifts for the hardcore gamer than an endgame controller.",
+    "date": "Wed, 16 Dec 2026 00:00:00 +0000",
+    "link": "https://www.ign.com/articles/scuf-valor-pro-gaming-controller-deal-december-2026",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.5,
+      "badge": "success"
+    },
+    "tags": [
+      "Xbox"
     ],
     "read_time": "1 min read"
   },
@@ -118,8 +117,8 @@
       "badge": "info"
     },
     "tags": [
-      "AI",
-      "Remake"
+      "Remake",
+      "AI"
     ],
     "read_time": "1 min read"
   },
@@ -136,95 +135,129 @@
       "badge": "info"
     },
     "tags": [
+      "Remake",
       "PlayStation",
       "Nintendo",
-      "Xbox",
-      "Remake"
+      "Xbox"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
-    "title": "10 Incredible Fantasy TV Shows That Are 10/10 Masterpieces",
+    "title": "Avengers: Doomsday Reviews Are Officially In — and They're Not Pretty",
     "source": "Polygon",
-    "summary": "You can’t call yourself a fantasy fan until you’ve watched all the episodes of these 10 fantasy masterpieces.",
-    "date": "Tue, 15 Dec 2026 13:00:18 GMT",
-    "link": "https://www.polygon.com/10-incredible-fantasy-tv-shows-that-are-masterpieces/",
+    "summary": "Avengers: Doomsday reviews are live and it's looking like a disastrous revival for Marvel Studios, with a series-low Rotten Tomatoes score.",
+    "date": "Tue, 15 Dec 2026 23:29:56 GMT",
+    "link": "https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.9,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.23,
+      "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 10,
-    "title": "‘Not Revisiting Nostalgia’: Star Wars: Starfighter Director Officially Sets the Tone for a New Era",
+    "title": "Avengers: Doomsday Review: Doomed to Tear Marvel’s Fanbase Apart",
     "source": "Polygon",
-    "summary": "The new direction of Star Wars seems promising, with the 'Starfighter' director promising not to rely on nostalgia.",
-    "date": "Tue, 15 Dec 2026 12:13:42 GMT",
-    "link": "https://www.polygon.com/star-wars-starfighter-director-slams-nostalgia/",
+    "summary": "Avengers: Doomsday is a big, exciting comic book movie epic, but its marketing campaign spoiled much of the excitment.",
+    "date": "Tue, 15 Dec 2026 23:00:17 GMT",
+    "link": "https://www.polygon.com/avengers-doomsday-review/",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.17,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 11,
-    "title": "The Game Awards’ Biggest Reveal Makes Its Original Trilogy Under $10",
+    "title": "One of Lego's Most Elusive Pieces Just Turned Up 29 Years Later",
     "source": "Polygon",
-    "summary": "If you're curious why Ace Attorney: Next Chapter was such a huge reveal at The Game Awards, check out the games that started it all",
-    "date": "Tue, 15 Dec 2026 12:00:17 GMT",
-    "link": "https://www.polygon.com/ace-attorney-trilogy-next-chapter/",
+    "summary": "This Lego piece with an unusual origin story is considered a ‘holy grail’ by fans",
+    "date": "Tue, 15 Dec 2026 21:16:37 GMT",
+    "link": "https://www.polygon.com/lego-cargo-spill-octopus-rare-shipping-container-guernsey/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.02,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.23,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 12,
-    "title": "A New Era of Star Trek Is Coming to HBO",
+    "title": "11 Years Later, Matt Damon’s Sci-Fi Survival Masterpiece Is Free to Watch on Tubi",
     "source": "Polygon",
-    "summary": "In the wake of the Alex Kurtzman era, Star Trek is reportedly getting a new TV series at HBO",
-    "date": "Tue, 15 Dec 2026 11:37:16 GMT",
-    "link": "https://www.polygon.com/star-trek-new-tv-series-hbo/",
+    "summary": "Drew Goddard cut some of the tension and black humor from Andy Weir's bestselling novel The Martian for the film starring Matt Damon",
+    "date": "Tue, 15 Dec 2026 21:04:18 GMT",
+    "link": "https://www.polygon.com/the-martian-book-vs-film-matt-damon-andy-weir-free-tubi-december-2026/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.14,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.08,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 13,
-    "title": "Spyro: A Realm Beyond was made in 2 years without generative AI: 'We move like a speedboat'",
+    "title": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
     "source": "PC Gamer",
-    "summary": "\"We do things the way we do them.\"",
-    "date": "Tue, 15 Dec 2026 12:51:24 +0000",
-    "link": "https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat/",
+    "summary": "Look, having Spirit City: Lofi Sessions on in the background all day makes me more productive, I swear.",
+    "date": "Tue, 15 Dec 2026 23:32:02 +0000",
+    "link": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.2,
+      "badge": "success"
+    },
+    "tags": [
+      "Steam"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "'We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where they go from here",
+    "source": "PC Gamer",
+    "summary": "Matchmaking is coming back to Splitgate, Arena Reloaded, and Empulse, new projects \"across multiple genres\" are being prototyped, and some lessons have been learned.",
+    "date": "Tue, 15 Dec 2026 22:25:04 +0000",
+    "link": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.0,
+      "score": -0.01,
+      "badge": "info"
+    },
+    "tags": [
+      "FPS"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
+    "source": "PC Gamer",
+    "summary": "Daniel Vogel, chief operating officer at Epic, believes the recent release of OpenAI's GPT-6.3 Astra model represents \"a fundamental shift in artistic expression.\"",
+    "date": "Tue, 15 Dec 2026 20:18:58 +0000",
+    "link": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.08,
       "badge": "info"
     },
     "tags": [
@@ -233,33 +266,67 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
-    "title": "Report says Lenovo's Legion Go Gen 2 will be getting Intel's top-of-the-line mobile chip, but there's a pricing-shaped elephant in the room",
+    "id": 16,
+    "title": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
     "source": "PC Gamer",
-    "summary": "It is a very impressive chip.",
-    "date": "Tue, 15 Dec 2026 12:37:35 +0000",
-    "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room/",
+    "summary": "\"Game development is a completely different world to how it was six months ago,\" says Facepunch Studios founder Garry Newman.",
+    "date": "Tue, 15 Dec 2026 19:07:27 +0000",
+    "link": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 1.0,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.17,
+      "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 15,
-    "title": "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'",
-    "source": "PC Gamer",
-    "summary": "Patch 12.2 is getting delayed, and further patches might take more time, too.",
-    "date": "Tue, 15 Dec 2026 11:21:21 +0000",
-    "link": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
+    "id": 17,
+    "title": "GTA 6 Gets A $10 Discount On PS5",
+    "source": "GameSpot",
+    "summary": "Rockstar's Grand Theft Auto 6 is the biggest game in the world right now, and it's also now on sale for the first time, at least on PlayStation 5.\nAmazon's Woot is currently selling the PS5 edition for $70, which is $10 off its normal $80 price point. One key thing to know about this deal, however, ...",
+    "date": "Tue, 15 Dec 2026 20:29:46 +0000",
+    "link": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.04,
+      "score": 0.06,
+      "badge": "info"
+    },
+    "tags": [
+      "PlayStation"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 18,
+    "title": "Xbox Will Begin Spin-Off Process In 2027, Analyst Predicts",
+    "source": "GameSpot",
+    "summary": "Microsoft will begin the process of spinning off Xbox in 2027, according to a prediction from Rhys Elliott of Alinea Analytics. \nHe said he believes 2027 will be the year that \"Microsoft stops pretending Xbox is a console business and starts treating it as what it already is: a publisher. And a damn...",
+    "date": "Tue, 15 Dec 2026 19:49:55 +0000",
+    "link": "https://www.gamespot.com/articles/xbox-will-begin-spin-off-process-in-2027-analyst-predicts/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "Xbox"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 19,
+    "title": "World Of Warcraft Is Slowing Down Its Patch Cycles, As Blizzard Delays Major Update",
+    "source": "GameSpot",
+    "summary": "World of Warcraft: Midnight's next major update, titled Eclipse, will be coming several weeks later than originally expected, with Blizzard stating it's giving the patch \"more time to bake.\"\nOriginally, Blizzard planned for Eclipse to arrive towards the end of January, bringing with it a final confr...",
+    "date": "Tue, 15 Dec 2026 17:36:15 +0000",
+    "link": "https://www.gamespot.com/articles/world-of-warcraft-is-slowing-down-its-patch-cycles-as-blizzard-delays-major-update/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.07,
       "badge": "info"
     },
     "tags": [
@@ -268,92 +335,20 @@
     "read_time": "1 min read"
   },
   {
-    "id": 16,
-    "title": "Task Manager might have been telling you the wrong CPU speeds since last month, according to MS",
-    "source": "PC Gamer",
-    "summary": "The bug doesn't affect CPU performance, apparently.",
-    "date": "Tue, 15 Dec 2026 11:17:08 +0000",
-    "link": "https://www.pcgamer.com/hardware/task-manager-might-have-been-telling-you-the-wrong-cpu-speeds-since-last-month-according-to-ms/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.15,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 17,
-    "title": "The Witcher 4 Developer Isn’t Worried About Appealing To Everyone",
-    "source": "GameSpot",
-    "summary": "The Witcher franchise has grown over the years, starting with the original novels written by Andrzej Sapkowski and reaching new mediums like CD Projekt Red's critically acclaimed  video game adaptations. The last decade alone has seen The Witcher franchise reach new heights, especially with video ga...",
-    "date": "Tue, 15 Dec 2026 13:08:37 +0000",
-    "link": "https://www.gamespot.com/articles/the-witcher-4-developer-isnt-worried-about-appealing-to-everyone/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.07,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 18,
-    "title": "CD Projekt Red Wants The Witcher 4 To Be Bigger In All The Right Ways",
-    "source": "GameSpot",
-    "summary": "The bar for open-world games rose with the release of Grand Theft Auto 6 this year, but if any studio is ready to meet that challenge head-on, it's The Witcher 4 developer CD Projekt Red. In November, CDPR joint CEO Michał Nowakowski spoke about how GTA 6 had been a source of inspiration, hoping fan...",
-    "date": "Tue, 15 Dec 2026 13:05:29 +0000",
-    "link": "https://www.gamespot.com/articles/cd-projekt-red-wants-the-witcher-4-to-be-bigger-in-all-the-right-ways/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.22,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 19,
-    "title": "Dead By Daylight’s Survivors Are Getting A Zombie Apocalypse Of Their Own",
-    "source": "GameSpot",
-    "summary": "Another Dead by Daylight crossover has been announced, but this time, the popular online survival-horror game is the one that's making a leap into a different title. Starting December 15, State of Survival players on iOS and Android devices can expect to see a few familiar faces from Dead by Dayligh...",
-    "date": "Tue, 15 Dec 2026 11:00:00 +0000",
-    "link": "https://www.gamespot.com/articles/dead-by-daylight-survivors-are-getting-a-zombie-apocalypse-of-their-own/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.04,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 20,
-    "title": "The Witcher 4 Dev Discusses Moving On From Geralt",
+    "title": "A New Halo Movie Is On The Way, But It’s Not What You Think",
     "source": "GameSpot",
-    "summary": "The Witcher 4 kicks off a new trilogy of The Witcher games that feature Ciri, not Geralt, as the main character. Geralt will still appear in The Witcher 4, and there are still more Geralt stories to come.\nGame director Philip Weber told GameSpot that The Witcher 3's Blood and Wine expansion establis...",
-    "date": "Mon, 14 Dec 2026 21:01:22 +0000",
-    "link": "https://www.gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt/",
+    "summary": "A new Halo movie has been announced, but it's not the kind of movie that Peter Jackson tried to make decades ago. Instead, Halo'd, is a satirical comedy about Bungie, the studio that created the Halo franchise. \nThe new Halo movie will tell the story of how a small team in Chicago \"accidentally made...",
+    "date": "Tue, 15 Dec 2026 17:24:12 +0000",
+    "link": "https://www.gamespot.com/articles/a-new-halo-movie-is-on-the-way-but-its-not-what-you-think/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.1,
+      "score": 0.15,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   }
