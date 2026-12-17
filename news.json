@@ -1,78 +1,114 @@
 [
   {
     "id": 1,
-    "title": "Wall Street Analyst Fears Avengers: Doomsday's Reception May Damage Performance of Future MCU Projects",
+    "title": "GTA 6 Peggy Actor Steals Her Own Mobility Scooter and Gets Scared by an Iguana",
     "source": "IGN",
-    "summary": "Avengers: Doomsday's negative critical reception has caused one analyst to express concern over how this will impact Marvel's brand going forward.",
-    "date": "Thu, 17 Dec 2026 01:04:08 +0000",
-    "link": "https://www.ign.com/articles/wall-street-analyst-fears-avengers-doomsdays-reception-may-damage-performance-of-future-mcu-projects",
+    "summary": "Cheryl Stern, the actor behind Peggy in GTA 6, has shared a clip of herself playing the game. In the clip, she found the side mission involving her and laughed while robbing her character’s mobility scooter.",
+    "date": "Thu, 17 Dec 2026 11:19:38 +0000",
+    "link": "https://www.ign.com/articles/gta-6-peggy-actor-steals-her-own-mobility-scooter",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.1,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.12,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "Searches for ‘Doomsday Refund’ Skyrocket on Google as Early Reviews Cause Fans to Lose Faith in Latest MCU Movie",
+    "title": "Denis Villeneuve Explains Why Robert Pattinson Is His Perfect Bond",
     "source": "IGN",
-    "summary": "Early reviews for Avengers: Doomsday have painted the latest Marvel movie in a less-than-flattering light, to the point where fans are flocking to Google for help refunding their tickets.",
-    "date": "Thu, 17 Dec 2026 01:01:08 +0000",
-    "link": "https://www.ign.com/articles/searches-for-doomsday-refund-skyrocket-on-google-as-early-reviews-cause-fans-to-lose-faith-in-latest-mcu-movie",
+    "summary": "The next James Bond director, Denis Villeneuve, says that he wanted Robert Pattinson to play the lead because he's \"like a wild animal.\"",
+    "date": "Thu, 17 Dec 2026 10:56:04 +0000",
+    "link": "https://www.ign.com/articles/why-robert-pattinson-is-james-bond-denis-villeneuve",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.32,
+      "score": 0.37,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "These $12 Roller Blade Style Caster Wheels Are a Big Upgrade For Your Gaming Chair",
+    "title": "Avengers: Secret Wars Reportedly Secures Imax Exclusivity for December 2027",
     "source": "IGN",
-    "summary": "Easy and affordable drop-in solution for your Secretlab, Razerm Herman Miller, Steelcase, and more",
-    "date": "Thu, 17 Dec 2026 00:35:00 +0000",
-    "link": "https://www.ign.com/articles/roller-blade-style-gaming-chair-caster-wheels-deal-december-2026",
+    "summary": "Dune: Part 3 has Imax exclusivity ahead of Avengers: Doomsday in this week’s box office bonanza, but it sounds like it will be different when Avengers: Secret Wars goes up against The Lord of the Rings The Hunt for Gollum in December 2027.",
+    "date": "Thu, 17 Dec 2026 10:43:59 +0000",
+    "link": "https://www.ign.com/articles/avengers-secret-wars-reportedly-secures-imax-exclusivity-for-december-2027",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.31,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.27,
+      "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "'The EA of Movies' — Marvel Fans Aren't Happy With Avengers: Doomsday's Exclusive Infinity Vision Post-Credits Scene",
+    "title": "Exclusive: First Look at the New Squirtle, Wartortle, and Blastoise Cards in Pokémon TCG’s Flowing Fists Expansion",
     "source": "IGN",
-    "summary": "Disney confirmed to IGN that the post-credits scene in Avengers: Doomsday is limited to Infinity Vision screenings only, and it’s safe to say that fans aren’t exactly happy about this news.",
-    "date": "Thu, 17 Dec 2026 00:26:34 +0000",
-    "link": "https://www.ign.com/articles/the-ea-of-movies-marvel-fans-arent-happy-with-avengers-doomsdays-exclusive-infinity-vision-post-credits-scene",
+    "summary": "Get an exclusive first look at the English Squirtle, Wartortle, and Blastoise cards from the Pokémon TCG Flowing Fists expansion, including Blastoise’s new Gushing Pump ability ahead of its February 2027 launch.",
+    "date": "Thu, 17 Dec 2026 10:03:47 +0000",
+    "link": "https://www.ign.com/articles/pokemon-tcg-flowing-fists-squirtle-wartortle-blastoise-card-reveal",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.4,
+      "score": 0.15,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 5,
+    "title": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
+    "source": "Eurogamer",
+    "summary": "World of Warcraft: Forever's developers have introduced widespread nerfs across its new raids: the Barrow Deeps and Hyjal Summit. All bosses have had their health and damage dropped by double-digit percentages, as the vast majority of players struggled to clear them. Read more...",
+    "date": "Thu, 17 Dec 2026 10:38:40 +0000",
+    "link": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.19,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
+    "title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
+    "source": "Eurogamer",
+    "summary": "Vampire Survivors is embarking on the path to end its years of support, starting with one final expansion called Final Update. This is actually not the last piece of content in development for the roguelite auto-shooter, and in typical fashion, it has an absurd amount of stuff. Read more...",
+    "date": "Thu, 17 Dec 2026 09:48:30 +0000",
+    "link": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
     "title": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
     "source": "Eurogamer",
     "summary": "Bungie has just announced Marathon's Free Starter Edition, which is an easy way for newcomers to dip their toes into the game. As Bungie tries to give its struggling extraction shooter a second wind, letting people through the gates for free seems like the best course of action. Read more...",
@@ -84,13 +120,13 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 6,
+    "id": 8,
     "title": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
     "source": "Eurogamer",
     "summary": "Capcom's generational hot streak reached a boiling point this year. Case in point, the publisher today announced that its action-adventure game Pragmata has sold over 3m copies since its release in April 2026. Read more...",
@@ -102,121 +138,120 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early",
-    "source": "Eurogamer",
-    "summary": "Star Wars: Knights of the Old Republic Remake made a dramatic return at this year's The Game Awards show, but the long-awaited game's big re-re-reveal didn't quite go as planned. A leak before the livestream almost derailed Saber Interactive's trailer slot, and reportedly had event organiser Geoff K...",
-    "date": "Wed, 16 Dec 2026 17:34:30 +0000",
-    "link": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.17,
-      "badge": "danger"
-    },
-    "tags": [
-      "Remake",
-      "RPG"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
-    "source": "Eurogamer",
-    "summary": "Squadron 42 finally has a release date. This is the star-studded single-player Star Citizen spin-off we've been waiting for, in some form, for more than a decade. The one with all the Hollywood actors in. The one that's supposed to sell the dramatic potential of Star Citizen's all-encompassing space...",
-    "date": "Wed, 16 Dec 2026 16:56:40 +0000",
-    "link": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.01,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
-    "title": "'Avengers: Doomsday' May Not Have Been Patrick Stewart’s Final Role After All",
+    "title": "WoW: Forever's Permadeath Mode Gets a Release Date",
     "source": "Polygon",
-    "summary": "While PAtrick Stewart's final role has widely been reported as being Professor X in Avenders: Doomsday, it's actually in Ted: The Animated Series",
-    "date": "Thu, 17 Dec 2026 03:00:27 GMT",
-    "link": "https://www.polygon.com/avengers-doomsday-may-not-have-been-patrick-stewarts-final-role-after-all/",
+    "summary": "Blizzard announced that World of Warcraft: Forever's Hardcore Ruleset will go live in February",
+    "date": "Thu, 17 Dec 2026 11:32:24 GMT",
+    "link": "https://www.polygon.com/wow-forever-hardcore-release-date/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.03,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.12,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 10,
-    "title": "'Avengers: Doomsday' Ending Explained and What Means for 'Secret Wars'",
+    "title": "The Lord of the Rings Is Coming to Fortnite, According to Leaks",
     "source": "Polygon",
-    "summary": "The film follows Infinity Wars’ formula with an explosive finale",
-    "date": "Thu, 17 Dec 2026 01:00:17 GMT",
-    "link": "https://www.polygon.com/avengers-doomsday-ending-explained-secret-wars/",
+    "summary": "Epic Games could bring Lord of the Rings, one of the most beloved fantasy worlds, to Fortnite this Winterfest.",
+    "date": "Thu, 17 Dec 2026 11:08:45 GMT",
+    "link": "https://www.polygon.com/fortnite-the-lord-of-the-rings-lotr-collab-leak/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.4,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.43,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 11,
-    "title": "Bungie Veteran Officially Joins New Halo Studio",
+    "title": "3 Makoto Shinkai Movies That Are 10/10 Anime Masterpieces",
     "source": "Polygon",
-    "summary": "The next Halo game just got some help from a Bungie veteran who has worked on Halo 2, Halo 3, and Destiny. CJ Cowan joins Methodical Games.",
-    "date": "Wed, 16 Dec 2026 23:06:21 GMT",
-    "link": "https://www.polygon.com/new-halo-game-studio-methodical-games/",
+    "summary": "Makoto Shinkai has mastered the art of beautiful heartbreak, and these three anime masterpieces show him at his absolute best.",
+    "date": "Thu, 17 Dec 2026 11:00:17 GMT",
+    "link": "https://www.polygon.com/makoto-shinkai-best-anime-movies/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.05,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.68,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 12,
-    "title": "Tattoo parlor locations and options in GTA 6",
+    "title": "Your Name and Suzume Director's New Movie Is His Most Ambitious Ever",
     "source": "Polygon",
-    "summary": "GTA 6's tattoo parlors offer a wide variety of ink and piercings. Here's where to find every tattoo parlor in GTA 6",
-    "date": "Wed, 16 Dec 2026 22:33:43 GMT",
-    "link": "https://www.polygon.com/gta-6-tattoo-parlor-locations-options/",
+    "summary": "Makoto Shinkai will be back in 2027 with a new feature film, Mado — Window Between Us, and it's going to be his most ambitious story.",
+    "date": "Thu, 17 Dec 2026 10:17:00 GMT",
+    "link": "https://www.polygon.com/makoto-shinkai-mado-the-window-new-movie/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.1,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.25,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 13,
+    "title": "Gigabyte is teasing a new 'ultra-thin' Nova Lake gaming laptop, but the AI marketing is putting me off",
+    "source": "PC Gamer",
+    "summary": "We don't yet have a release date or price.",
+    "date": "Thu, 17 Dec 2026 11:34:29 +0000",
+    "link": "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.14,
+      "badge": "success"
+    },
+    "tags": [
+      "AI"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
+    "source": "PC Gamer",
+    "summary": "YoYoGames revealed it was shifting to a new licensing model earlier this year.",
+    "date": "Thu, 17 Dec 2026 11:04:09 +0000",
+    "link": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
     "title": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
     "source": "PC Gamer",
     "summary": "Space drama, Matthew McConaughey, and close encounters of the romantic kind.",
@@ -233,7 +268,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
+    "id": 16,
     "title": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
     "source": "PC Gamer",
     "summary": "Dwarf WHAT?",
@@ -245,44 +280,8 @@
       "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
-    "source": "PC Gamer",
-    "summary": "CJ Cowan worked on several early Halo games, and also held a key narrative role on Destiny and The Taken King.",
-    "date": "Wed, 16 Dec 2026 22:24:36 +0000",
-    "link": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.01,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release",
-    "source": "PC Gamer",
-    "summary": "Everyone can now grab their free skill point, courtesy of ResurrectEndlessFlame.",
-    "date": "Wed, 16 Dec 2026 21:05:07 +0000",
-    "link": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.33,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -299,8 +298,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -317,8 +316,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -335,8 +334,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -353,8 +352,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   }
