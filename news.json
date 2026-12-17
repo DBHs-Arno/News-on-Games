@@ -1,104 +1,14 @@
 [
   {
     "id": 1,
-    "title": "GTA 6 Peggy Actor Steals Her Own Mobility Scooter and Gets Scared by an Iguana",
+    "title": "Outlast Movie in the Works From NEON, JT Petty to Write Script",
     "source": "IGN",
-    "summary": "Cheryl Stern, the actor behind Peggy in GTA 6, has shared a clip of herself playing the game. In the clip, she found the side mission involving her and laughed while robbing her character’s mobility scooter.",
-    "date": "Thu, 17 Dec 2026 11:19:38 +0000",
-    "link": "https://www.ign.com/articles/gta-6-peggy-actor-steals-her-own-mobility-scooter",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.12,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 2,
-    "title": "Denis Villeneuve Explains Why Robert Pattinson Is His Perfect Bond",
-    "source": "IGN",
-    "summary": "The next James Bond director, Denis Villeneuve, says that he wanted Robert Pattinson to play the lead because he's \"like a wild animal.\"",
-    "date": "Thu, 17 Dec 2026 10:56:04 +0000",
-    "link": "https://www.ign.com/articles/why-robert-pattinson-is-james-bond-denis-villeneuve",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.37,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "Avengers: Secret Wars Reportedly Secures Imax Exclusivity for December 2027",
-    "source": "IGN",
-    "summary": "Dune: Part 3 has Imax exclusivity ahead of Avengers: Doomsday in this week’s box office bonanza, but it sounds like it will be different when Avengers: Secret Wars goes up against The Lord of the Rings The Hunt for Gollum in December 2027.",
-    "date": "Thu, 17 Dec 2026 10:43:59 +0000",
-    "link": "https://www.ign.com/articles/avengers-secret-wars-reportedly-secures-imax-exclusivity-for-december-2027",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.27,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "Exclusive: First Look at the New Squirtle, Wartortle, and Blastoise Cards in Pokémon TCG’s Flowing Fists Expansion",
-    "source": "IGN",
-    "summary": "Get an exclusive first look at the English Squirtle, Wartortle, and Blastoise cards from the Pokémon TCG Flowing Fists expansion, including Blastoise’s new Gushing Pump ability ahead of its February 2027 launch.",
-    "date": "Thu, 17 Dec 2026 10:03:47 +0000",
-    "link": "https://www.ign.com/articles/pokemon-tcg-flowing-fists-squirtle-wartortle-blastoise-card-reveal",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.15,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 5,
-    "title": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
-    "source": "Eurogamer",
-    "summary": "World of Warcraft: Forever's developers have introduced widespread nerfs across its new raids: the Barrow Deeps and Hyjal Summit. All bosses have had their health and damage dropped by double-digit percentages, as the vast majority of players struggled to clear them. Read more...",
-    "date": "Thu, 17 Dec 2026 10:38:40 +0000",
-    "link": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.19,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 6,
-    "title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
-    "source": "Eurogamer",
-    "summary": "Vampire Survivors is embarking on the path to end its years of support, starting with one final expansion called Final Update. This is actually not the last piece of content in development for the roguelite auto-shooter, and in typical fashion, it has an absurd amount of stuff. Read more...",
-    "date": "Thu, 17 Dec 2026 09:48:30 +0000",
-    "link": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
+    "summary": "A live-action Outlast movie is in the works from NEON, and its script is being penned by the game's original writer.",
+    "date": "Thu, 17 Dec 2026 19:49:55 +0000",
+    "link": "https://www.ign.com/articles/outlast-movie-in-the-works-from-neon-jt-petty-to-write-script",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.0,
+      "score": -0.01,
       "badge": "info"
     },
     "tags": [
@@ -108,12 +18,29 @@
     "read_time": "1 min read"
   },
   {
-    "id": 7,
-    "title": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
-    "source": "Eurogamer",
-    "summary": "Bungie has just announced Marathon's Free Starter Edition, which is an easy way for newcomers to dip their toes into the game. As Bungie tries to give its struggling extraction shooter a second wind, letting people through the gates for free seems like the best course of action. Read more...",
-    "date": "Wed, 16 Dec 2026 18:56:30 +0000",
-    "link": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
+    "id": 2,
+    "title": "Path of Exile 2 Patch Should Make Your Armies Much Less Expensive",
+    "source": "IGN",
+    "summary": "Path of Exile 2 is fresh off of a monumental launch, peaking at nearly a million concurrent players. After teasing some of the things it was working on, Grinding Gear Games released its first major patch of the 1.0 release late last night.",
+    "date": "Thu, 17 Dec 2026 19:10:53 +0000",
+    "link": "https://www.ign.com/articles/path-of-exile-2-patch-should-make-your-armies-much-less-expensive",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.03,
+      "badge": "info"
+    },
+    "tags": [
+      "Patch"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
+    "title": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
+    "source": "IGN",
+    "summary": "Also get $20 in bonus Audible credit good for your next audiobook purchase.",
+    "date": "Thu, 17 Dec 2026 18:55:00 +0000",
+    "link": "https://www.ign.com/articles/audible-holiday-sale-2026",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.26,
@@ -126,172 +53,12 @@
     "read_time": "1 min read"
   },
   {
-    "id": 8,
-    "title": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
-    "source": "Eurogamer",
-    "summary": "Capcom's generational hot streak reached a boiling point this year. Case in point, the publisher today announced that its action-adventure game Pragmata has sold over 3m copies since its release in April 2026. Read more...",
-    "date": "Wed, 16 Dec 2026 18:27:00 +0000",
-    "link": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.14,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 9,
-    "title": "WoW: Forever's Permadeath Mode Gets a Release Date",
-    "source": "Polygon",
-    "summary": "Blizzard announced that World of Warcraft: Forever's Hardcore Ruleset will go live in February",
-    "date": "Thu, 17 Dec 2026 11:32:24 GMT",
-    "link": "https://www.polygon.com/wow-forever-hardcore-release-date/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.12,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "The Lord of the Rings Is Coming to Fortnite, According to Leaks",
-    "source": "Polygon",
-    "summary": "Epic Games could bring Lord of the Rings, one of the most beloved fantasy worlds, to Fortnite this Winterfest.",
-    "date": "Thu, 17 Dec 2026 11:08:45 GMT",
-    "link": "https://www.polygon.com/fortnite-the-lord-of-the-rings-lotr-collab-leak/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.43,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "3 Makoto Shinkai Movies That Are 10/10 Anime Masterpieces",
-    "source": "Polygon",
-    "summary": "Makoto Shinkai has mastered the art of beautiful heartbreak, and these three anime masterpieces show him at his absolute best.",
-    "date": "Thu, 17 Dec 2026 11:00:17 GMT",
-    "link": "https://www.polygon.com/makoto-shinkai-best-anime-movies/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.68,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "Your Name and Suzume Director's New Movie Is His Most Ambitious Ever",
-    "source": "Polygon",
-    "summary": "Makoto Shinkai will be back in 2027 with a new feature film, Mado — Window Between Us, and it's going to be his most ambitious story.",
-    "date": "Thu, 17 Dec 2026 10:17:00 GMT",
-    "link": "https://www.polygon.com/makoto-shinkai-mado-the-window-new-movie/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.25,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "Gigabyte is teasing a new 'ultra-thin' Nova Lake gaming laptop, but the AI marketing is putting me off",
-    "source": "PC Gamer",
-    "summary": "We don't yet have a release date or price.",
-    "date": "Thu, 17 Dec 2026 11:34:29 +0000",
-    "link": "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.14,
-      "badge": "success"
-    },
-    "tags": [
-      "AI"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
-    "source": "PC Gamer",
-    "summary": "YoYoGames revealed it was shifting to a new licensing model earlier this year.",
-    "date": "Thu, 17 Dec 2026 11:04:09 +0000",
-    "link": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.07,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
-    "source": "PC Gamer",
-    "summary": "Space drama, Matthew McConaughey, and close encounters of the romantic kind.",
-    "date": "Thu, 17 Dec 2026 01:59:34 +0000",
-    "link": "https://www.pcgamer.com/games/rpg/exodus-guide/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.2,
-      "badge": "success"
-    },
-    "tags": [
-      "RPG"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
-    "source": "PC Gamer",
-    "summary": "Dwarf WHAT?",
-    "date": "Wed, 16 Dec 2026 22:36:48 +0000",
-    "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.32,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 17,
-    "title": "Halo 2 And 3 Veteran Returns To Franchise For Next Game As Halo Studios Boss Leaves",
-    "source": "GameSpot",
-    "summary": "Following the announcement that Activision had brought on Methodical Games to make the next Halo game, it's now been confirmed that CJ Cowan, a Bungie veteran, has joined the team as its narrative design director.\nCowan worked at Bungie for 13 years, joining the team in 2003. He worked on popular Ha...",
-    "date": "Wed, 16 Dec 2026 19:37:25 +0000",
-    "link": "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/",
+    "id": 4,
+    "title": "The Just-Discounted Apple AirPods 5 Noise Canceling Earbuds Is the Best Gift Under $100 for an iPhone User",
+    "source": "IGN",
+    "summary": "The least expensive AirPods you can get with active noise cancelation.",
+    "date": "Thu, 17 Dec 2026 18:50:00 +0000",
+    "link": "https://www.ign.com/articles/apple-airpods-5-noise-canceling-earbuds-deal-december-2026",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.02,
@@ -304,15 +71,33 @@
     "read_time": "1 min read"
   },
   {
-    "id": 18,
-    "title": "The Best RPGs Of 2026 According To Metacritic",
-    "source": "GameSpot",
-    "summary": "From swords-and-sorcery adventuring to espionage missions defined by Cold War-era paranoia, these were the best-reviewed RPGs of 2026.\nLast year's best-reviewed RPGs were dominated by remakes and remasters, but 2026 is a little different. While remasters and expansions occupied the very top tier of ...",
-    "date": "Wed, 16 Dec 2026 17:00:00 +0000",
-    "link": "https://www.gamespot.com/articles/the-best-rpgs-of-2026-according-to-metacritic/",
+    "id": 5,
+    "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
+    "source": "Eurogamer",
+    "summary": "One of the biggest reveals during The Game Awards 2026 was, of course, Injustice 3, with NetherRealm chief creative officer Ed Boon walking on stage and giving the world the first official look at the studio's next DC fighter. In the wake of this announcement, fighting game fans are looking back at ...",
+    "date": "Thu, 17 Dec 2026 17:27:30 +0000",
+    "link": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.06,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
+    "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
+    "source": "Eurogamer",
+    "summary": "Grand Theft Auto 6 was not only the best-selling video in the US in November 2026 - and the best-selling title released in 2026 altogether - it also broke industry records by claiming the biggest video game launch in US history, based on dollar sales. Read more...",
+    "date": "Thu, 17 Dec 2026 14:00:00 +0000",
+    "link": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.14,
+      "score": 0.11,
       "badge": "success"
     },
     "tags": [
@@ -322,16 +107,227 @@
     "read_time": "1 min read"
   },
   {
-    "id": 19,
-    "title": "I’ll Believe It When I See It: Star Citizen’s Squadron 42 Mode Is Officially Out Next Year",
-    "source": "GameSpot",
-    "summary": "After more than a decade, Star Citizen's single-player mode, Squadron 42, finally has a release date of June 30, 2027 on PC. The long-in-development sci-fi adventure from Cloud Imperium Games has been teased for around 12 years, along with its stacked cast of actors who'll play various authority fig...",
-    "date": "Wed, 16 Dec 2026 16:48:50 +0000",
-    "link": "https://www.gamespot.com/articles/ill-believe-it-when-i-see-it-star-citizen-squadron-42-mode-is-officially-out-next-year-june/",
+    "id": 7,
+    "title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up",
+    "source": "Eurogamer",
+    "summary": "CJ Cowan, a Bungie veteran, and key figure in Halo history, has joined the Methodical Games team as narrative design director on its as-yet-unrevealed Halo game. Cowan is a 13-year veteran of Bungie: he initially joined the Seattle-based developer way back in 2003 and worked on Halo 2, Halo 3, ODST,...",
+    "date": "Thu, 17 Dec 2026 13:16:30 +0000",
+    "link": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.05,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
+    "title": "After being snubbed in The Witcher 3, CD Projekt Red is doing Iorveth justice and making him a key character in The Witcher 4",
+    "source": "Eurogamer",
+    "summary": "Aside from Lady Gaga's reveal as Orellia, arguably the biggest The Witcher 4 news from The Game Awards 2026 was the return of Iorveth (Iorweth), the Elven rebel who played a major role in The Witcher 2: Assassins of Kings. Read more...",
+    "date": "Thu, 17 Dec 2026 12:39:30 +0000",
+    "link": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.03,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 9,
+    "title": "Marvel's Baldur's Gate 3 Alternative Is Basically Free on Steam Right Now",
+    "source": "Polygon",
+    "summary": "For people who like good RPGs, saving money, and spending time with their favorite characters, deals don’t get much better than this.",
+    "date": "Thu, 17 Dec 2026 21:33:14 GMT",
+    "link": "https://www.polygon.com/marvels-midnight-suns-discount-steam-xbox/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.12,
+      "score": 0.48,
       "badge": "success"
+    },
+    "tags": [
+      "Steam"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "A Near-Perfect Zombie Classic Is About to Leave Streaming",
+    "source": "Polygon",
+    "summary": "Train to Busan, the acclaimed 2016 South Korean zombie thriller, is set to exit Peacock in December.",
+    "date": "Thu, 17 Dec 2026 20:52:29 GMT",
+    "link": "https://www.polygon.com/train-to-busan-leaving-peacock-december-2026/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.17,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "5 Funniest ‘Far Side’ Comics About the Meaning of Life",
+    "source": "Polygon",
+    "summary": "The Far Side comic strip never really got that deep, so can the meaning of life be found in Gary Larson’s drawings?",
+    "date": "Thu, 17 Dec 2026 20:05:18 GMT",
+    "link": "https://www.polygon.com/best-far-side-comics-about-the-meaning-of-life/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "Steam's Winter Sale Is Live With the Last Good PC Gaming Sale of 2026",
+    "source": "Polygon",
+    "summary": "GOTY contenders alongside indie gaming darlings are all on sale thanks to Steam's new event",
+    "date": "Thu, 17 Dec 2026 19:53:38 GMT",
+    "link": "https://www.polygon.com/steam-winter-sale-best-discounts-price-cut-goty-game-picks/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.2,
+      "badge": "success"
+    },
+    "tags": [
+      "Steam"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
+    "source": "PC Gamer",
+    "summary": "Strategy publisher doubles down on AI use following  recent controversy, mandating it company-wide.",
+    "date": "Thu, 17 Dec 2026 21:04:26 +0000",
+    "link": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.01,
+      "badge": "info"
+    },
+    "tags": [
+      "AI"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
+    "source": "PC Gamer",
+    "summary": "The hardcore ruleset is available for testing right now before it launches next year.",
+    "date": "Thu, 17 Dec 2026 21:02:52 +0000",
+    "link": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.18,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "The first 10 GTA 6 mods we want when it comes to PC",
+    "source": "PC Gamer",
+    "summary": "Fully unlocked cheats, restrictions removed from photomode, and more mods we hope to see after the GTA 6 PC launch.",
+    "date": "Thu, 17 Dec 2026 19:28:13 +0000",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.38,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 16,
+    "title": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
+    "source": "PC Gamer",
+    "summary": "Noita's furiously complex Eye cipher has apparently been broken with the aid of LLMs.",
+    "date": "Thu, 17 Dec 2026 18:14:30 +0000",
+    "link": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.22,
+      "badge": "danger"
+    },
+    "tags": [
+      "AI"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 17,
+    "title": "After Resident Evil’s Huge Success, Its Producer’s Next Gaming Movie Has New Life",
+    "source": "GameSpot",
+    "summary": "A movie based on the horror game Outlast was announced in 2024, with The Hunger Games and Twilight studio Lionsgate making a deal with developer Red Barrels for it. Now, the film has changed hands, with Neon scooping it up, according to Deadline.\nWhile the production company is changing hands, the f...",
+    "date": "Thu, 17 Dec 2026 20:39:09 +0000",
+    "link": "https://www.gamespot.com/articles/after-resident-evils-huge-success-its-producers-next-gaming-movie-has-new-life/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.08,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 18,
+    "title": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”",
+    "source": "GameSpot",
+    "summary": "The PlayStation 5 is doing \"very well,\" according to Sony CEO Hiroko Totoki, and as such, the company is not \"aggressively\" pursuing a next-generation platform. \nSpeaking to Mizuho Securities analyst Yasuo Nakane in an interview recorded on November 26 and published on December 17, Totoki said peopl...",
+    "date": "Thu, 17 Dec 2026 19:49:19 +0000",
+    "link": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.13,
+      "badge": "success"
+    },
+    "tags": [
+      "PlayStation"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 19,
+    "title": "Clair Obscur’s Live Concert Sold Out An 81,338-Seat Arena, So It’s Getting Another Date",
+    "source": "GameSpot",
+    "summary": "After announcing last week during The Game Awards that Clair Obscur: Expedition 33 will be doing what no other video game soundtrack has done before, Sandfall Interactive has now doubled that achievement by announcing a second date at Paris's Stade de France due to phenomenal demand.\nTickets for the...",
+    "date": "Thu, 17 Dec 2026 17:42:27 +0000",
+    "link": "https://www.gamespot.com/articles/clair-obscurs-live-concert-sold-out-an-81338-seat-arena-so-its-getting-another-date/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.03,
+      "badge": "info"
     },
     "tags": [
       "News",
@@ -341,15 +337,15 @@
   },
   {
     "id": 20,
-    "title": "People Are Using Sticky-Bomb-Covered Deer As Weapons In GTA 6, And It’s Carnage",
+    "title": "China’s GTA 6 Ban Expands After Taiwan Flag Controversy",
     "source": "GameSpot",
-    "summary": "There are certain areas in Grand Theft Auto 6 where you can't draw a weapon. Some of those include safe houses, bars, and nightclubs. Now, a video showing a pretty inventive workaround is making the rounds on social media, and the results are equal parts hilarious and chaotic.\nIt's important to note...",
-    "date": "Wed, 16 Dec 2026 16:14:06 +0000",
-    "link": "https://www.gamespot.com/articles/people-are-using-sticky-bomb-covered-deer-as-weapons-in-gta-6-and-its-carnage/",
+    "summary": "GTA 6 might be banned in China, but that doesn't mean that it's impossible to purchase. But livestreaming the game is getting harder, as major platforms like Bilibili and Douyin issued a blanket ban on GTA 6 on December 12. Previously, GTA 6 was generally allowed to be livestreamed as enforcement wa...",
+    "date": "Thu, 17 Dec 2026 16:36:54 +0000",
+    "link": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.32,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.22,
+      "badge": "danger"
     },
     "tags": [
       "News",
