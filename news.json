@@ -1,15 +1,15 @@
 [
   {
     "id": 1,
-    "title": "GTA V Is $9.99 Today Only in Best Buy’s 12 Days of Gaming Sale",
+    "title": "Wall Street Analyst Fears Avengers: Doomsday's Reception May Damage Performance of Future MCU Projects",
     "source": "IGN",
-    "summary": "Best Buy's 12 Days of Gaming sale features a one-day-only deal on GTA V for $9.99, alongside discounts on Sonic Frontiers and select LEGO Minecraft sets.",
-    "date": "Wed, 16 Dec 2026 17:20:43 +0000",
-    "link": "https://www.ign.com/articles/gta-v-is-on-sale-today-only-in-best-buys-12-days-of-gaming-sale",
+    "summary": "Avengers: Doomsday's negative critical reception has caused one analyst to express concern over how this will impact Marvel's brand going forward.",
+    "date": "Thu, 17 Dec 2026 01:04:08 +0000",
+    "link": "https://www.ign.com/articles/wall-street-analyst-fears-avengers-doomsdays-reception-may-damage-performance-of-future-mcu-projects",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.67,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.1,
+      "badge": "info"
     },
     "tags": [
       "Gaming",
@@ -19,33 +19,33 @@
   },
   {
     "id": 2,
-    "title": "Nvidia CEO Jensen Huang Reportedly Had Even More Affairs With Foreign Nationals",
+    "title": "Searches for ‘Doomsday Refund’ Skyrocket on Google as Early Reviews Cause Fans to Lose Faith in Latest MCU Movie",
     "source": "IGN",
-    "summary": "The last month or so has been painful for Nvidia, after its CEO Jensen Huang had to temporarily step down after admitting to a number of affairs, including one with Alice Huang, who has been accused of smuggling AI chips to China. Now, it is reported that Huang allegedly had even more affairs with f...",
-    "date": "Wed, 16 Dec 2026 16:56:43 +0000",
-    "link": "https://www.ign.com/articles/nvidia-ceo-jensen-huang-reportedly-had-even-more-affairs-with-foreign-nationals",
+    "summary": "Early reviews for Avengers: Doomsday have painted the latest Marvel movie in a less-than-flattering light, to the point where fans are flocking to Google for help refunding their tickets.",
+    "date": "Thu, 17 Dec 2026 01:01:08 +0000",
+    "link": "https://www.ign.com/articles/searches-for-doomsday-refund-skyrocket-on-google-as-early-reviews-cause-fans-to-lose-faith-in-latest-mcu-movie",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.01,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.32,
+      "badge": "success"
     },
     "tags": [
-      "AI",
-      "Nvidia"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "DokeV Gets New Gameplay Trailer With Soccer, Baseball, and Water Gun Combat, Coming 2028",
+    "title": "These $12 Roller Blade Style Caster Wheels Are a Big Upgrade For Your Gaming Chair",
     "source": "IGN",
-    "summary": "The long-awaited creature-collecting game from Pearl Abyss finally has a release window. DokeV is coming in 2028, and to celebrate that announcement, we just got a look at fresh gameplay and some new details.",
-    "date": "Wed, 16 Dec 2026 16:48:15 +0000",
-    "link": "https://www.ign.com/articles/dokev-new-gameplay-trailer-release-window",
+    "summary": "Easy and affordable drop-in solution for your Secretlab, Razerm Herman Miller, Steelcase, and more",
+    "date": "Thu, 17 Dec 2026 00:35:00 +0000",
+    "link": "https://www.ign.com/articles/roller-blade-style-gaming-chair-caster-wheels-deal-december-2026",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.03,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.31,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -55,15 +55,15 @@
   },
   {
     "id": 4,
-    "title": "South Park Spoofs Skydance Merger and Confirms Season 30 for 2027 Release",
+    "title": "'The EA of Movies' — Marvel Fans Aren't Happy With Avengers: Doomsday's Exclusive Infinity Vision Post-Credits Scene",
     "source": "IGN",
-    "summary": "South Park is ditching the \"South America\" title change and returning for a ten-episode Season 30 in 2027.",
-    "date": "Wed, 16 Dec 2026 16:43:17 +0000",
-    "link": "https://www.ign.com/articles/south-park-spoofs-skydance-merger-and-confirms-season-30-for-2027-release",
+    "summary": "Disney confirmed to IGN that the post-credits scene in Avengers: Doomsday is limited to Infinity Vision screenings only, and it’s safe to say that fans aren’t exactly happy about this news.",
+    "date": "Thu, 17 Dec 2026 00:26:34 +0000",
+    "link": "https://www.ign.com/articles/the-ea-of-movies-marvel-fans-arent-happy-with-avengers-doomsdays-exclusive-infinity-vision-post-credits-scene",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.4,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -145,15 +145,15 @@
   },
   {
     "id": 9,
-    "title": "The truth behind The Odyssey's stunts",
+    "title": "'Avengers: Doomsday' May Not Have Been Patrick Stewart’s Final Role After All",
     "source": "Polygon",
-    "summary": "Matt Damon and John Leguizamo reveal what it really took to pull off The Odyssey's most memorable moments.#TheOdyssey #MattDamon #JohnLeguizamo #ChristopherNolan",
-    "date": "Wed, 16 Dec 2026 20:21:08 GMT",
-    "link": "https://www.polygon.com/video/the-truth-behind-the-odyssey-s-stunts/",
+    "summary": "While PAtrick Stewart's final role has widely been reported as being Professor X in Avenders: Doomsday, it's actually in Ted: The Animated Series",
+    "date": "Thu, 17 Dec 2026 03:00:27 GMT",
+    "link": "https://www.polygon.com/avengers-doomsday-may-not-have-been-patrick-stewarts-final-role-after-all/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.2,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.03,
+      "badge": "info"
     },
     "tags": [
       "Gaming",
@@ -163,14 +163,14 @@
   },
   {
     "id": 10,
-    "title": "GOTY 2027 Is Already Looking Seriously Competitive",
+    "title": "'Avengers: Doomsday' Ending Explained and What Means for 'Secret Wars'",
     "source": "Polygon",
-    "summary": "The Game Awards 2027 will see serious Game of the Year competition from games like Final Fantasy 7 Revelation and God of War Laufey",
-    "date": "Wed, 16 Dec 2026 20:00:17 GMT",
-    "link": "https://www.polygon.com/goty-2027-game-awards-preview/",
+    "summary": "The film follows Infinity Wars’ formula with an explosive finale",
+    "date": "Thu, 17 Dec 2026 01:00:17 GMT",
+    "link": "https://www.polygon.com/avengers-doomsday-ending-explained-secret-wars/",
     "sentiment": {
       "label": "Critical / Mixed",
-      "score": -0.29,
+      "score": -0.4,
       "badge": "danger"
     },
     "tags": [
@@ -181,14 +181,14 @@
   },
   {
     "id": 11,
-    "title": "How to use the Golden Emblem in Path of Exile 2",
+    "title": "Bungie Veteran Officially Joins New Halo Studio",
     "source": "Polygon",
-    "summary": "Here's how to use the Golden Emblem in Path of Exile 2, a green key item you find in Act 3, and where to find the boss who drops it.",
-    "date": "Wed, 16 Dec 2026 19:59:57 GMT",
-    "link": "https://www.polygon.com/path-of-exile-poe-2-golden-emblem-oathwatch-royal-colossush-act-3/",
+    "summary": "The next Halo game just got some help from a Bungie veteran who has worked on Halo 2, Halo 3, and Destiny. CJ Cowan joins Methodical Games.",
+    "date": "Wed, 16 Dec 2026 23:06:21 GMT",
+    "link": "https://www.polygon.com/new-halo-game-studio-methodical-games/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.1,
+      "score": -0.05,
       "badge": "info"
     },
     "tags": [
@@ -199,32 +199,15 @@
   },
   {
     "id": 12,
-    "title": "Dev Apologizes For Every Game It Ever Made, Says Next Shooter Will Be Free",
+    "title": "Tattoo parlor locations and options in GTA 6",
     "source": "Polygon",
-    "summary": "Executives at 1047 say they know they messed up with Splitgate and Empulse, and promise to do better on future FPS releases",
-    "date": "Wed, 16 Dec 2026 19:47:22 GMT",
-    "link": "https://www.polygon.com/splitgate-2-arena-reloaded-halo-with-portals-steam-shooter-1047/",
+    "summary": "GTA 6's tattoo parlors offer a wide variety of ink and piercings. Here's where to find every tattoo parlor in GTA 6",
+    "date": "Wed, 16 Dec 2026 22:33:43 GMT",
+    "link": "https://www.polygon.com/gta-6-tattoo-parlor-locations-options/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.1,
+      "score": -0.1,
       "badge": "info"
-    },
-    "tags": [
-      "FPS"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "Marathon is getting a free 'Starter Edition' in early 2027",
-    "source": "PC Gamer",
-    "summary": "The Marathon Starter Edition is slated to go live in March alongside the big Evolved update.",
-    "date": "Wed, 16 Dec 2026 20:25:45 +0000",
-    "link": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.16,
-      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -233,33 +216,51 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
-    "title": "Google reverses decision to disable search in schools that reject its AI tools after FTC hits it with a $1 billion fine",
+    "id": 13,
+    "title": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
     "source": "PC Gamer",
-    "summary": "Google reverses decision to disable search for schools that reject its AI tools after FTC hits it with a $1 billion fine.",
-    "date": "Wed, 16 Dec 2026 19:40:48 +0000",
-    "link": "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine/",
+    "summary": "Space drama, Matthew McConaughey, and close encounters of the romantic kind.",
+    "date": "Thu, 17 Dec 2026 01:59:34 +0000",
+    "link": "https://www.pcgamer.com/games/rpg/exodus-guide/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.42,
+      "score": 0.2,
       "badge": "success"
     },
     "tags": [
-      "AI"
+      "RPG"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
+    "source": "PC Gamer",
+    "summary": "Dwarf WHAT?",
+    "date": "Wed, 16 Dec 2026 22:36:48 +0000",
+    "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.32,
+      "badge": "danger"
+    },
+    "tags": [
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 15,
-    "title": "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game",
+    "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
     "source": "PC Gamer",
-    "summary": "Tainted Grail: A King Foretold comes out next year.",
-    "date": "Wed, 16 Dec 2026 18:31:07 +0000",
-    "link": "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game/",
+    "summary": "CJ Cowan worked on several early Halo games, and also held a key narrative role on Destiny and The Taken King.",
+    "date": "Wed, 16 Dec 2026 22:24:36 +0000",
+    "link": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.19,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.01,
+      "badge": "info"
     },
     "tags": [
       "Gaming",
@@ -269,15 +270,15 @@
   },
   {
     "id": 16,
-    "title": "Big Walk's Jake Strasser on the making of PC Gamer's 2026 GOTY",
+    "title": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release",
     "source": "PC Gamer",
-    "summary": "In which we learn the origin of the 'nubbins,' and a little bit about House House's plans for the future.",
-    "date": "Wed, 16 Dec 2026 18:28:38 +0000",
-    "link": "https://www.pcgamer.com/games/puzzle/big-walks-jake-strasser-on-the-making-of-pc-gamers-2026-goty/",
+    "summary": "Everyone can now grab their free skill point, courtesy of ResurrectEndlessFlame.",
+    "date": "Wed, 16 Dec 2026 21:05:07 +0000",
+    "link": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.06,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.33,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
