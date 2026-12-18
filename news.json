@@ -1,14 +1,14 @@
 [
   {
     "id": 1,
-    "title": "The Crunchyroll Year End Sale Gives You Ad-Free Access to Hundreds of Animes Starting at $4/Month",
+    "title": "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
     "source": "IGN",
-    "summary": "Just in time for the Winter 2027 simulcasts.",
-    "date": "Thu, 17 Dec 2026 23:30:00 +0000",
-    "link": "https://www.ign.com/articles/crunchyroll-year-end-sale-2026",
+    "summary": "GTA 6 accidentally gives players a brief window to register any vehicle they want, even a tank.",
+    "date": "Fri, 18 Dec 2026 09:17:05 +0000",
+    "link": "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.0,
+      "score": -0.06,
       "badge": "info"
     },
     "tags": [
@@ -19,46 +19,11 @@
   },
   {
     "id": 2,
-    "title": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
+    "title": "Why the Harry Potter TV Series Includes a Room at Hogwarts You Don’t See in the Movies",
     "source": "IGN",
-    "summary": "Masayoshi Yokoyama, the head of Ryu Ga Gotoku studios, says he refuses to “pander” to female fans of the Yakuza games despite them making up nearly 40% of the series’ playerbase.",
-    "date": "Thu, 17 Dec 2026 23:22:50 +0000",
-    "link": "https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.03,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "Paradox Reportedly Tells Employees 'AI is Mandatory' After Crusader Kings 3 DLC Controversy",
-    "source": "IGN",
-    "summary": "Paradox released Silk & Silver, yet another DLC for Crusader Kings 3 last month, and it immediately drew controversy when players found AI-authored events throughout the add-on. Paradox then doubled down, published a blog about AI, and now it turns out that using AI is mandatory for its employees.",
-    "date": "Thu, 17 Dec 2026 22:46:03 +0000",
-    "link": "https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.08,
-      "badge": "info"
-    },
-    "tags": [
-      "AI"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "Attack on Titan Live-Action Movie in the Works for Warner Bros.",
-    "source": "IGN",
-    "summary": "Attack on Titan is getting the Hollywood treatment in the acclaimed anime series’ first-ever live-action adaptation in the West.",
-    "date": "Thu, 17 Dec 2026 22:42:45 +0000",
-    "link": "https://www.ign.com/articles/attack-on-titan-live-action-movie-in-the-works-for-warner-bros",
+    "summary": "The Harry Potter HBO series adds a Hogwarts staff room with coffee and mugs. See what the producers say about showing the school beyond Harry's view.",
+    "date": "Fri, 18 Dec 2026 06:00:00 +0000",
+    "link": "https://www.ign.com/articles/why-the-harry-potter-tv-series-includes-a-room-at-hogwarts-you-dont-see-in-the-movies",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.0,
@@ -71,7 +36,60 @@
     "read_time": "1 min read"
   },
   {
+    "id": 3,
+    "title": "Dune: Part 3 Ending Explained",
+    "source": "IGN",
+    "summary": "The movie’s last act weaves all of Dune: Part 3’s plotlines together for an intense, action-heavy finale that resolves Paul Atreides' three-movie arc that saw him go from a boy to a god. And while there’s no post-credits scene in Dune: Part 3, the ending still offers plenty to unpack.",
+    "date": "Fri, 18 Dec 2026 01:15:00 +0000",
+    "link": "https://www.ign.com/articles/dune-part-3-ending-explained",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.1,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 4,
+    "title": "The Best Tabletop Games You Can Actually Stuff Into a Stocking for Christmas",
+    "source": "IGN",
+    "summary": "",
+    "date": "Fri, 18 Dec 2026 00:45:00 +0000",
+    "link": "https://www.ign.com/articles/best-tabletop-games-for-stocking-stuffers",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.5,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
     "id": 5,
+    "title": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
+    "source": "Eurogamer",
+    "summary": "The fourth and final playable species coming to Guild Wars 3 at launch has been revealed, as the build up to the upcoming MMO has started to pick up steam. Read more...",
+    "date": "Fri, 18 Dec 2026 09:17:10 +0000",
+    "link": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.11,
+      "badge": "success"
+    },
+    "tags": [
+      "Steam"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
     "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
     "source": "Eurogamer",
     "summary": "One of the biggest reveals during The Game Awards 2026 was, of course, Injustice 3, with NetherRealm chief creative officer Ed Boon walking on stage and giving the world the first official look at the studio's next DC fighter. In the wake of this announcement, fighting game fans are looking back at ...",
@@ -89,7 +107,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 6,
+    "id": 7,
     "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
     "source": "Eurogamer",
     "summary": "Grand Theft Auto 6 was not only the best-selling video in the US in November 2026 - and the best-selling title released in 2026 altogether - it also broke industry records by claiming the biggest video game launch in US history, based on dollar sales. Read more...",
@@ -107,7 +125,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 7,
+    "id": 8,
     "title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up",
     "source": "Eurogamer",
     "summary": "CJ Cowan, a Bungie veteran, and key figure in Halo history, has joined the Methodical Games team as narrative design director on its as-yet-unrevealed Halo game. Cowan is a 13-year veteran of Bungie: he initially joined the Seattle-based developer way back in 2003 and worked on Halo 2, Halo 3, ODST,...",
@@ -125,30 +143,12 @@
     "read_time": "1 min read"
   },
   {
-    "id": 8,
-    "title": "After being snubbed in The Witcher 3, CD Projekt Red is doing Iorveth justice and making him a key character in The Witcher 4",
-    "source": "Eurogamer",
-    "summary": "Aside from Lady Gaga's reveal as Orellia, arguably the biggest The Witcher 4 news from The Game Awards 2026 was the return of Iorveth (Iorweth), the Elven rebel who played a major role in The Witcher 2: Assassins of Kings. Read more...",
-    "date": "Thu, 17 Dec 2026 12:39:30 +0000",
-    "link": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.03,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 9,
-    "title": "Jurassic World Director Officially Tackles Attack on Titan Movie",
+    "title": "Jumanji: Open World Officially Drops Final Trailer Before Its Big Cinema Debut",
     "source": "Polygon",
-    "summary": "Jurassic World: Fallen Kingdom and Society of the Snow director is helming a live-action Attack on Titan movie for Warner Bros.",
-    "date": "Thu, 17 Dec 2026 22:21:34 GMT",
-    "link": "https://www.polygon.com/attack-on-titan-movie-news-jurassic-world-director/",
+    "summary": "After a seven-year wait, Jumanji: Open World is finally coming to theaters.",
+    "date": "Fri, 18 Dec 2026 11:32:26 GMT",
+    "link": "https://www.polygon.com/jumanji-open-world-final-trailer-release-cinema/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.0,
@@ -162,32 +162,15 @@
   },
   {
     "id": 10,
-    "title": "Marvel's Baldur's Gate 3 Alternative Is Basically Free on Steam Right Now",
+    "title": "When to Take a Bathroom Break During 'Dune: Part Three'",
     "source": "Polygon",
-    "summary": "For people who like good RPGs, saving money, and spending time with their favorite characters, deals don’t get much better than this.",
-    "date": "Thu, 17 Dec 2026 21:33:14 GMT",
-    "link": "https://www.polygon.com/marvels-midnight-suns-discount-steam-xbox/",
+    "summary": "There's never a perfect time to go pee, but we've managed to identify three low-stakes bathroom breaks for Dune: Part Three viewers.",
+    "date": "Fri, 18 Dec 2026 11:01:18 GMT",
+    "link": "https://www.polygon.com/dune-part-three-pee-break-guide/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.48,
-      "badge": "success"
-    },
-    "tags": [
-      "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "A Near-Perfect Zombie Classic Is About to Leave Streaming",
-    "source": "Polygon",
-    "summary": "Train to Busan, the acclaimed 2016 South Korean zombie thriller, is set to exit Peacock in December.",
-    "date": "Thu, 17 Dec 2026 20:52:29 GMT",
-    "link": "https://www.polygon.com/train-to-busan-leaving-peacock-december-2026/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.17,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.5,
+      "badge": "danger"
     },
     "tags": [
       "Gaming",
@@ -196,15 +179,15 @@
     "read_time": "1 min read"
   },
   {
-    "id": 12,
-    "title": "5 Funniest ‘Far Side’ Comics About the Meaning of Life",
+    "id": 11,
+    "title": "Palworld Has Been Indefinitely Removed from the Epic Games Store Ahead of Fortnite Collab",
     "source": "Polygon",
-    "summary": "The Far Side comic strip never really got that deep, so can the meaning of life be found in Gary Larson’s drawings?",
-    "date": "Thu, 17 Dec 2026 20:05:18 GMT",
-    "link": "https://www.polygon.com/best-far-side-comics-about-the-meaning-of-life/",
+    "summary": "Just a few hours before the Palworld x Fortnite collab was supposed to drop, the game was removed from the Epic Games Store, seemingly out of nowhere.",
+    "date": "Fri, 18 Dec 2026 10:44:06 GMT",
+    "link": "https://www.polygon.com/palworld-epic-games-store-removed-fortnite-skin-delayed/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.07,
+      "score": -0.1,
       "badge": "info"
     },
     "tags": [
@@ -214,7 +197,76 @@
     "read_time": "1 min read"
   },
   {
+    "id": 12,
+    "title": "The Batman Star and Director Officially Team Up Again for Cult 1980s Sci-Fi Horror Remake",
+    "source": "Polygon",
+    "summary": "Robert Pattinson and Matt Reeves are set to remake the 80s cult classic 'The Hidden'.",
+    "date": "Fri, 18 Dec 2026 10:36:25 GMT",
+    "link": "https://www.polygon.com/robert-pattinson-matt-reeves-the-hidden-remake-sci-fi-horror/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "Remake"
+    ],
+    "read_time": "1 min read"
+  },
+  {
     "id": 13,
+    "title": "Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors",
+    "source": "PC Gamer",
+    "summary": "Chip render 'die shot' shows a Nova Lake-S BFC chip with an absolutely monstrous amount of L3 cache in the compute tile.",
+    "date": "Fri, 18 Dec 2026 11:45:34 +0000",
+    "link": "https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.03,
+      "badge": "info"
+    },
+    "tags": [
+      "AMD"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "Rand Miller, creator of Myst, is retiring from Cyan Worlds",
+    "source": "PC Gamer",
+    "summary": "Co-studio head Hannah Gamiel to become new CEO.",
+    "date": "Fri, 18 Dec 2026 11:33:20 +0000",
+    "link": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.14,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "A Redditor is building a browser for the Steam Deck on their Steam Deck, and it allows for picture-in-picture while you play",
+    "source": "PC Gamer",
+    "summary": "A paid Steam release is planned for the future.",
+    "date": "Fri, 18 Dec 2026 11:08:45 +0000",
+    "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/a-redditor-is-building-a-browser-for-the-steam-deck-on-their-steam-deck-and-it-allows-for-picture-in-picture-while-you-play/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "Steam"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 16,
     "title": "6 underappreciated games to buy in the Steam Winter Sale",
     "source": "PC Gamer",
     "summary": "It's that time of year again! Here are some of our less obvious suggestions for your Steam Sale shopping cart.",
@@ -231,60 +283,25 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
-    "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
-    "source": "PC Gamer",
-    "summary": "Strategy publisher doubles down on AI use following  recent controversy, mandating it company-wide.",
-    "date": "Thu, 17 Dec 2026 21:04:26 +0000",
-    "link": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+    "id": 17,
+    "title": "Onimusha: Way Of The Sword Director Is Already Thinking About What Comes Next",
+    "source": "GameSpot",
+    "summary": "2026 was a fab year for action games, with Onimusha: Way of the Sword being a big highlight. With a not-too-shabby 2 million units sold as of December, there's plenty of interest in a sequel to Capcom's fan-favorite samurai action series, and game director Satoru Nihei knows which gameplay elements ...",
+    "date": "Fri, 18 Dec 2026 11:17:58 +0000",
+    "link": "https://www.gamespot.com/articles/onimusha-way-of-the-sword-director-is-already-thinking-about-what-comes-next/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.01,
+      "score": -0.04,
       "badge": "info"
     },
     "tags": [
-      "AI"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
-    "source": "PC Gamer",
-    "summary": "The hardcore ruleset is available for testing right now before it launches next year.",
-    "date": "Thu, 17 Dec 2026 21:02:52 +0000",
-    "link": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.18,
-      "badge": "success"
-    },
-    "tags": [
       "Gaming",
       "News"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 16,
-    "title": "The first 10 GTA 6 mods we want when it comes to PC",
-    "source": "PC Gamer",
-    "summary": "Fully unlocked cheats, restrictions removed from photomode, and more mods we hope to see after the GTA 6 PC launch.",
-    "date": "Thu, 17 Dec 2026 19:28:13 +0000",
-    "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.38,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 17,
+    "id": 18,
     "title": "After Resident Evil’s Huge Success, Its Producer’s Next Gaming Movie Has New Life",
     "source": "GameSpot",
     "summary": "A movie based on the horror game Outlast was announced in 2024, with The Hunger Games and Twilight studio Lionsgate making a deal with developer Red Barrels for it. Now, the film has changed hands, with Neon scooping it up, according to Deadline.\nWhile the production company is changing hands, the f...",
@@ -302,7 +319,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 18,
+    "id": 19,
     "title": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”",
     "source": "GameSpot",
     "summary": "The PlayStation 5 is doing \"very well,\" according to Sony CEO Hiroko Totoki, and as such, the company is not \"aggressively\" pursuing a next-generation platform. \nSpeaking to Mizuho Securities analyst Yasuo Nakane in an interview recorded on November 26 and published on December 17, Totoki said peopl...",
@@ -319,7 +336,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 19,
+    "id": 20,
     "title": "Clair Obscur’s Live Concert Sold Out An 81,338-Seat Arena, So It’s Getting Another Date",
     "source": "GameSpot",
     "summary": "After announcing last week during The Game Awards that Clair Obscur: Expedition 33 will be doing what no other video game soundtrack has done before, Sandfall Interactive has now doubled that achievement by announcing a second date at Paris's Stade de France due to phenomenal demand.\nTickets for the...",
@@ -329,24 +346,6 @@
       "label": "Neutral / Informative",
       "score": -0.03,
       "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 20,
-    "title": "China’s GTA 6 Ban Expands After Taiwan Flag Controversy",
-    "source": "GameSpot",
-    "summary": "GTA 6 might be banned in China, but that doesn't mean that it's impossible to purchase. But livestreaming the game is getting harder, as major platforms like Bilibili and Douyin issued a blanket ban on GTA 6 on December 12. Previously, GTA 6 was generally allowed to be livestreamed as enforcement wa...",
-    "date": "Thu, 17 Dec 2026 16:36:54 +0000",
-    "link": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.22,
-      "badge": "danger"
     },
     "tags": [
       "Gaming",
