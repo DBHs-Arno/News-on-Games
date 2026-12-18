@@ -1,14 +1,14 @@
 [
   {
     "id": 1,
-    "title": "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
+    "title": "Doom Devs Tight-Lipped About Next Project, But Say 'There’s a Ton of Stuff We Could Still Do in Doom, Absolutely'",
     "source": "IGN",
-    "summary": "GTA 6 accidentally gives players a brief window to register any vehicle they want, even a tank.",
-    "date": "Fri, 18 Dec 2026 09:17:05 +0000",
-    "link": "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
+    "summary": "I had the chance to talk to id Software studio head Marty Stratton and Doom game director Hugo Martin recently to see where their minds are at following such a successful run over the past decade. I tried to get some kind of hint about where they're heading, so I asked Martin if he has anything left...",
+    "date": "Fri, 18 Dec 2026 16:00:00 +0000",
+    "link": "https://www.ign.com/articles/doom-devs-tight-lipped-about-next-project-but-say-theres-a-ton-of-stuff-we-could-still-do-in-doom-absolutely",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.06,
+      "score": 0.09,
       "badge": "info"
     },
     "tags": [
@@ -19,14 +19,14 @@
   },
   {
     "id": 2,
-    "title": "Why the Harry Potter TV Series Includes a Room at Hogwarts You Don’t See in the Movies",
+    "title": "Denis Villeneuve Changed Chani’s Role in Dune: Part 3 Because Dune Messiah Had Her 'Get Pregnant and Do Foot Massages'",
     "source": "IGN",
-    "summary": "The Harry Potter HBO series adds a Hogwarts staff room with coffee and mugs. See what the producers say about showing the school beyond Harry's view.",
-    "date": "Fri, 18 Dec 2026 06:00:00 +0000",
-    "link": "https://www.ign.com/articles/why-the-harry-potter-tv-series-includes-a-room-at-hogwarts-you-dont-see-in-the-movies",
+    "summary": "Dune trilogy director Denis Villeneuve has explained why he expanded on Chani’s character arc in Dune: Part 3. He pointed at Dune Messiah, the book the third film is based on, and how it portrayed Chani as a background character with little agency.",
+    "date": "Fri, 18 Dec 2026 15:53:35 +0000",
+    "link": "https://www.ign.com/articles/denis-villeneuve-changed-chanis-role-in-dune-part-3",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.0,
+      "score": 0.05,
       "badge": "info"
     },
     "tags": [
@@ -37,33 +37,32 @@
   },
   {
     "id": 3,
-    "title": "Dune: Part 3 Ending Explained",
+    "title": "Fans Split as The Witcher 4 Doubles Down on Witcher Schools, Despite Book Author Andrzej Sapkowski Retconning Them",
     "source": "IGN",
-    "summary": "The movie’s last act weaves all of Dune: Part 3’s plotlines together for an intense, action-heavy finale that resolves Paul Atreides' three-movie arc that saw him go from a boy to a god. And while there’s no post-credits scene in Dune: Part 3, the ending still offers plenty to unpack.",
-    "date": "Fri, 18 Dec 2026 01:15:00 +0000",
-    "link": "https://www.ign.com/articles/dune-part-3-ending-explained",
+    "summary": "The concept of Witcher schools has been expanded on with each new game in CD Projekt Red’s RPG series. Book author Andrzej Sapkowski went on record to say he doesn’t recognize schools as canonical to his novels, but The Witcher 4 will build on the idea regardless.",
+    "date": "Fri, 18 Dec 2026 15:51:35 +0000",
+    "link": "https://www.ign.com/articles/fans-split-as-the-witcher-4-doubles-down-on-witcher-schools",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.1,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.1,
+      "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "RPG"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "The Best Tabletop Games You Can Actually Stuff Into a Stocking for Christmas",
+    "title": "‘Nobody Believes US’ — Dwayne Johnson and Kevin Hart Insist Open World Is the Final Jumanji Movie",
     "source": "IGN",
-    "summary": "",
-    "date": "Fri, 18 Dec 2026 00:45:00 +0000",
-    "link": "https://www.ign.com/articles/best-tabletop-games-for-stocking-stuffers",
+    "summary": "Jumanji: Open World is the big Christmas movie for 2026 and its stars want you to believe it’s the last one they’ll ever make. The series so far has grossed almost $1.8 billion at the box office, but actors Dwayne Johnson and Kevin Hart, as well as the film’s director, really want you to think the s...",
+    "date": "Fri, 18 Dec 2026 15:42:22 +0000",
+    "link": "https://www.ign.com/articles/nobody-believes-us-open-world-final-jumanji-movie",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.5,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.04,
+      "badge": "info"
     },
     "tags": [
       "Gaming",
@@ -73,32 +72,32 @@
   },
   {
     "id": 5,
-    "title": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
+    "title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
     "source": "Eurogamer",
-    "summary": "The fourth and final playable species coming to Guild Wars 3 at launch has been revealed, as the build up to the upcoming MMO has started to pick up steam. Read more...",
-    "date": "Fri, 18 Dec 2026 09:17:10 +0000",
-    "link": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
+    "summary": "Paradox Interactive - the studio behind strategy darlings like the Crusader Kings series - has reportedly introduced a generative AI mandate to its developers forcing its use for future work. This comes on the tails of fans discovering its hamfisted use in a recent DLC release. Read more...",
+    "date": "Fri, 18 Dec 2026 16:52:20 +0000",
+    "link": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.11,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.02,
+      "badge": "info"
     },
     "tags": [
-      "Steam"
+      "AI"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 6,
-    "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
+    "title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
     "source": "Eurogamer",
-    "summary": "One of the biggest reveals during The Game Awards 2026 was, of course, Injustice 3, with NetherRealm chief creative officer Ed Boon walking on stage and giving the world the first official look at the studio's next DC fighter. In the wake of this announcement, fighting game fans are looking back at ...",
-    "date": "Thu, 17 Dec 2026 17:27:30 +0000",
-    "link": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
+    "summary": "If you're looking for something new to try out this holiday season, something that perhaps could lift you out of an end-of-year stupor, then Ace Combat 8's new demo may be worth taking a look at. Read more...",
+    "date": "Fri, 18 Dec 2026 16:09:50 +0000",
+    "link": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.06,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.25,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -108,14 +107,31 @@
   },
   {
     "id": 7,
-    "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
+    "title": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
     "source": "Eurogamer",
-    "summary": "Grand Theft Auto 6 was not only the best-selling video in the US in November 2026 - and the best-selling title released in 2026 altogether - it also broke industry records by claiming the biggest video game launch in US history, based on dollar sales. Read more...",
-    "date": "Thu, 17 Dec 2026 14:00:00 +0000",
-    "link": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
+    "summary": "Nintendo has announced a Legend of Zelda Direct - which will show us our first proper looking at the upcoming 2027 film - which will debut on Tuesday, 22nd December 22 at 5pm GMT, 6am PT, and 9am ET. Read more...",
+    "date": "Fri, 18 Dec 2026 15:56:50 +0000",
+    "link": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.11,
+      "score": 0.15,
+      "badge": "success"
+    },
+    "tags": [
+      "Nintendo"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
+    "title": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
+    "source": "Eurogamer",
+    "summary": "007 First Light is officially getting a sequel, with Hitman developer IO Interactive kept on board by James Bond license holder Amazon MGM Studios.\n Read more...",
+    "date": "Fri, 18 Dec 2026 15:03:10 +0000",
+    "link": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.39,
       "badge": "success"
     },
     "tags": [
@@ -125,118 +141,12 @@
     "read_time": "1 min read"
   },
   {
-    "id": 8,
-    "title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up",
-    "source": "Eurogamer",
-    "summary": "CJ Cowan, a Bungie veteran, and key figure in Halo history, has joined the Methodical Games team as narrative design director on its as-yet-unrevealed Halo game. Cowan is a 13-year veteran of Bungie: he initially joined the Seattle-based developer way back in 2003 and worked on Halo 2, Halo 3, ODST,...",
-    "date": "Thu, 17 Dec 2026 13:16:30 +0000",
-    "link": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.05,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 9,
-    "title": "Jumanji: Open World Officially Drops Final Trailer Before Its Big Cinema Debut",
+    "title": "Avengers: Doomsday Officially Breaks an All-Time Box Office Record",
     "source": "Polygon",
-    "summary": "After a seven-year wait, Jumanji: Open World is finally coming to theaters.",
-    "date": "Fri, 18 Dec 2026 11:32:26 GMT",
-    "link": "https://www.polygon.com/jumanji-open-world-final-trailer-release-cinema/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "When to Take a Bathroom Break During 'Dune: Part Three'",
-    "source": "Polygon",
-    "summary": "There's never a perfect time to go pee, but we've managed to identify three low-stakes bathroom breaks for Dune: Part Three viewers.",
-    "date": "Fri, 18 Dec 2026 11:01:18 GMT",
-    "link": "https://www.polygon.com/dune-part-three-pee-break-guide/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.5,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "Palworld Has Been Indefinitely Removed from the Epic Games Store Ahead of Fortnite Collab",
-    "source": "Polygon",
-    "summary": "Just a few hours before the Palworld x Fortnite collab was supposed to drop, the game was removed from the Epic Games Store, seemingly out of nowhere.",
-    "date": "Fri, 18 Dec 2026 10:44:06 GMT",
-    "link": "https://www.polygon.com/palworld-epic-games-store-removed-fortnite-skin-delayed/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.1,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "The Batman Star and Director Officially Team Up Again for Cult 1980s Sci-Fi Horror Remake",
-    "source": "Polygon",
-    "summary": "Robert Pattinson and Matt Reeves are set to remake the 80s cult classic 'The Hidden'.",
-    "date": "Fri, 18 Dec 2026 10:36:25 GMT",
-    "link": "https://www.polygon.com/robert-pattinson-matt-reeves-the-hidden-remake-sci-fi-horror/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Remake"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors",
-    "source": "PC Gamer",
-    "summary": "Chip render 'die shot' shows a Nova Lake-S BFC chip with an absolutely monstrous amount of L3 cache in the compute tile.",
-    "date": "Fri, 18 Dec 2026 11:45:34 +0000",
-    "link": "https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.03,
-      "badge": "info"
-    },
-    "tags": [
-      "AMD"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "Rand Miller, creator of Myst, is retiring from Cyan Worlds",
-    "source": "PC Gamer",
-    "summary": "Co-studio head Hannah Gamiel to become new CEO.",
-    "date": "Fri, 18 Dec 2026 11:33:20 +0000",
-    "link": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/",
+    "summary": "Avengers: Doomsday dethrones Spider-Man: Brand New Day with $75 million box office preview record",
+    "date": "Fri, 18 Dec 2026 17:10:29 GMT",
+    "link": "https://www.polygon.com/avengers-doomsday-all-time-box-office-preview-record-marvel/",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.14,
@@ -249,49 +159,51 @@
     "read_time": "1 min read"
   },
   {
-    "id": 15,
-    "title": "A Redditor is building a browser for the Steam Deck on their Steam Deck, and it allows for picture-in-picture while you play",
-    "source": "PC Gamer",
-    "summary": "A paid Steam release is planned for the future.",
-    "date": "Fri, 18 Dec 2026 11:08:45 +0000",
-    "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/a-redditor-is-building-a-browser-for-the-steam-deck-on-their-steam-deck-and-it-allows-for-picture-in-picture-while-you-play/",
+    "id": 10,
+    "title": "Sonic the Hedgehog was the secret ingredient behind 2026’s wildest arcade game",
+    "source": "Polygon",
+    "summary": "Denshattack 2 isn't around the corner, but its art is a reminder to the creators while they'll work on it forever.",
+    "date": "Fri, 18 Dec 2026 17:00:18 GMT",
+    "link": "https://www.polygon.com/denshattack-concept-art/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
+      "label": "Critical / Mixed",
+      "score": -0.4,
+      "badge": "danger"
     },
     "tags": [
-      "Steam"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 16,
-    "title": "6 underappreciated games to buy in the Steam Winter Sale",
-    "source": "PC Gamer",
-    "summary": "It's that time of year again! Here are some of our less obvious suggestions for your Steam Sale shopping cart.",
-    "date": "Fri, 18 Dec 2026 00:27:20 +0000",
-    "link": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/",
+    "id": 11,
+    "title": "GTA 6 Exploit Lets Players Register Tanks, Boats, and More",
+    "source": "Polygon",
+    "summary": "GTA 6 players have found an exploit that lets you register almost any vehicle, including tanks and boats.",
+    "date": "Fri, 18 Dec 2026 16:58:50 GMT",
+    "link": "https://www.polygon.com/gta-6-hidden-exploit-register-tanks-boats/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.08,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.5,
+      "badge": "success"
     },
     "tags": [
-      "Steam"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 17,
-    "title": "Onimusha: Way Of The Sword Director Is Already Thinking About What Comes Next",
-    "source": "GameSpot",
-    "summary": "2026 was a fab year for action games, with Onimusha: Way of the Sword being a big highlight. With a not-too-shabby 2 million units sold as of December, there's plenty of interest in a sequel to Capcom's fan-favorite samurai action series, and game director Satoru Nihei knows which gameplay elements ...",
-    "date": "Fri, 18 Dec 2026 11:17:58 +0000",
-    "link": "https://www.gamespot.com/articles/onimusha-way-of-the-sword-director-is-already-thinking-about-what-comes-next/",
+    "id": 12,
+    "title": "GTA 6 standout vehicles and where to find them",
+    "source": "Polygon",
+    "summary": "This is a guide listing every standout vehicle in GTA 6 along with links to our region-based guides that detail where to find every single one.",
+    "date": "Fri, 18 Dec 2026 16:54:33 GMT",
+    "link": "https://www.polygon.com/gta-6-standout-vehicles-all-locations-list-grand-theft-auto/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.04,
+      "score": -0.07,
       "badge": "info"
     },
     "tags": [
@@ -301,15 +213,104 @@
     "read_time": "1 min read"
   },
   {
-    "id": 18,
-    "title": "After Resident Evil’s Huge Success, Its Producer’s Next Gaming Movie Has New Life",
-    "source": "GameSpot",
-    "summary": "A movie based on the horror game Outlast was announced in 2024, with The Hunger Games and Twilight studio Lionsgate making a deal with developer Red Barrels for it. Now, the film has changed hands, with Neon scooping it up, according to Deadline.\nWhile the production company is changing hands, the f...",
-    "date": "Thu, 17 Dec 2026 20:39:09 +0000",
-    "link": "https://www.gamespot.com/articles/after-resident-evils-huge-success-its-producers-next-gaming-movie-has-new-life/",
+    "id": 13,
+    "title": "The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film",
+    "source": "PC Gamer",
+    "summary": "I hope The Groom makes an appearance.",
+    "date": "Fri, 18 Dec 2026 17:01:25 +0000",
+    "link": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.47,
+      "badge": "danger"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "Queen's Domain, 2026's best metroidvania, has sold half a million copies",
+    "source": "PC Gamer",
+    "summary": "\"Thank you so much for all the support!\"",
+    "date": "Fri, 18 Dec 2026 16:11:57 +0000",
+    "link": "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.36,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "A First Light sequel is in the works, and IO Interactive is making it",
+    "source": "PC Gamer",
+    "summary": "Announcement arrives after speculation that Amazon might take over the series.",
+    "date": "Fri, 18 Dec 2026 15:34:33 +0000",
+    "link": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.33,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 16,
+    "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
+    "source": "PC Gamer",
+    "summary": "\"The best time to adjust as a game developer was a year or two ago, and the second best time is now.\"",
+    "date": "Fri, 18 Dec 2026 13:27:54 +0000",
+    "link": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.08,
+      "score": 0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "AI"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 17,
+    "title": "The Best Co-Op Games Of 2026 According To Metacritic",
+    "source": "GameSpot",
+    "summary": "Video games have made for some of the best social experiences for decades, and in 2026, grabbing a controller and a friend for some high-resolution chaos felt better than ever. Looking back at the year in co-op games, several trends have emerged.\nFor starters, there was heavy reliance on upgrades, p...",
+    "date": "Fri, 18 Dec 2026 17:00:30 +0000",
+    "link": "https://www.gamespot.com/articles/the-best-co-op-games-of-2026-according-to-metacritic/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.33,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 18,
+    "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
+    "source": "GameSpot",
+    "summary": "The Epic Games Store continues to give away a free game each week, and this week's offering is another nice find at a price that can't be beat. Every Thursday at 8 AM PT / 11 AM ET, Epic offers at least one free PC game (and sometimes even as many as two or three). All you need to do to claim the fr...",
+    "date": "Thu, 18 Jun 2026 15:01:00 +0000",
+    "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.1,
       "badge": "info"
     },
     "tags": [
@@ -320,32 +321,32 @@
   },
   {
     "id": 19,
-    "title": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”",
+    "title": "007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of “Humanity” In Making Games",
     "source": "GameSpot",
-    "summary": "The PlayStation 5 is doing \"very well,\" according to Sony CEO Hiroko Totoki, and as such, the company is not \"aggressively\" pursuing a next-generation platform. \nSpeaking to Mizuho Securities analyst Yasuo Nakane in an interview recorded on November 26 and published on December 17, Totoki said peopl...",
-    "date": "Thu, 17 Dec 2026 19:49:19 +0000",
-    "link": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/",
+    "summary": "007 First Light used \"zero AI,\" but developer IO Interactive is interested in using the technology to improve workflows to make games more efficiently, according to IO CEO Hakan Abrak. \nHe told IGN that First Light was \"completely done without AI.\" At the same time, Abrak said it's \"difficult to und...",
+    "date": "Fri, 18 Dec 2026 16:40:02 +0000",
+    "link": "https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.13,
+      "score": 0.21,
       "badge": "success"
     },
     "tags": [
-      "PlayStation"
+      "AI"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 20,
-    "title": "Clair Obscur’s Live Concert Sold Out An 81,338-Seat Arena, So It’s Getting Another Date",
+    "title": "007 First Light Sequel Not Connected At All To New Robert Pattinson James Bond Movie",
     "source": "GameSpot",
-    "summary": "After announcing last week during The Game Awards that Clair Obscur: Expedition 33 will be doing what no other video game soundtrack has done before, Sandfall Interactive has now doubled that achievement by announcing a second date at Paris's Stade de France due to phenomenal demand.\nTickets for the...",
-    "date": "Thu, 17 Dec 2026 17:42:27 +0000",
-    "link": "https://www.gamespot.com/articles/clair-obscurs-live-concert-sold-out-an-81338-seat-arena-so-its-getting-another-date/",
+    "summary": "The newly announced 007 First Light sequel from IO Interactive and Amazon MGM Studios is not connected to the upcoming James Bond movie starring Robert Pattinson. IO boss Hakan Abrak said in an interview IO's game and Denis Villeneuve's movie are \"two completely different things.\"\nAbrak told Variety...",
+    "date": "Fri, 18 Dec 2026 16:18:46 +0000",
+    "link": "https://www.gamespot.com/articles/007-first-light-sequel-not-connected-at-all-to-new-robert-pattinson-james-bond-movie/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.03,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.15,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
