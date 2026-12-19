@@ -1,73 +1,71 @@
 [
   {
     "id": 1,
-    "title": "The Ultra-Slim Baseus Blade 20,000mAh 100W Power Bank Drops to $39.49 With Delivery Before Christmas",
+    "title": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
     "source": "IGN",
-    "summary": "This 0.7\" thin power bank boasts high capacity and output for handheld gaming PCs and laptops.",
-    "date": "Fri, 18 Dec 2026 20:35:00 +0000",
-    "link": "https://www.ign.com/articles/baseus-blade-slim-power-bank-deal-december-2026",
+    "summary": "Xbox and Skydance are working together to make a Halo movie and Warcraft TV show.",
+    "date": "Sat, 19 Dec 2026 02:25:34 +0000",
+    "link": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.12,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.4,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Xbox"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "The Apple AirPods Max 2 Noise Canceling Headphones Drops to Its Lowest Price Ever",
+    "title": "Planning a Trip for 2027? Maya Mobile’s Helpful eSIM Plans Now Can Cater to Single-Destination Trips",
     "source": "IGN",
-    "summary": "Save $150 off compared to buying it from the Apple Store",
-    "date": "Fri, 18 Dec 2026 20:25:00 +0000",
-    "link": "https://www.ign.com/articles/apple-airpods-max-2-noise-canceling-headphones-deal-december-2026",
+    "summary": "One country, extra savings.",
+    "date": "Sat, 19 Dec 2026 02:05:00 +0000",
+    "link": "https://www.ign.com/articles/maya-mobile-esim-plan-now-caters-to-single-destination-trips",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.0,
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "Avengers: Doomsday Breaks Box Office Record With $75 Million in Previews",
+    "title": "Professor Layton and the New World of Steam Review",
     "source": "IGN",
-    "summary": "Marvel Studios has crowned a new box office king after Avengers: Doomsday brought in an incredible $75 million in previews alone.",
-    "date": "Fri, 18 Dec 2026 20:18:37 +0000",
-    "link": "https://www.ign.com/articles/avengers-doomsday-breaks-box-office-record-with-75-million-in-previews",
+    "summary": "A brain teasing revival that's enjoyable, but doesn’t quite live up to its legacy.",
+    "date": "Sat, 19 Dec 2026 01:15:26 +0000",
+    "link": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.52,
+      "score": 0.26,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Steam"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "Simu Liu Says He Taught Angelina Jolie About League of Legends at an Avengers: Endgame Cast Dinner",
+    "title": "Toshiba’s G700 Series ArtVision TVs Are Ready to Remodel Your Living Room",
     "source": "IGN",
-    "summary": "Simu Liu says that Angelina Jolie was the first person to sit down with him at a Marvel dinner after he was revealed as Shang-Chi — and the topic of their introductory conversation centered on League of Legends, of all things.",
-    "date": "Fri, 18 Dec 2026 20:13:26 +0000",
-    "link": "https://www.ign.com/articles/simu-liu-says-he-taught-angelina-jolie-about-league-of-legends-at-an-avengers-endgame-cast-dinner",
+    "summary": "A little tech decor upgrade.",
+    "date": "Fri, 18 Dec 2026 23:25:00 +0000",
+    "link": "https://www.ign.com/articles/toshiba-g700-series-artvision-tvs-ready-to-remodel-your-living-room",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.05,
+      "score": 0.01,
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -101,8 +99,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -142,78 +140,112 @@
   },
   {
     "id": 9,
-    "title": "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 18-24)",
+    "title": "Every Officially Confirmed Marvel Movie and TV Show Coming Through 2029",
     "source": "Polygon",
-    "summary": "Check out the free games you can try out this week across all digital platforms.",
-    "date": "Fri, 18 Dec 2026 21:03:02 GMT",
-    "link": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-18-24/",
+    "summary": "Marvel Studios full lineup of movies and TV shows coming in 2026 through 2029, as officially confirmed by Marvel.",
+    "date": "Sat, 19 Dec 2026 01:01:28 GMT",
+    "link": "https://www.polygon.com/marvel-mcu-movies-tv-releases-2026-upcoming-releases/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.13,
+      "score": 0.38,
       "badge": "success"
     },
     "tags": [
-      "Steam",
-      "Xbox"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 10,
-    "title": "8 New TV Shows to Watch this Weekend on Netflix, Prime Video, and Paramount Plus (December 18 – 20)",
+    "title": "Steam Players Can Officially Claim a Cozy Sim for Free Before 2027",
     "source": "Polygon",
-    "summary": "In this week's TV streaming column, there's the release of an animated show set in a well-established world, a Taylor Sheridan spinoff, and more.",
-    "date": "Fri, 18 Dec 2026 21:00:17 GMT",
-    "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-18-20/",
+    "summary": "A cozy Christmas train simulator by Dovetail Games is free to claim before Jan. 4, 2027, the same day the Steam Winter Sale ends.",
+    "date": "Sat, 19 Dec 2026 01:00:17 GMT",
+    "link": "https://www.polygon.com/steam-holiday-express-train-simulator-free-december-2026/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.32,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.08,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Steam"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 11,
-    "title": "Anya Taylor-Joy’s Bizarre 'Dune 3' Performance Makes More Sense in the Sci-Fi Book",
+    "title": "26 Marvel Heroes ‘Avengers: Doomsday’ Left on the Sidelines",
     "source": "Polygon",
-    "summary": "Don’t drink the Water of Life while pregnant",
-    "date": "Fri, 18 Dec 2026 20:00:18 GMT",
-    "link": "https://www.polygon.com/dune-3-alia-anya-taylor-joy-explainer/",
+    "summary": "From Hawkeye and Moon Knight to Vision and the Eternals, here is every major Marvel hero missing from Avengers: Doomsday and why they sat it out.",
+    "date": "Sat, 19 Dec 2026 01:00:17 GMT",
+    "link": "https://www.polygon.com/avengers-doomsday-missing-marvel-characters/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.41,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.05,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 12,
-    "title": "Dune 3’s Guild Navigator Explained: How Prescience Works and Why It Looks So Weird",
+    "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 18 – 20)",
     "source": "Polygon",
-    "summary": "The movie’s weirdest creature demonstrates another spice power",
-    "date": "Fri, 18 Dec 2026 19:00:19 GMT",
-    "link": "https://www.polygon.com/dune-3-prescience-guild-navigator-explainer/",
+    "summary": "In this weekend's movie column, there's Brad Bird's new animated film, one of the year's best action films, and more.",
+    "date": "Fri, 18 Dec 2026 22:00:18 GMT",
+    "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-18-20/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.5,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.37,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 13,
+    "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+    "source": "PC Gamer",
+    "summary": "Torpedia enters early access after almost nine years of development, on a games platform that's only a couple of months old.",
+    "date": "Sat, 19 Dec 2026 00:11:02 +0000",
+    "link": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.01,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
+    "source": "PC Gamer",
+    "summary": "Rules for third-party events on Steam are being changed to make things better for organizers, and to avoid the problem that brought down the Next Fest planned for February.",
+    "date": "Fri, 18 Dec 2026 22:18:01 +0000",
+    "link": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.08,
+      "badge": "info"
+    },
+    "tags": [
+      "Steam"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
     "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
     "source": "PC Gamer",
     "summary": "Fly before you buy.",
@@ -230,7 +262,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
+    "id": 16,
     "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
     "source": "PC Gamer",
     "summary": "Epic  hasn't said what kind of issue, whether technical or administrative, has created the problem.",
@@ -242,44 +274,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "The spirit of '90s FMV games is alive and well in China",
-    "source": "PC Gamer",
-    "summary": "The road to empress is long and winding.",
-    "date": "Fri, 18 Dec 2026 18:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/adventure/the-spirit-of-90s-fmv-games-is-alive-and-well-in-china/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.03,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "Hipfire is the best-fire: How 'aim-down-sights' made shooters boring",
-    "source": "PC Gamer",
-    "summary": "Why must we aim down sights?",
-    "date": "Fri, 18 Dec 2026 17:51:53 +0000",
-    "link": "https://www.pcgamer.com/games/fps/hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-boring/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.58,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -296,8 +292,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -331,8 +327,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -349,8 +345,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   }
