@@ -1,6 +1,42 @@
 [
   {
     "id": 1,
+    "title": "Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games",
+    "source": "IGN",
+    "summary": "Resident Evil Veronica has the chance to turn one of the series' most flawed games into the stone-cold classic it deserves to be.",
+    "date": "Sat, 19 Dec 2026 18:00:00 +0000",
+    "link": "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.1,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
+    "title": "Naruto Creator Reveals Story Details for New Manga, Promises 2027 Release",
+    "source": "IGN",
+    "summary": "Masashi Kishimoto has revealed first story details about the new Naruto manga while promising a 2027 launch plan.",
+    "date": "Sat, 19 Dec 2026 17:51:12 +0000",
+    "link": "https://www.ign.com/articles/naruto-creator-reveals-story-details-for-new-manga-promises-2027-release",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.18,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
     "title": "The Best Deals Today: Modern Warfare 4, Ocarina of Time Remake, Silent Hill Townfall, and More",
     "source": "IGN",
     "summary": "",
@@ -17,7 +53,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 2,
+    "id": 4,
     "title": "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
     "source": "IGN",
     "summary": "BioShock creator Ken Levine has been working on his next project, the \"narrative Lego\" first-person shooter and BioShock spiritual successor Judas, for a while now. Both Judas and BioShock are under the same corporate umbrella, with Judas being published by Take-Two and both the BioShock 1 remake an...",
@@ -34,43 +70,24 @@
     "read_time": "1 min read"
   },
   {
-    "id": 3,
-    "title": "Until Dawn 2: First Impressions of Sony's Choice-Driven Horror Game Sequel | IGN Preview",
-    "source": "IGN",
-    "summary": "Stepping into a numbered sequel for what is widely considered the best game in that style is a tall order, but I got to sit down and watch Until Dawn 2’s cast play through a section of the game live at an event after The Game Awards, and based on that, it seems like new series developer Firesprite i...",
-    "date": "Sat, 19 Dec 2026 14:30:00 +0000",
-    "link": "https://www.ign.com/articles/until-dawn-2-first-impressions-of-sonys-choice-driven-horror-game-sequel-ign-preview",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.03,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "Every Avengers: Doomsday Character Ranked By Usefulness",
-    "source": "IGN",
-    "summary": "In Avengers: Doomsday, some of the characters are pretty useful. And some... not useful at all!",
-    "date": "Sat, 19 Dec 2026 14:00:00 +0000",
-    "link": "https://www.ign.com/articles/every-avengers-doomsday-character-ranked-by-usefulness",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.12,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 5,
+    "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+    "source": "Eurogamer",
+    "summary": "The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards. Read more...",
+    "date": "Sat, 19 Dec 2026 16:31:10 +0000",
+    "link": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.13,
+      "badge": "danger"
+    },
+    "tags": [
+      "Remake"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
     "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
     "source": "Eurogamer",
     "summary": "Call of Duty: Modern Warfare 4 is free to play from now until 21st December. Read more...",
@@ -88,7 +105,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 6,
+    "id": 7,
     "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
     "source": "Eurogamer",
     "summary": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more...",
@@ -105,7 +122,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 7,
+    "id": 8,
     "title": "An Outlast movie is once again in the works",
     "source": "Eurogamer",
     "summary": "An Outlast movie is in the works with JT Petty, who wrote the games, writing the script. Read more...",
@@ -123,15 +140,33 @@
     "read_time": "1 min read"
   },
   {
-    "id": 8,
-    "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
-    "source": "Eurogamer",
-    "summary": "RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be \"fine\" if they all left. Read more...",
-    "date": "Sat, 19 Dec 2026 11:33:50 +0000",
-    "link": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+    "id": 9,
+    "title": "Megabonk Creator Finally Reveals Their Secret Identity",
+    "source": "Polygon",
+    "summary": "Vedinad, the creator of 2025's viral roguelike game, Megabonk, has stepped out of the shadows and revealed themselves to be the popular YouTuber Dani.",
+    "date": "Sat, 19 Dec 2026 19:41:29 GMT",
+    "link": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.05,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "This is why he sounds so familiar...",
+    "source": "Polygon",
+    "summary": "Jimmie Yamaguchi from Fire Emblem: Fortune's Weave discusses how he got into the character of Fabio.",
+    "date": "Sat, 19 Dec 2026 17:48:19 GMT",
+    "link": "https://www.polygon.com/video/this-is-why-he-sounds-so-familiar/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.22,
+      "score": 0.38,
       "badge": "success"
     },
     "tags": [
@@ -141,7 +176,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 9,
+    "id": 11,
     "title": "My Hero Academia's Next Movie Is Doing Something Very Unexpected",
     "source": "Polygon",
     "summary": "Kohei Horikoshi is writing an original story for the next My Hero Academia movie",
@@ -159,7 +194,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 10,
+    "id": 12,
     "title": "Picking a Game Release Date Is 'So Bad Now It Almost Doesn't Matter'",
     "source": "Polygon",
     "summary": "Dlala Studios, developer of Murals, offers advice on marketing games on Steam and in the face of big releases like GTA 6 and Hollow Knight: Silksong",
@@ -176,51 +211,15 @@
     "read_time": "1 min read"
   },
   {
-    "id": 11,
-    "title": "Naruto Officially Returns With New Manga Release In 2027",
-    "source": "Polygon",
-    "summary": "Masashi Kishimoto also revealed what inspired him to write and draw Naruto again",
-    "date": "Sat, 19 Dec 2026 15:44:16 GMT",
-    "link": "https://www.polygon.com/naruto-shadow-rising-2027/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.14,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer",
-    "source": "Polygon",
-    "summary": "The Culling Game Part 2 will air in Oct. 2027",
-    "date": "Sat, 19 Dec 2026 15:13:19 GMT",
-    "link": "https://www.polygon.com/jujutsu-kaisen-season-4-release-date/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.25,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 13,
-    "title": "My Christmas list of dream MMOs that'll probably never happen",
+    "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
     "source": "PC Gamer",
-    "summary": "On the first day of Christmas, my true love game to me.",
-    "date": "Sat, 19 Dec 2026 16:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
+    "summary": "\"Being beautiful should be the least interesting thing about this new species.\"",
+    "date": "Sat, 19 Dec 2026 20:09:16 +0000",
+    "link": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.18,
+      "score": 0.24,
       "badge": "success"
     },
     "tags": [
@@ -231,15 +230,15 @@
   },
   {
     "id": 14,
-    "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
+    "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
     "source": "PC Gamer",
-    "summary": "\"We have something in mind in particular.\"",
-    "date": "Sat, 19 Dec 2026 13:52:23 +0000",
-    "link": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
+    "summary": "Like a Thanksgiving meal, the sides are the best part.",
+    "date": "Sat, 19 Dec 2026 18:43:29 +0000",
+    "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.04,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.52,
+      "badge": "success"
     },
     "tags": [
       "News",
@@ -249,14 +248,14 @@
   },
   {
     "id": 15,
-    "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+    "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
     "source": "PC Gamer",
-    "summary": "Redbeet Interactive invites players to explore The Deep early next year.",
-    "date": "Sat, 19 Dec 2026 12:16:41 +0000",
-    "link": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+    "summary": "Get clapped, Clocky.",
+    "date": "Sat, 19 Dec 2026 18:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.15,
+      "score": 0.32,
       "badge": "success"
     },
     "tags": [
@@ -267,15 +266,15 @@
   },
   {
     "id": 16,
-    "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+    "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
     "source": "PC Gamer",
-    "summary": "Toss your friends in Vampire Party.",
-    "date": "Sat, 19 Dec 2026 11:00:27 +0000",
-    "link": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+    "summary": "60 Famas Per Second.",
+    "date": "Sat, 19 Dec 2026 18:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.04,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.21,
+      "badge": "success"
     },
     "tags": [
       "News",
@@ -285,6 +284,24 @@
   },
   {
     "id": 17,
+    "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
+    "source": "GameSpot",
+    "summary": "The Epic Games Store continues to give away a free game each week, and this week's offering is another nice find at a price that can't be beat. Every Thursday at 8 AM PT / 11 AM ET, Epic offers at least one free PC game (and sometimes even as many as two or three). All you need to do to claim the fr...",
+    "date": "Thu, 18 Jun 2026 15:01:00 +0000",
+    "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.1,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 18,
     "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
     "source": "GameSpot",
     "summary": "Skydance and Xbox announced a deal on Friday to expand their existing partnership with a new Halo movie and a Warcraft TV series. Skydance was already working with Xbox on the Call of Duty movie, and Skydance also now owns the A Minecraft Movie series by way of its acquisition of Warner Bros. Discov...",
@@ -301,7 +318,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 18,
+    "id": 19,
     "title": "Spligate Dev Teases New Games After Last Projects Failed, And They Won’t Be Live-Service",
     "source": "GameSpot",
     "summary": "Developer 1047 Games has teased what it's making next, and it's not going to be anything like the studio's past games, it appears.\nIn a statement, the studio said it is currently prototyping multiple games in different genres, and they are \"much smaller than anything\" the studio has made before. Non...",
@@ -319,7 +336,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 19,
+    "id": 20,
     "title": "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
     "source": "GameSpot",
     "summary": "The studio behind the mega-hit Vampire Survivors has surprise-launched a new game, and it's free for a limited time. Vampire Party is now available on Steam and is free through December 20. The regular price, which was briefly displayed before Poncle adjusted it to be free, appears to be $2. \nVampir...",
@@ -332,24 +349,6 @@
     },
     "tags": [
       "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 20,
-    "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
-    "source": "GameSpot",
-    "summary": "GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City. From being a remorseless six-star criminal to pretending that you're the Punisher, all the tools you need to enjoy this third space are waiting to be disco...",
-    "date": "Fri, 18 Dec 2026 17:11:37 +0000",
-    "link": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.07,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
     ],
     "read_time": "1 min read"
   }
