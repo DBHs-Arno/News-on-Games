@@ -1,6 +1,42 @@
 [
   {
     "id": 1,
+    "title": "GTA 6 Has \"Given a Spark to the Whole Industry,\" Says BioShock and Judas Creator Ken Levine",
+    "source": "IGN",
+    "summary": "Legendary game designer Ken Levine (BioShock, BioShock Infinite, System Shock 2) works for Take-Two Interactive, parent company of Rockstar Games. And so when I caught up with him following the debut of his new game Judas's new trailer at this year's Game Awards, one of the topics I wanted to ask ab...",
+    "date": "Sun, 20 Dec 2026 15:05:00 +0000",
+    "link": "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.03,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
+    "title": "Avengers: Secret Wars - Why Battleworld Will Be Marvel's Greatest Weapon and Its Biggest Missed Opportunity",
+    "source": "IGN",
+    "summary": "As we look ahead to the release of Avengers: Secret Wars in 2027, we explore why Battleworld is both Marvel's greatest asset and its biggest missed opportunity in the Multiverse Saga.",
+    "date": "Sun, 20 Dec 2026 14:00:00 +0000",
+    "link": "https://www.ign.com/articles/avengers-secret-wars-why-battleworld-will-be-marvels-greatest-weapon-and-its-biggest-missed-opportunity",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.3,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
     "title": "Riftbound Team Will Adjust Power Costs In Second Year, and There's a Current Card Example",
     "source": "IGN",
     "summary": "As expected, Riot’s League of Legends TCG, Riftbound, will see changes in card design using lessons from its first year. Unit Power cost-to-strength ratio and Legend balancing are just two examples of subjects the Riftbound team tends to address.",
@@ -18,7 +54,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 2,
+    "id": 4,
     "title": "Yakuza Studio Head Responds After Stirring Controversy by Saying He 'Wouldn't Mind' if Female RGG Fans Left",
     "source": "IGN",
     "summary": "Ryu Ga Gotoku studio head Masayoshi Yokoyama has issued a public response after saying he \"wouldn't mind\" if women left the Yakuza community, and it doesn't seem to be going over well with fans.",
@@ -36,16 +72,16 @@
     "read_time": "1 min read"
   },
   {
-    "id": 3,
-    "title": "Avengers: Doomsday Stomps Spider-Man: Brand New Day's Record for Biggest Opening Day of All Time With $180 Million",
-    "source": "IGN",
-    "summary": "The Marvel Cinematic Universe has continued to tear through the box office, as Avengers: Doomsday has beaten Spider-Man: Brand New Day's record for the biggest domestic opening day of all time.",
-    "date": "Sat, 19 Dec 2026 21:42:23 +0000",
-    "link": "https://www.ign.com/articles/avengers-doomsday-stomps-spider-man-brand-new-days-record-for-biggest-opening-day-of-all-time-with-180-million",
+    "id": 5,
+    "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+    "source": "Eurogamer",
+    "summary": "Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person. Read more...",
+    "date": "Sun, 20 Dec 2026 15:22:40 +0000",
+    "link": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.07,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.16,
+      "badge": "success"
     },
     "tags": [
       "News",
@@ -54,15 +90,32 @@
     "read_time": "1 min read"
   },
   {
-    "id": 4,
-    "title": "'Think About It as a Season of TV,' Matsuno On Why Lost Order is a Live Service RPG | IGN Interview",
-    "source": "IGN",
-    "summary": "While Matsuno sees it as entertainment, the setting of Lost Order allows him to explore different political topics and class struggle through its characters.",
-    "date": "Sat, 19 Dec 2026 21:00:00 +0000",
-    "link": "https://www.ign.com/articles/final-fantasys-matsuno-yoshida-cygames-okada-lost-order-interview",
+    "id": 6,
+    "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
+    "source": "Eurogamer",
+    "summary": "Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics of the company's chief creative officer as \"the low IQ crowd\". Read more...",
+    "date": "Sun, 20 Dec 2026 13:56:10 +0000",
+    "link": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.05,
+      "score": 0.09,
+      "badge": "info"
+    },
+    "tags": [
+      "AI"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+    "source": "Eurogamer",
+    "summary": "Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has sold 500,000 copies less than two months after launch. Read more...",
+    "date": "Sun, 20 Dec 2026 12:31:00 +0000",
+    "link": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.08,
       "badge": "info"
     },
     "tags": [
@@ -71,68 +124,16 @@
     "read_time": "1 min read"
   },
   {
-    "id": 5,
-    "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
-    "source": "Eurogamer",
-    "summary": "The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards. Read more...",
-    "date": "Sat, 19 Dec 2026 16:31:10 +0000",
-    "link": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.13,
-      "badge": "danger"
-    },
-    "tags": [
-      "Remake"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 6,
-    "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
-    "source": "Eurogamer",
-    "summary": "Call of Duty: Modern Warfare 4 is free to play from now until 21st December. Read more...",
-    "date": "Sat, 19 Dec 2026 15:20:50 +0000",
-    "link": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.29,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
-    "source": "Eurogamer",
-    "summary": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more...",
-    "date": "Sat, 19 Dec 2026 13:02:40 +0000",
-    "link": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.25,
-      "badge": "success"
-    },
-    "tags": [
-      "Xbox"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 8,
-    "title": "An Outlast movie is once again in the works",
+    "title": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
     "source": "Eurogamer",
-    "summary": "An Outlast movie is in the works with JT Petty, who wrote the games, writing the script. Read more...",
-    "date": "Sat, 19 Dec 2026 12:05:00 +0000",
-    "link": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
+    "summary": "RGG Studio head Masayoshi Yokoyama has apologised to fans who were upset by his recent comments about Like a Dragon's female players, while reaffirming that the series will keep targeting \"grown men\". Read more...",
+    "date": "Sun, 20 Dec 2026 11:57:30 +0000",
+    "link": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.5,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
       "News",
@@ -142,15 +143,15 @@
   },
   {
     "id": 9,
-    "title": "35 Years Later, Jean-Claude Van Damme’s Wildest Double Act Is Free to Watch on Pluto TV",
+    "title": "Dan Da Dan Will Officially Receive The Feature Film Treatment In 2028",
     "source": "Polygon",
-    "summary": "Streaming free on Pluto TV, Double Impact features one of Jean-Claude Van Damme's best acting performances and plenty of unintentional comedy.",
-    "date": "Sun, 20 Dec 2026 11:00:17 GMT",
-    "link": "https://www.polygon.com/double-impact-jean-claude-van-damme-streaming-free-december-2026/",
+    "summary": "A third season of the anime will also air before the first-ever Dan Da Dan movie",
+    "date": "Sun, 20 Dec 2026 16:21:15 GMT",
+    "link": "https://www.polygon.com/dan-da-dan-movie-season-3/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.26,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
       "News",
@@ -160,11 +161,65 @@
   },
   {
     "id": 10,
-    "title": "6 Elite Fantasy Books that Defined the 2000s",
+    "title": "What free games are on Epic Games Store today (Dec. 20)?",
     "source": "Polygon",
-    "summary": "Harry Potter and the Deathly Hallows by J.K Rowling and The Name of the Wind by Brandon Sanderson are among the best fantasy books of the 2000s.",
-    "date": "Sun, 20 Dec 2026 10:57:17 GMT",
-    "link": "https://www.polygon.com/fantasy-books-defined-the-2000s/",
+    "summary": "The Epic Games Store is giving away a new free PC game each day until the end of the year.",
+    "date": "Sun, 20 Dec 2026 16:10:23 GMT",
+    "link": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.12,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "Chainsaw Man Anime Returns For The Thrilling Assassins Arc Next Summer",
+    "source": "Polygon",
+    "summary": "Chainsaw Man - Assassins Arc is less than a year away",
+    "date": "Sun, 20 Dec 2026 15:43:05 GMT",
+    "link": "https://www.polygon.com/chainsaw-man-assassins-arc-release-window/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.03,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "Control Resonant’s Creators on Why Trans Fans See Themselves in Dylan",
+    "source": "Polygon",
+    "summary": "Remedy's director and actor Sean Durrie discuss how the Control character's connection to Jesse has sparked theories going into Control 3.",
+    "date": "Sun, 20 Dec 2026 15:11:42 GMT",
+    "link": "https://www.polygon.com/control-resonant-dylan-trans-theories/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
+    "source": "PC Gamer",
+    "summary": "Set sail on Pharloom's underseas.",
+    "date": "Sun, 20 Dec 2026 16:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 1.0,
@@ -177,107 +232,56 @@
     "read_time": "1 min read"
   },
   {
-    "id": 11,
-    "title": "'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four",
-    "source": "Polygon",
-    "summary": "The end of Avengers: Doomsday teases a sinister turn for the Fantastic Four in Secret Wars, and it's lifted from a dark comics storyline.",
-    "date": "Sun, 20 Dec 2026 10:00:16 GMT",
-    "link": "https://www.polygon.com/avengers-doomsday-fantastic-four-malice-explained/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.07,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR",
-    "source": "Polygon",
-    "summary": "Brandon Sanderson’s The Fires of December is a sweet, second-chance romantasy that gets bogged down in Cosmere lore.",
-    "date": "Sun, 20 Dec 2026 09:04:17 GMT",
-    "link": "https://www.polygon.com/fires-of-december-brandon-sanderson-review/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.05,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
-    "source": "PC Gamer",
-    "summary": "Stratagem bouncing and hellpod steering will be fixed in February next year.",
-    "date": "Sun, 20 Dec 2026 11:09:28 +0000",
-    "link": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.06,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 14,
-    "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
+    "title": "Dang, League of Legends players sure do love ARAM Mayehm",
     "source": "PC Gamer",
-    "summary": "\"I appreciate that they asked me, but I'm not really involved with it.\"",
-    "date": "Sun, 20 Dec 2026 00:19:38 +0000",
-    "link": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+    "summary": "Sometimes I forget just how many people play this game.",
+    "date": "Sun, 20 Dec 2026 15:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.17,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.28,
+      "badge": "success"
     },
     "tags": [
-      "Remake"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 15,
-    "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+    "title": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
     "source": "PC Gamer",
-    "summary": "\"Just swap 'em around, it'll work this time for sure.\"",
-    "date": "Sat, 19 Dec 2026 22:50:57 +0000",
-    "link": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+    "summary": "Why make one Renegade successor when you can make two?",
+    "date": "Sun, 20 Dec 2026 14:19:48 +0000",
+    "link": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.5,
+      "score": 0.33,
       "badge": "success"
     },
     "tags": [
-      "Xbox"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 16,
-    "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+    "title": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
     "source": "PC Gamer",
-    "summary": "Don't take it Persona-lly.",
-    "date": "Sat, 19 Dec 2026 22:41:42 +0000",
-    "link": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+    "summary": "DaniDev is vedinad.",
+    "date": "Sun, 20 Dec 2026 12:41:58 +0000",
+    "link": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.17,
+      "score": 0.35,
       "badge": "success"
     },
     "tags": [
-      "Graphics"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
