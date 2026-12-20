@@ -1,71 +1,72 @@
 [
   {
     "id": 1,
-    "title": "Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games",
+    "title": "Riftbound Team Will Adjust Power Costs In Second Year, and There's a Current Card Example",
     "source": "IGN",
-    "summary": "Resident Evil Veronica has the chance to turn one of the series' most flawed games into the stone-cold classic it deserves to be.",
-    "date": "Sat, 19 Dec 2026 18:00:00 +0000",
-    "link": "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.1,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 2,
-    "title": "Naruto Creator Reveals Story Details for New Manga, Promises 2027 Release",
-    "source": "IGN",
-    "summary": "Masashi Kishimoto has revealed first story details about the new Naruto manga while promising a 2027 launch plan.",
-    "date": "Sat, 19 Dec 2026 17:51:12 +0000",
-    "link": "https://www.ign.com/articles/naruto-creator-reveals-story-details-for-new-manga-promises-2027-release",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.18,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "The Best Deals Today: Modern Warfare 4, Ocarina of Time Remake, Silent Hill Townfall, and More",
-    "source": "IGN",
-    "summary": "",
-    "date": "Sat, 19 Dec 2026 15:17:14 +0000",
-    "link": "https://www.ign.com/articles/best-deals-for-december-19-2026",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.42,
-      "badge": "success"
-    },
-    "tags": [
-      "Remake"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
-    "source": "IGN",
-    "summary": "BioShock creator Ken Levine has been working on his next project, the \"narrative Lego\" first-person shooter and BioShock spiritual successor Judas, for a while now. Both Judas and BioShock are under the same corporate umbrella, with Judas being published by Take-Two and both the BioShock 1 remake an...",
-    "date": "Sat, 19 Dec 2026 15:05:00 +0000",
-    "link": "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
+    "summary": "As expected, Riot’s League of Legends TCG, Riftbound, will see changes in card design using lessons from its first year. Unit Power cost-to-strength ratio and Legend balancing are just two examples of subjects the Riftbound team tends to address.",
+    "date": "Sun, 20 Dec 2026 01:12:36 +0000",
+    "link": "https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.04,
       "badge": "info"
     },
     "tags": [
-      "Remake"
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
+    "title": "Yakuza Studio Head Responds After Stirring Controversy by Saying He 'Wouldn't Mind' if Female RGG Fans Left",
+    "source": "IGN",
+    "summary": "Ryu Ga Gotoku studio head Masayoshi Yokoyama has issued a public response after saying he \"wouldn't mind\" if women left the Yakuza community, and it doesn't seem to be going over well with fans.",
+    "date": "Sat, 19 Dec 2026 23:29:22 +0000",
+    "link": "https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
+    "title": "Avengers: Doomsday Stomps Spider-Man: Brand New Day's Record for Biggest Opening Day of All Time With $180 Million",
+    "source": "IGN",
+    "summary": "The Marvel Cinematic Universe has continued to tear through the box office, as Avengers: Doomsday has beaten Spider-Man: Brand New Day's record for the biggest domestic opening day of all time.",
+    "date": "Sat, 19 Dec 2026 21:42:23 +0000",
+    "link": "https://www.ign.com/articles/avengers-doomsday-stomps-spider-man-brand-new-days-record-for-biggest-opening-day-of-all-time-with-180-million",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 4,
+    "title": "'Think About It as a Season of TV,' Matsuno On Why Lost Order is a Live Service RPG | IGN Interview",
+    "source": "IGN",
+    "summary": "While Matsuno sees it as entertainment, the setting of Lost Order allows him to explore different political topics and class struggle through its characters.",
+    "date": "Sat, 19 Dec 2026 21:00:00 +0000",
+    "link": "https://www.ign.com/articles/final-fantasys-matsuno-yoshida-cygames-okada-lost-order-interview",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.05,
+      "badge": "info"
+    },
+    "tags": [
+      "RPG"
     ],
     "read_time": "1 min read"
   },
@@ -99,8 +100,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -134,151 +135,147 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
-    "title": "Megabonk Creator Finally Reveals Their Secret Identity",
+    "title": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
     "source": "Polygon",
-    "summary": "Vedinad, the creator of 2025's viral roguelike game, Megabonk, has stepped out of the shadows and revealed themselves to be the popular YouTuber Dani.",
-    "date": "Sat, 19 Dec 2026 19:41:29 GMT",
-    "link": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
+    "summary": "From gothic castles to hidden London underworlds, these essential fantasy miniseries cast an instant spell on viewers from episode one.",
+    "date": "Sun, 20 Dec 2026 03:15:16 GMT",
+    "link": "https://www.polygon.com/fantasy-miniseries-that-hook-you-in-the-first-episode/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.05,
+      "score": 0.02,
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 10,
-    "title": "This is why he sounds so familiar...",
+    "title": "10 Greatest Biographies That Read Like Page-Turning Novels",
     "source": "Polygon",
-    "summary": "Jimmie Yamaguchi from Fire Emblem: Fortune's Weave discusses how he got into the character of Fabio.",
-    "date": "Sat, 19 Dec 2026 17:48:19 GMT",
-    "link": "https://www.polygon.com/video/this-is-why-he-sounds-so-familiar/",
+    "summary": "Iconic historical figures like Marilyn Monroe, Frida Kahlo, and Vincent van Gogh had life stories so interesting they read like fiction.",
+    "date": "Sun, 20 Dec 2026 03:01:17 GMT",
+    "link": "https://www.polygon.com/best-biographies-page-turners/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.38,
+      "score": 0.5,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 11,
-    "title": "My Hero Academia's Next Movie Is Doing Something Very Unexpected",
+    "title": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
     "source": "Polygon",
-    "summary": "Kohei Horikoshi is writing an original story for the next My Hero Academia movie",
-    "date": "Sat, 19 Dec 2026 16:23:24 GMT",
-    "link": "https://www.polygon.com/my-hero-academia-new-movie-original-story/",
+    "summary": "Pokémon Unite, a free MOBA, will shut down on Android, iOS, and Nintendo Switch in March 2027, The Pokémon Company has confirmed.",
+    "date": "Sun, 20 Dec 2026 02:15:16 GMT",
+    "link": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.13,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.02,
+      "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Nintendo"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 12,
-    "title": "Picking a Game Release Date Is 'So Bad Now It Almost Doesn't Matter'",
+    "title": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
     "source": "Polygon",
-    "summary": "Dlala Studios, developer of Murals, offers advice on marketing games on Steam and in the face of big releases like GTA 6 and Hollow Knight: Silksong",
-    "date": "Sat, 19 Dec 2026 16:00:17 GMT",
-    "link": "https://www.polygon.com/indie-release-date-gta-6-murals/",
+    "summary": "S-Game's Phantom Blade 0 will get a 2027 physical release, including a disc-based version for PlayStation 5.",
+    "date": "Sat, 19 Dec 2026 23:10:16 GMT",
+    "link": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.22,
-      "badge": "danger"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
-      "Steam"
+      "PlayStation"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 13,
-    "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
+    "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
     "source": "PC Gamer",
-    "summary": "\"Being beautiful should be the least interesting thing about this new species.\"",
-    "date": "Sat, 19 Dec 2026 20:09:16 +0000",
-    "link": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+    "summary": "\"I appreciate that they asked me, but I'm not really involved with it.\"",
+    "date": "Sun, 20 Dec 2026 00:19:38 +0000",
+    "link": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.24,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.17,
+      "badge": "danger"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Remake"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 14,
-    "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
+    "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
     "source": "PC Gamer",
-    "summary": "Like a Thanksgiving meal, the sides are the best part.",
-    "date": "Sat, 19 Dec 2026 18:43:29 +0000",
-    "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
+    "summary": "\"Just swap 'em around, it'll work this time for sure.\"",
+    "date": "Sat, 19 Dec 2026 22:50:57 +0000",
+    "link": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.52,
+      "score": 0.5,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Xbox"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 15,
-    "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+    "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
     "source": "PC Gamer",
-    "summary": "Get clapped, Clocky.",
-    "date": "Sat, 19 Dec 2026 18:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+    "summary": "Don't take it Persona-lly.",
+    "date": "Sat, 19 Dec 2026 22:41:42 +0000",
+    "link": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.32,
+      "score": 0.17,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Graphics"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 16,
-    "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
+    "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
     "source": "PC Gamer",
-    "summary": "60 Famas Per Second.",
-    "date": "Sat, 19 Dec 2026 18:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+    "summary": "CD Projekt and BioWare have a lot of shared history.",
+    "date": "Sat, 19 Dec 2026 22:41:17 +0000",
+    "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.21,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.2,
+      "badge": "danger"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -295,8 +292,8 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -330,8 +327,8 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
