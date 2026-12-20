@@ -12,8 +12,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -30,8 +30,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -48,8 +48,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -100,8 +100,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -135,83 +135,103 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
-    "title": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
+    "title": "35 Years Later, Jean-Claude Van Damme’s Wildest Double Act Is Free to Watch on Pluto TV",
     "source": "Polygon",
-    "summary": "From gothic castles to hidden London underworlds, these essential fantasy miniseries cast an instant spell on viewers from episode one.",
-    "date": "Sun, 20 Dec 2026 03:15:16 GMT",
-    "link": "https://www.polygon.com/fantasy-miniseries-that-hook-you-in-the-first-episode/",
+    "summary": "Streaming free on Pluto TV, Double Impact features one of Jean-Claude Van Damme's best acting performances and plenty of unintentional comedy.",
+    "date": "Sun, 20 Dec 2026 11:00:17 GMT",
+    "link": "https://www.polygon.com/double-impact-jean-claude-van-damme-streaming-free-december-2026/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.02,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.26,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 10,
-    "title": "10 Greatest Biographies That Read Like Page-Turning Novels",
+    "title": "6 Elite Fantasy Books that Defined the 2000s",
     "source": "Polygon",
-    "summary": "Iconic historical figures like Marilyn Monroe, Frida Kahlo, and Vincent van Gogh had life stories so interesting they read like fiction.",
-    "date": "Sun, 20 Dec 2026 03:01:17 GMT",
-    "link": "https://www.polygon.com/best-biographies-page-turners/",
+    "summary": "Harry Potter and the Deathly Hallows by J.K Rowling and The Name of the Wind by Brandon Sanderson are among the best fantasy books of the 2000s.",
+    "date": "Sun, 20 Dec 2026 10:57:17 GMT",
+    "link": "https://www.polygon.com/fantasy-books-defined-the-2000s/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.5,
+      "score": 1.0,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 11,
-    "title": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
+    "title": "'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four",
     "source": "Polygon",
-    "summary": "Pokémon Unite, a free MOBA, will shut down on Android, iOS, and Nintendo Switch in March 2027, The Pokémon Company has confirmed.",
-    "date": "Sun, 20 Dec 2026 02:15:16 GMT",
-    "link": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
+    "summary": "The end of Avengers: Doomsday teases a sinister turn for the Fantastic Four in Secret Wars, and it's lifted from a dark comics storyline.",
+    "date": "Sun, 20 Dec 2026 10:00:16 GMT",
+    "link": "https://www.polygon.com/avengers-doomsday-fantastic-four-malice-explained/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.02,
+      "score": -0.07,
       "badge": "info"
     },
     "tags": [
-      "Nintendo"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 12,
-    "title": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
+    "title": "Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR",
     "source": "Polygon",
-    "summary": "S-Game's Phantom Blade 0 will get a 2027 physical release, including a disc-based version for PlayStation 5.",
-    "date": "Sat, 19 Dec 2026 23:10:16 GMT",
-    "link": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
+    "summary": "Brandon Sanderson’s The Fires of December is a sweet, second-chance romantasy that gets bogged down in Cosmere lore.",
+    "date": "Sun, 20 Dec 2026 09:04:17 GMT",
+    "link": "https://www.polygon.com/fires-of-december-brandon-sanderson-review/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.0,
+      "score": 0.05,
       "badge": "info"
     },
     "tags": [
-      "PlayStation"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 13,
+    "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
+    "source": "PC Gamer",
+    "summary": "Stratagem bouncing and hellpod steering will be fixed in February next year.",
+    "date": "Sun, 20 Dec 2026 11:09:28 +0000",
+    "link": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.06,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
     "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
     "source": "PC Gamer",
     "summary": "\"I appreciate that they asked me, but I'm not really involved with it.\"",
@@ -228,7 +248,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
+    "id": 15,
     "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
     "source": "PC Gamer",
     "summary": "\"Just swap 'em around, it'll work this time for sure.\"",
@@ -245,7 +265,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 15,
+    "id": 16,
     "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
     "source": "PC Gamer",
     "summary": "Don't take it Persona-lly.",
@@ -262,24 +282,6 @@
     "read_time": "1 min read"
   },
   {
-    "id": 16,
-    "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
-    "source": "PC Gamer",
-    "summary": "CD Projekt and BioWare have a lot of shared history.",
-    "date": "Sat, 19 Dec 2026 22:41:17 +0000",
-    "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.2,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 17,
     "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
     "source": "GameSpot",
@@ -292,8 +294,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -327,8 +329,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
