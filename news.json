@@ -1,33 +1,32 @@
 [
   {
     "id": 1,
-    "title": "Avengers: Doomsday's Russo Brothers Would Contradict Each Other While Directing, Stars Say",
+    "title": "Tim Sweeney Defends Decision to Ban People From Using Fortnite Content to Train AI Models, Amid 'Hypocrite' Claims",
     "source": "IGN",
-    "summary": "Avengers: Doomsday directors Joe and Anthony Russo would sometimes contradict each other while giving instructions to the actors, according to a few veteran Marvel stars.",
-    "date": "Sun, 20 Dec 2026 23:04:40 +0000",
-    "link": "https://www.ign.com/articles/avengers-doomsdays-russo-brothers-would-contradict-each-other-while-directing-stars-say",
+    "summary": "Epic Games CEO Tim Sweeney has defended the company's updated Terms of Service to ban people from training AI models on Fortnite, amid a backlash from some who have called the controversial executive a \"hypocrite.\"",
+    "date": "Mon, 21 Dec 2026 12:04:33 +0000",
+    "link": "https://www.ign.com/articles/tim-sweeney-defends-decision-to-ban-people-from-using-fortnite-content-to-train-ai-models-amid-hypocrite-claims",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.11,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.33,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "AI"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "The Best Deals Today: Metroid Prime 4, Hyrule Warriors: Age of Imprisonment, Control Resonant, and More",
+    "title": "Noah Jupe's Mystery Role in Avengers: Secret Wars Might Have Just Been Confirmed",
     "source": "IGN",
-    "summary": "",
-    "date": "Sun, 20 Dec 2026 22:00:11 +0000",
-    "link": "https://www.ign.com/articles/best-deals-for-december-20-2026",
+    "summary": "Noah Jupe’s mystery role in Avengers: Secret Wars might have been confirmed, which — if true — means we have a pretty big spoiler for the movie on our hands.",
+    "date": "Mon, 21 Dec 2026 11:24:36 +0000",
+    "link": "https://www.ign.com/articles/noah-jupes-mystery-role-in-avengers-secret-wars-might-have-just-been-confirmed",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.75,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.09,
+      "badge": "info"
     },
     "tags": [
       "Gaming",
@@ -37,222 +36,45 @@
   },
   {
     "id": 3,
-    "title": "Denis Villeneuve Says 'I Don't Judge Filmmakers Who Are Using AI,' Confirms None Was Used in Dune: Part 3",
+    "title": "BioShock Infinite Xbox 360/PS3 Review",
     "source": "IGN",
-    "summary": "Although director Denis Villeneuve didn't use AI to help make Dune: Part 3, he doesn't \"judge filmmakers who are using AI\" for their movies – just as long as it doesn't replace \"human creativity.\"",
-    "date": "Sun, 20 Dec 2026 21:34:35 +0000",
-    "link": "https://www.ign.com/articles/denis-villeneuve-says-i-dont-judge-filmmakers-who-are-using-ai-confirms-none-was-used-in-dune-part-3",
+    "summary": "Will the long-awaited sequel to the memorable first-person shooter leave you feeling as sky-high as its cloud city of Columbia?",
+    "date": "Mon, 21 Dec 2026 11:09:59 +0000",
+    "link": "https://www.ign.com/articles/bioshock-infinite-xbox-360ps3-review",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.03,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.5,
+      "badge": "success"
     },
     "tags": [
-      "AI"
+      "Xbox"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "Kevin Feige Admits the MCU's Interconnectivity Is 'Our Gift and Our Curse' Amid 'Homework' Criticisms",
+    "title": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
     "source": "IGN",
-    "summary": "Marvel Cinematic Universe figurehead Kevin Feige has admitted that, after almost 20 years of movies, the interconnectivity of the MCU is both \"our gift and our curse.\"",
-    "date": "Sun, 20 Dec 2026 20:07:01 +0000",
-    "link": "https://www.ign.com/articles/kevin-feige-admits-the-mcus-interconnectivity-is-our-gift-and-our-curse-amid-homework-criticisms",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 5,
-    "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
-    "source": "Eurogamer",
-    "summary": "Just 10 percent of all playtime on Steam this year went to games released in 2026. Read more...",
-    "date": "Sun, 20 Dec 2026 17:18:10 +0000",
-    "link": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.27,
-      "badge": "success"
-    },
-    "tags": [
-      "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 6,
-    "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
-    "source": "Eurogamer",
-    "summary": "Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person. Read more...",
-    "date": "Sun, 20 Dec 2026 15:22:40 +0000",
-    "link": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.16,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
-    "source": "Eurogamer",
-    "summary": "Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics of the company's chief creative officer as \"the low IQ crowd\". Read more...",
-    "date": "Sun, 20 Dec 2026 13:56:10 +0000",
-    "link": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.09,
-      "badge": "info"
-    },
-    "tags": [
-      "AI"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
-    "source": "Eurogamer",
-    "summary": "Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has sold 500,000 copies less than two months after launch. Read more...",
-    "date": "Sun, 20 Dec 2026 12:31:00 +0000",
-    "link": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.08,
-      "badge": "info"
-    },
-    "tags": [
-      "RPG"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 9,
-    "title": "5 Best Detective TV Shows to Binge This Winter",
-    "source": "Polygon",
-    "summary": "Luther, Hannibal, and Mare of Easttown are among the best detective TV series you can binge this winter.",
-    "date": "Mon, 21 Dec 2026 03:01:17 GMT",
-    "link": "https://www.polygon.com/best-detective-shows-binge-winter/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 1.0,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "'High School Musical' Meets 'Shaun of the Dead' in This Bloody Brilliant Christmas Horror Movie",
-    "source": "Polygon",
-    "summary": "Anna and the Apocalypse turns a Christmas zombie outbreak into a high school musical. Watch the horror-comedy for free on Pluto TV.",
-    "date": "Mon, 21 Dec 2026 02:00:16 GMT",
-    "link": "https://www.polygon.com/anna-and-the-apocalyps-estreaming-free-pluto-tv-december-2026/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.08,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules",
-    "source": "Polygon",
-    "summary": "From Florence to Oxenfree, these eight short story games deliver a full emotional arc in a single evening, no 60-hour commitment required",
-    "date": "Sun, 20 Dec 2026 22:00:17 GMT",
-    "link": "https://www.polygon.com/short-story-games-real-life-schedules/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.26,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "63 Years Later, the Best 'Peanuts' Sally Line Is Still an Iconic Comic Strip Quote",
-    "source": "Polygon",
-    "summary": "In Peanuts, it's Sally Brown vs. school",
-    "date": "Sun, 20 Dec 2026 21:20:17 GMT",
-    "link": "https://www.polygon.com/peanuts-sally-brown-best-quotes-charlie-brown/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.44,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
-    "source": "PC Gamer",
-    "summary": "Alundra and Team Buddies both have Steam pages, but no official announcement.",
-    "date": "Mon, 21 Dec 2026 01:05:14 +0000",
-    "link": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.19,
-      "badge": "success"
-    },
-    "tags": [
-      "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
-    "source": "PC Gamer",
-    "summary": "The Path's a little more crowded than it was before.",
-    "date": "Sun, 20 Dec 2026 22:13:44 +0000",
-    "link": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
+    "summary": "Saber has been upfront about how KOTOR Remake will make changes from the original. Now, the directors explain what influenced these changes.",
+    "date": "Mon, 21 Dec 2026 10:30:22 +0000",
+    "link": "https://www.ign.com/articles/kotor-remake-writing-changes-kotor-2-books",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.24,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Remake"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 15,
-    "title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
-    "source": "PC Gamer",
-    "summary": "\"It's a great example of the saying, 'a rising tide lifts all boats.'\"",
-    "date": "Sun, 20 Dec 2026 21:27:12 +0000",
-    "link": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
+    "id": 5,
+    "title": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make",
+    "source": "Eurogamer",
+    "summary": "There were 20 years between the release of Onimusha: Way of the Sword and its most recent mainline predecessor, Onimusha: Dawn of Dreams. It's a gap so large the series was  considered dormant, until Capcom surprised everyone with Way of the Sword's reveal in 2024. Read more...",
+    "date": "Mon, 21 Dec 2026 13:59:10 +0000",
+    "link": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.29,
@@ -265,15 +87,141 @@
     "read_time": "1 min read"
   },
   {
-    "id": 16,
-    "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+    "id": 6,
+    "title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
+    "source": "Eurogamer",
+    "summary": "Lance Henriksen, the actor famed for playing Bishop in the Aliens film and Frank Black in Millennium, and who appeared in numerous video games, has died. He was 86 years old. Read more...",
+    "date": "Mon, 21 Dec 2026 13:04:00 +0000",
+    "link": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.11,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says",
+    "source": "Eurogamer",
+    "summary": "IO Interactive boss Hakan Abrak has emphasised that the James Bond films and games remain \"completely different things\", as Hollywood actor Robert Pattinson becomes the next cinematic Bond and slides the famous vodka Martini-drenched tuxedo on. Read more...",
+    "date": "Mon, 21 Dec 2026 12:01:50 +0000",
+    "link": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.15,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
+    "title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
+    "source": "Eurogamer",
+    "summary": "Xbox is bringing two of its biggest releases to PlayStation 5 in 2027, and many owners of Sony's console are clearly eager to buy them. Xbox's Fable, and Forza Horizon 6, both ranked highly on a list of the most pre-ordered games for 2027 on PS5. Read more...",
+    "date": "Mon, 21 Dec 2026 11:45:00 +0000",
+    "link": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.38,
+      "badge": "success"
+    },
+    "tags": [
+      "Xbox",
+      "PlayStation"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 9,
+    "title": "The anime to Magic pipeline is REAL for Amber Glenn",
+    "source": "Polygon",
+    "summary": "The anime to Magic pipeline is REAL for Amber Glenn",
+    "date": "Mon, 21 Dec 2026 12:45:17 GMT",
+    "link": "https://www.polygon.com/video/the-anime-to-magic-pipeline-is-real-for-amber-glenn/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.35,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "The 50 Best Video Games of 2026",
+    "source": "Polygon",
+    "summary": "Despite the Grand Theft Auto 6 of it all, 2026 was a pivotal year for new games, where creativity stood out more than ever.",
+    "date": "Mon, 21 Dec 2026 11:01:17 GMT",
+    "link": "https://www.polygon.com/best-games-2026/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.53,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "Alien’s Gnarliest Sequel Is Officially Back on HBO Max",
+    "source": "Polygon",
+    "summary": "Fede Álvarez’s Alien: Romulus is back on HBO Max. The sequel takes the franchise back to its claustrophobic roots and gives it a grisly new twist.",
+    "date": "Mon, 21 Dec 2026 11:01:17 GMT",
+    "link": "https://www.polygon.com/alien-romulus-streaming-hbo-max-gnarly-sci-fi/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.16,
+      "badge": "danger"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "Classic Peter Griffin Finally Comes to Fortnite",
+    "source": "Polygon",
+    "summary": "A new batch of Family Guy skins is now available in Fortnite, and it includes the classic version of Peter Griffin.",
+    "date": "Mon, 21 Dec 2026 10:46:54 GMT",
+    "link": "https://www.polygon.com/fortnite-family-guy-classic-peter-griffin-skin/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.17,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning",
     "source": "PC Gamer",
-    "summary": "Grand Theft Articuno.",
-    "date": "Sun, 20 Dec 2026 20:41:10 +0000",
-    "link": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
+    "summary": "That's one way to celebrate.",
+    "date": "Mon, 21 Dec 2026 12:27:40 +0000",
+    "link": "https://www.pcgamer.com/software/security/new-3d-printer-remote-controlled-to-produce-christmas-tat-santas-elves-sought-for-questioning/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.05,
+      "score": 0.02,
       "badge": "info"
     },
     "tags": [
@@ -283,7 +231,115 @@
     "read_time": "1 min read"
   },
   {
+    "id": 14,
+    "title": "Lance Henriksen, actor in Aliens, The Terminator and Mass Effect, has died",
+    "source": "PC Gamer",
+    "summary": "Henriksen was 86.",
+    "date": "Mon, 21 Dec 2026 11:52:37 +0000",
+    "link": "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "TIL: My Christmas tree may have been vulnerable to cyberattack, as security flaw affecting 37 million Govee smart devices exposed",
+    "source": "PC Gamer",
+    "summary": "You'd better watch out, you'd better not cry...",
+    "date": "Mon, 21 Dec 2026 11:30:39 +0000",
+    "link": "https://www.pcgamer.com/hardware/lighting/til-my-christmas-tree-may-have-been-vulnerable-to-cyberattack-as-security-flaw-affecting-37-million-govee-smart-devices-exposed/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.18,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 16,
+    "title": "Turns out 'StarCraft with words' is so good I've played it for 109 hours in one month",
+    "source": "PC Gamer",
+    "summary": "Crushing hordes of enemies with damaging diction like CUDDLES (11 pts) and REPUBLICANIZING (32 pts).",
+    "date": "Mon, 21 Dec 2026 10:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/towers-of-babble-impressions-2026/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.55,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
     "id": 17,
+    "title": "Fortnite Characters Are Dominating The Box Office Thanks To Avengers: Doomsday And Dune",
+    "source": "GameSpot",
+    "summary": "Dunesday hit the box office this weekend, as the combined pull of Avengers: Doomsday and Dune: Part Three broke new records. In the US, Doomsday opened to an eye-watering $365 million, and when combined with its worldwide take, that figure rose to $975 million. Meanwhile, Dune: Part 3 got off to a $...",
+    "date": "Mon, 21 Dec 2026 13:33:04 +0000",
+    "link": "https://www.gamespot.com/articles/fortnite-characters-are-dominating-the-box-office-thanks-to-avengers-doomsday-and-dune/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.31,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 18,
+    "title": "Destiny: Rising Is Shutting Down Less Than Two Years After Launch",
+    "source": "GameSpot",
+    "summary": "It's the end of the road for Destiny: Rising, the live-service mobile spin-off of Bungie's sci-fi shooter. Announced via an in-game notice, developer NetEase Games says that the game will officially \"cease operations\" in February 2027.\n\"Today, we regret to announce that Destiny: Rising will official...",
+    "date": "Mon, 21 Dec 2026 12:21:33 +0000",
+    "link": "https://www.gamespot.com/articles/destiny-rising-is-shutting-down-less-than-two-years-after-launch/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.24,
+      "badge": "danger"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 19,
+    "title": "Lance Henriksen, Star Of Aliens And Voice Of Mass Effect’s Admiral Hackett, Dies At 86",
+    "source": "GameSpot",
+    "summary": "Actor Lance Henriksen, the face and voice behind several iconic pop culture characters, has died at age 86. News of Henriksen's passing was shared through his official Facebook page. \"Family and friends will remember his generous spirit, his impish and often irreverent sense of humor, and his fearle...",
+    "date": "Mon, 21 Dec 2026 10:36:38 +0000",
+    "link": "https://www.gamespot.com/articles/lance-henriksen-star-of-aliens-and-voice-of-mass-effects-admiral-hackett-dies-at-86/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.03,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 20,
     "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
     "source": "GameSpot",
     "summary": "The Epic Games Store continues to give away a free game each week, and this week's offering is another nice find at a price that can't be beat. Every Thursday at 8 AM PT / 11 AM ET, Epic offers at least one free PC game (and sometimes even as many as two or three). All you need to do to claim the fr...",
@@ -297,58 +353,6 @@
     "tags": [
       "Gaming",
       "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 18,
-    "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
-    "source": "GameSpot",
-    "summary": "Skydance and Xbox announced a deal on Friday to expand their existing partnership with a new Halo movie and a Warcraft TV series. Skydance was already working with Xbox on the Call of Duty movie, and Skydance also now owns the A Minecraft Movie series by way of its acquisition of Warner Bros. Discov...",
-    "date": "Sat, 19 Dec 2026 11:28:15 +0000",
-    "link": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.14,
-      "badge": "success"
-    },
-    "tags": [
-      "Xbox"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 19,
-    "title": "Spligate Dev Teases New Games After Last Projects Failed, And They Won’t Be Live-Service",
-    "source": "GameSpot",
-    "summary": "Developer 1047 Games has teased what it's making next, and it's not going to be anything like the studio's past games, it appears.\nIn a statement, the studio said it is currently prototyping multiple games in different genres, and they are \"much smaller than anything\" the studio has made before. Non...",
-    "date": "Fri, 18 Dec 2026 19:07:55 +0000",
-    "link": "https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.07,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 20,
-    "title": "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
-    "source": "GameSpot",
-    "summary": "The studio behind the mega-hit Vampire Survivors has surprise-launched a new game, and it's free for a limited time. Vampire Party is now available on Steam and is free through December 20. The regular price, which was briefly displayed before Poncle adjusted it to be free, appears to be $2. \nVampir...",
-    "date": "Fri, 18 Dec 2026 18:03:44 +0000",
-    "link": "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.07,
-      "badge": "info"
-    },
-    "tags": [
-      "Steam"
     ],
     "read_time": "1 min read"
   }
