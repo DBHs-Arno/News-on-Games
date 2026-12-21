@@ -1,31 +1,14 @@
 [
   {
     "id": 1,
-    "title": "You Might See the PS6 and Xbox Helix in 2027, but You’ll Absolutely Hate the Price",
+    "title": "Avengers: Doomsday's Russo Brothers Would Contradict Each Other While Directing, Stars Say",
     "source": "IGN",
-    "summary": "There's a good chance the PS6 and Xbox Helix are officially revealed in 2027. There's an even bigger chance that you'll absolutely hate their price tags.",
-    "date": "Sun, 20 Dec 2026 18:00:00 +0000",
-    "link": "https://www.ign.com/articles/you-might-see-the-ps6-and-xbox-helix-in-2027-but-youll-absolutely-hate-the-price",
+    "summary": "Avengers: Doomsday directors Joe and Anthony Russo would sometimes contradict each other while giving instructions to the actors, according to a few veteran Marvel stars.",
+    "date": "Sun, 20 Dec 2026 23:04:40 +0000",
+    "link": "https://www.ign.com/articles/avengers-doomsdays-russo-brothers-would-contradict-each-other-while-directing-stars-say",
     "sentiment": {
       "label": "Critical / Mixed",
-      "score": -0.23,
-      "badge": "danger"
-    },
-    "tags": [
-      "Xbox"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 2,
-    "title": "Avengers: Doomsday Defies Negative Reviews With Biggest Opening Weekend in Domestic Box Office History at $365 Million",
-    "source": "IGN",
-    "summary": "Avengers: Doomsday defied the negative reviews by bringing in the biggest opening weekend in domestic box office history with an estimated $365 million.",
-    "date": "Sun, 20 Dec 2026 17:45:13 +0000",
-    "link": "https://www.ign.com/articles/avengers-doomsday-defies-negative-reviews-with-biggest-opening-weekend-in-domestic-box-office-history-at-365-million",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.15,
+      "score": -0.11,
       "badge": "danger"
     },
     "tags": [
@@ -35,16 +18,34 @@
     "read_time": "1 min read"
   },
   {
-    "id": 3,
-    "title": "'We Don't All Want to F**king Die' — Timothée Chalamet Closes SNL Gig by Calling for AI Guardrails",
+    "id": 2,
+    "title": "The Best Deals Today: Metroid Prime 4, Hyrule Warriors: Age of Imprisonment, Control Resonant, and More",
     "source": "IGN",
-    "summary": "Dune: Part 3 star Timothée Chalamet closed his latest SNL host appearance by calling on people in power to put guardrails on AI \"because we don't all want to f**king die.\"",
-    "date": "Sun, 20 Dec 2026 16:50:09 +0000",
-    "link": "https://www.ign.com/articles/we-dont-all-want-to-fking-die-timothee-chalamet-closes-snl-gig-calling-for-ai-guardrails",
+    "summary": "",
+    "date": "Sun, 20 Dec 2026 22:00:11 +0000",
+    "link": "https://www.ign.com/articles/best-deals-for-december-20-2026",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.2,
+      "score": 0.75,
       "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
+    "title": "Denis Villeneuve Says 'I Don't Judge Filmmakers Who Are Using AI,' Confirms None Was Used in Dune: Part 3",
+    "source": "IGN",
+    "summary": "Although director Denis Villeneuve didn't use AI to help make Dune: Part 3, he doesn't \"judge filmmakers who are using AI\" for their movies – just as long as it doesn't replace \"human creativity.\"",
+    "date": "Sun, 20 Dec 2026 21:34:35 +0000",
+    "link": "https://www.ign.com/articles/denis-villeneuve-says-i-dont-judge-filmmakers-who-are-using-ai-confirms-none-was-used-in-dune-part-3",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.03,
+      "badge": "info"
     },
     "tags": [
       "AI"
@@ -53,14 +54,14 @@
   },
   {
     "id": 4,
-    "title": "GTA 6 Has \"Given a Spark to the Whole Industry,\" Says BioShock and Judas Creator Ken Levine",
+    "title": "Kevin Feige Admits the MCU's Interconnectivity Is 'Our Gift and Our Curse' Amid 'Homework' Criticisms",
     "source": "IGN",
-    "summary": "Legendary game designer Ken Levine (BioShock, BioShock Infinite, System Shock 2) works for Take-Two Interactive, parent company of Rockstar Games. And so when I caught up with him following the debut of his new game Judas's new trailer at this year's Game Awards, one of the topics I wanted to ask ab...",
-    "date": "Sun, 20 Dec 2026 15:05:00 +0000",
-    "link": "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine",
+    "summary": "Marvel Cinematic Universe figurehead Kevin Feige has admitted that, after almost 20 years of movies, the interconnectivity of the MCU is both \"our gift and our curse.\"",
+    "date": "Sun, 20 Dec 2026 20:07:01 +0000",
+    "link": "https://www.ign.com/articles/kevin-feige-admits-the-mcus-interconnectivity-is-our-gift-and-our-curse-amid-homework-criticisms",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.03,
+      "score": 0.0,
       "badge": "info"
     },
     "tags": [
@@ -140,31 +141,14 @@
   },
   {
     "id": 9,
-    "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
+    "title": "5 Best Detective TV Shows to Binge This Winter",
     "source": "Polygon",
-    "summary": "If you're a fan of video games about video games and have a strong tolerance for horror, this cult classic is well worth checking out.",
-    "date": "Sun, 20 Dec 2026 19:00:17 GMT",
-    "link": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Xbox"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "Avengers: Doomsday Officially Has The Highest-Grossing Domestic Box Office Opening Weekend Of All Time",
-    "source": "Polygon",
-    "summary": "Avengers: Doomsday is estimated to have made $365 million during its first weekend in theaters",
-    "date": "Sun, 20 Dec 2026 17:03:51 GMT",
-    "link": "https://www.polygon.com/avengers-doomsday-opening-weekend-box-office/",
+    "summary": "Luther, Hannibal, and Mare of Easttown are among the best detective TV series you can binge this winter.",
+    "date": "Mon, 21 Dec 2026 03:01:17 GMT",
+    "link": "https://www.polygon.com/best-detective-shows-binge-winter/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.12,
+      "score": 1.0,
       "badge": "success"
     },
     "tags": [
@@ -174,16 +158,34 @@
     "read_time": "1 min read"
   },
   {
-    "id": 11,
-    "title": "We Used to Be a Proper Country With Glorious Arcades — Here’s Proof",
+    "id": 10,
+    "title": "'High School Musical' Meets 'Shaun of the Dead' in This Bloody Brilliant Christmas Horror Movie",
     "source": "Polygon",
-    "summary": "Atlas Arcadia co-founder David Bishop talks to Polygon about preserving the arcade culture of the '90s and '00s",
-    "date": "Sun, 20 Dec 2026 17:00:17 GMT",
-    "link": "https://www.polygon.com/atlas-arcadia-database-interview-1980s-arcades/",
+    "summary": "Anna and the Apocalypse turns a Christmas zombie outbreak into a high school musical. Watch the horror-comedy for free on Pluto TV.",
+    "date": "Mon, 21 Dec 2026 02:00:16 GMT",
+    "link": "https://www.polygon.com/anna-and-the-apocalyps-estreaming-free-pluto-tv-december-2026/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.0,
+      "score": 0.08,
       "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules",
+    "source": "Polygon",
+    "summary": "From Florence to Oxenfree, these eight short story games deliver a full emotional arc in a single evening, no 60-hour commitment required",
+    "date": "Sun, 20 Dec 2026 22:00:17 GMT",
+    "link": "https://www.polygon.com/short-story-games-real-life-schedules/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.26,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -193,15 +195,15 @@
   },
   {
     "id": 12,
-    "title": "Dan Da Dan Will Officially Receive The Feature Film Treatment In 2028",
+    "title": "63 Years Later, the Best 'Peanuts' Sally Line Is Still an Iconic Comic Strip Quote",
     "source": "Polygon",
-    "summary": "A third season of the anime will also air before the first-ever Dan Da Dan movie",
-    "date": "Sun, 20 Dec 2026 16:21:15 GMT",
-    "link": "https://www.polygon.com/dan-da-dan-movie-season-3/",
+    "summary": "In Peanuts, it's Sally Brown vs. school",
+    "date": "Sun, 20 Dec 2026 21:20:17 GMT",
+    "link": "https://www.polygon.com/peanuts-sally-brown-best-quotes-charlie-brown/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.44,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -211,32 +213,31 @@
   },
   {
     "id": 13,
-    "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+    "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
     "source": "PC Gamer",
-    "summary": "Grand Theft Articuno.",
-    "date": "Sun, 20 Dec 2026 20:41:10 +0000",
-    "link": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
+    "summary": "Alundra and Team Buddies both have Steam pages, but no official announcement.",
+    "date": "Mon, 21 Dec 2026 01:05:14 +0000",
+    "link": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.05,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.19,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Steam"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 14,
-    "title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+    "title": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
     "source": "PC Gamer",
-    "summary": "What could it mean?",
-    "date": "Sun, 20 Dec 2026 19:59:36 +0000",
-    "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+    "summary": "The Path's a little more crowded than it was before.",
+    "date": "Sun, 20 Dec 2026 22:13:44 +0000",
+    "link": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.11,
+      "score": 0.24,
       "badge": "success"
     },
     "tags": [
@@ -247,32 +248,33 @@
   },
   {
     "id": 15,
-    "title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
+    "title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
     "source": "PC Gamer",
-    "summary": "Ocean House Hotel, is that you?",
-    "date": "Sun, 20 Dec 2026 18:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+    "summary": "\"It's a great example of the saying, 'a rising tide lifts all boats.'\"",
+    "date": "Sun, 20 Dec 2026 21:27:12 +0000",
+    "link": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.29,
+      "badge": "success"
     },
     "tags": [
-      "RPG"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 16,
-    "title": "What's your top videogame track of 2026?",
+    "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
     "source": "PC Gamer",
-    "summary": "Looking back on the year.",
-    "date": "Sun, 20 Dec 2026 18:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
+    "summary": "Grand Theft Articuno.",
+    "date": "Sun, 20 Dec 2026 20:41:10 +0000",
+    "link": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.25,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.05,
+      "badge": "info"
     },
     "tags": [
       "Gaming",
