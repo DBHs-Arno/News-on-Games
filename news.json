@@ -1,72 +1,72 @@
 [
   {
     "id": 1,
-    "title": "Avengers: Doomsday Marketing Confirms Spoilery Fates of Various Marvel Heroes and Gives Hope for the Return of a Dead Character",
+    "title": "Avengers: Doomsday Is Getting All Kinds of Fan-Made Deleted Scenes Thanks to AI Slop Videos",
     "source": "IGN",
-    "summary": "Avengers: Doomsday completely changed the MCU forever, but there were a lot of characters left unaccounted for. Thankfully, Marvel has seemingly confirmed the fates of various characters via their respective social media accounts.",
-    "date": "Mon, 21 Dec 2026 22:12:50 +0000",
-    "link": "https://www.ign.com/articles/avengers-doomsday-marketing-confirms-spoilery-fates-of-various-marvel-heroes-and-gives-hope-for-the-return-of-a-dead-character",
+    "summary": "It seems clear that Avengers: Doomsday left a lot on the cutting room floor, so fans are creating all kinds of AI slop to put the pieces back together.",
+    "date": "Tue, 22 Dec 2026 01:47:37 +0000",
+    "link": "https://www.ign.com/articles/avengers-doomsday-is-getting-all-kinds-of-fan-made-deleted-scenes-thanks-to-ai-slop-videos",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.04,
+      "score": -0.06,
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "AI"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "Avengers: Doomsday Has Awakened Gambit x Shang-Chi Shippers, and Channing Tatum and Simu Liu Are Leaning Into It",
+    "title": "'I Don't Want to Be Harry Again' — Daniel Radcliffe Has No 'Desire' to Return in The Cursed Child Broadway Play",
     "source": "IGN",
-    "summary": "Avengers: Doomsday has spawned a new wave of Gambit and Shang-Chi shippers, and it appears that both Channing Tatum and Simu Liu are leaning into the bit.",
-    "date": "Mon, 21 Dec 2026 21:06:14 +0000",
-    "link": "https://www.ign.com/articles/avengers-doomsday-has-awakened-gambit-x-shang-chi-shippers-and-channing-tatum-and-simu-liu-are-leaning-into-it",
+    "summary": "Daniel Radcliffe is officially done playing The Boy Who Lived, saying he has no interest in returning as the character in ‘The Cursed Child’ on Broadway.",
+    "date": "Tue, 22 Dec 2026 01:43:20 +0000",
+    "link": "https://www.ign.com/articles/i-dont-want-to-be-harry-again-daniel-radcliffe-has-no-desire-to-return-in-the-cursed-child-broadway-play",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.14,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "PlayStation Deletes Nostalgic Christmas Tweet After Backlash Over Physical Games",
+    "title": "Disney Doesn’t Want the Public to Know Exactly How Much Avengers: Doomsday Cost to Make",
     "source": "IGN",
-    "summary": "As the holiday season steams ahead, it's inevitable that brands are going to try and stoke nostalgia on social media posts. That's what the German PlayStation account tried to do, and it backfired immediately.",
-    "date": "Mon, 21 Dec 2026 20:44:01 +0000",
-    "link": "https://www.ign.com/articles/playstation-deletes-nostalgic-christmas-tweet-after-backlash-over-physical-games",
+    "summary": "Avengers: Doomsday might be one of the highest-grossing movies of all time, but if you want to know how much it cost to make, you’re outta luck.",
+    "date": "Tue, 22 Dec 2026 01:06:39 +0000",
+    "link": "https://www.ign.com/articles/disney-doesnt-want-the-public-to-know-exactly-how-much-avengers-doomsday-cost-to-make",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.09,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.16,
+      "badge": "success"
     },
     "tags": [
-      "PlayStation"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "Avengers: Doomsday Social Media Trend Has People Yelling Out Fake Spoilers in Movie Theaters",
+    "title": "Avengers: Doomsday Is Being Picked Apart for Plot Holes by Marvel Fans",
     "source": "IGN",
-    "summary": "Avengers: Doomsday is the biggest movie in the world, and for some reason, it's attracted a new social media trend where people walk into movie theaters to yell fake spoilers.",
-    "date": "Mon, 21 Dec 2026 20:41:04 +0000",
-    "link": "https://www.ign.com/articles/avengers-doomsday-social-media-trend-has-people-yelling-out-fake-spoilers-in-movie-theaters",
+    "summary": "Avengers: Doomsday has been a pretty divisive movie, and it's partially because some Marvel fans believe it's littered with plot holes.",
+    "date": "Tue, 22 Dec 2026 00:31:29 +0000",
+    "link": "https://www.ign.com/articles/avengers-doomsday-is-being-picked-apart-for-plot-holes-by-marvel-fans",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.16,
-      "badge": "danger"
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -118,8 +118,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -136,13 +136,67 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
+    "title": "Arknights: Endfield’s major new update is the right amount of bonkers",
+    "source": "Polygon",
+    "summary": "The 2.0 update adds tribe management, randomized combat stages and a tower-defense mode to an already crowded world.",
+    "date": "Tue, 22 Dec 2026 04:00:18 GMT",
+    "link": "https://www.polygon.com/arknights-endfields-major-new-update-bonkers/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.16,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "18 Years Later, One Sci-Fi Mystery Episode Is Still TV's Most Unexpected Christmas Masterpiece",
+    "source": "Polygon",
+    "summary": "Lost's season 4 episode, 'The Constant,' may be a time-traveling thriller of a bottle episode, but it's full of holiday spirit.",
+    "date": "Tue, 22 Dec 2026 02:00:18 GMT",
+    "link": "https://www.polygon.com/lost-the-constant-christmas-episode/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.19,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "'Avengers: Doomsday’s 5 Most Heartbreaking Deaths, Ranked",
+    "source": "Polygon",
+    "summary": "Several charcters died in Avngers: Doomsday. These are the five best deaths in the film.",
+    "date": "Tue, 22 Dec 2026 01:00:18 GMT",
+    "link": "https://www.polygon.com/avengers-doomsday-who-dies-most-heartbreaking-deaths/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.5,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
     "title": "Avengers: Doomsday and Dune 3 Break Hollywood Record for Biggest Combined Death Toll",
     "source": "Polygon",
     "summary": "Avengers: Doomsday and Dune: Part Three brought in a combined $1.1 billion this weekend — and killed many billions along the way.",
@@ -154,61 +208,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "La Cascara Motel safe code location in GTA 6",
-    "source": "Polygon",
-    "summary": "GTA 6's La Cascara safe code is hidden away in a spot some distance away from the motel itself. Here's where to find the La Cascara safe code in GTA 6",
-    "date": "Mon, 21 Dec 2026 22:06:43 GMT",
-    "link": "https://www.polygon.com/gta-6-la-cascara-safe-code-standout-vehicle-weapon-location/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.33,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "What We Know about Every Witcher and Cyberpunk Game in Active Development",
-    "source": "Polygon",
-    "summary": "CD Projekt Red has multiple Witcher games in the works, as well as a Cyberpunk 2077 sequel. Here's everything we know about them.",
-    "date": "Mon, 21 Dec 2026 22:00:19 GMT",
-    "link": "https://www.polygon.com/witcher-cyberpunk-cd-projekt-red-games-all-updates-release-dates/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.13,
-      "badge": "danger"
-    },
-    "tags": [
-      "Cyberpunk"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "All Lombank Ocean Beach safe code locations in GTA 6",
-    "source": "Polygon",
-    "summary": "Here's where to find all the Lombank Ocean Beach safe codes in GTA 6 and where to find each branch's safe.",
-    "date": "Mon, 21 Dec 2026 21:14:53 GMT",
-    "link": "https://www.polygon.com/gta-6-lombank-ocean-beach-safe-code-location-all/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.5,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -225,8 +226,8 @@
       "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -243,8 +244,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -278,8 +279,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -313,8 +314,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
