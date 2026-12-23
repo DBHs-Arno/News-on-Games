@@ -1,11 +1,47 @@
 [
   {
     "id": 1,
-    "title": "The Internet Reacts to The Legend of Zelda Movie Trailer, and Everyone Has the Same Question About Link",
+    "title": "Clint Eastwood Dead at 96",
     "source": "IGN",
-    "summary": "The trailer for The Legend of Zelda movie has the internet talking, as you'd expect, and everyone is asking the same question: will Link speak?",
-    "date": "Tue, 22 Dec 2026 17:38:44 +0000",
-    "link": "https://www.ign.com/articles/the-internet-reacts-to-the-legend-of-zelda-movie-trailer-and-everyone-has-the-same-question-about-link",
+    "summary": "The actor, director, and producer leaves behind a long and legendary legacy.",
+    "date": "Wed, 23 Dec 2026 01:57:26 +0000",
+    "link": "https://www.ign.com/articles/clint-eastwood-dead-at-96",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.09,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
+    "title": "Obsession Star Inde Navarrette Names Outlast and the Wolf Among Us as Her Most-Wanted Video Game Movies — and Luckily, One of Them Is Already Being Made",
+    "source": "IGN",
+    "summary": "With so many video games getting the Hollywood treatment lately, Inde Navarrette was asked about the games she’d most like to help bring to the big screen — and she named Outlast and The Wolf Among Us as her top choices.",
+    "date": "Wed, 23 Dec 2026 01:06:53 +0000",
+    "link": "https://www.ign.com/articles/obsession-star-inde-navarrette-names-outlast-and-the-wolf-among-us-as-her-most-wanted-video-game-movies-and-luckily-one-of-them-is-already-being-made",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.16,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
+    "title": "Boxing Day: These Gigabyte A16 Gaming Laptops Are Up to $600 Off Now",
+    "source": "IGN",
+    "summary": "",
+    "date": "Wed, 23 Dec 2026 01:02:02 +0000",
+    "link": "https://www.ign.com/articles/boxing-day-gigabyte-a16-gaming-laptops-officeworks-au-deals",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.0,
@@ -18,52 +54,16 @@
     "read_time": "1 min read"
   },
   {
-    "id": 2,
-    "title": "The Legend of Zelda Movie Trailer: All the Characters, Enemies, and Locations From the Games We Spotted",
-    "source": "IGN",
-    "summary": "We finally have our first official The Legend of Zelda movie trailer, and with it a good look at the main characters in the film. Here are all the video game characters, enemies, and locations we spotted.",
-    "date": "Tue, 22 Dec 2026 16:55:32 +0000",
-    "link": "https://www.ign.com/articles/the-legend-of-zelda-movie-trailer-all-the-characters-enemies-and-locations-from-the-games-we-spotted",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.14,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "Today’s Top Deals: Pokémon TCG Charizard ex Collection, XTEINK X3 Pocket eReader, and Split Fiction",
-    "source": "IGN",
-    "summary": "Score discounts on Pokémon Polaroid Cameras, AirPods Pro 3, and more, too.",
-    "date": "Tue, 22 Dec 2026 16:15:00 +0000",
-    "link": "https://www.ign.com/articles/best-deals-for-december-22-2026",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.5,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 4,
-    "title": "Shigeru Miyamoto Pays Tribute to the Late Sam Neill After Confirming The Legend of Zelda King Rhoam Role",
+    "title": "The Legend of Zelda Movie Appears to Have Used the Same Locations as The Lord of the Rings Films, Based on Shots from the Trailer",
     "source": "IGN",
-    "summary": "Shigeru Miyamoto shares his \"gratitude\" to actor Sam Neill, who passed away after the Zelda movie wrapped filming.",
-    "date": "Tue, 22 Dec 2026 16:02:43 +0000",
-    "link": "https://www.ign.com/articles/sam-neill-legend-of-zelda-direct-tribute",
+    "summary": "The first trailer for The Legend of Zelda movie has inspired Lord of the Rings fans to analyse it frame by frame, pointing out shared filming locations between the two movies.",
+    "date": "Tue, 22 Dec 2026 23:56:43 +0000",
+    "link": "https://www.ign.com/articles/the-legend-of-zelda-movie-appears-to-have-used-the-same-locations-as-the-lord-of-the-rings-films-based-on-shots-from-the-trailer",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.3,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.12,
+      "badge": "success"
     },
     "tags": [
       "News",
@@ -142,11 +142,46 @@
   },
   {
     "id": 9,
-    "title": "Tom Cruise’s 2026 Box Office Bomb Officially Comes to Streaming This Week",
+    "title": "5 Most Pointless Marvel Character Deaths in ‘Avengers: Doomsday,’ Ranked From Bad to Worst",
     "source": "Polygon",
-    "summary": "Digger is officially coming to streaming before the end of 2026.",
-    "date": "Tue, 22 Dec 2026 18:18:20 GMT",
-    "link": "https://www.polygon.com/digger-tom-cruise-streaming-release-date-home-video/",
+    "summary": "Many marvel heroes die in Avngers Doomsday. While some deaths were glorious, these five were wasted",
+    "date": "Wed, 23 Dec 2026 01:00:18 GMT",
+    "link": "https://www.polygon.com/avengers-doomsday-who-dies-most-pointless-marvel-deaths/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.19,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later",
+    "source": "Polygon",
+    "summary": "Freshly announced at The Game Awards, these six promising new Steam games are coming from some of gaming's best indie developers.",
+    "date": "Tue, 22 Dec 2026 22:47:31 GMT",
+    "link": "https://www.polygon.com/wishlister-dec-22/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.04,
+      "badge": "info"
+    },
+    "tags": [
+      "Steam"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "Where to find the ghost cats and pet cemetary in GTA 6",
+    "source": "Polygon",
+    "summary": "GTA 6's ghost cats are part of its Pet Sematary Easter egg. Here's where to find the ghost cats in GTA 6 and what to do at the pet cemetery",
+    "date": "Tue, 22 Dec 2026 22:30:28 GMT",
+    "link": "https://www.polygon.com/gta-6-ghost-cat-pet-sematery-cemetary-easter-egg/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.0,
@@ -159,30 +194,12 @@
     "read_time": "1 min read"
   },
   {
-    "id": 10,
-    "title": "Avengers: Doomsday Officially Hits $1B at Box Office, Trailing Behind Another Avengers Movie",
+    "id": 12,
+    "title": "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever",
     "source": "Polygon",
-    "summary": "Avengers: Doomsday hit $1 billion at the box office, only six days into its run.",
-    "date": "Tue, 22 Dec 2026 18:02:52 GMT",
-    "link": "https://www.polygon.com/avengers-doosmday-1-billion-box-office/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.2,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "Jason Statham's The Beekeeper 2 Is Officially Expanding Its Universe Before Release",
-    "source": "Polygon",
-    "summary": "A Beekeeper ARG has launched and Polygon exclusively has the first cipher clue.",
-    "date": "Tue, 22 Dec 2026 17:01:19 GMT",
-    "link": "https://www.polygon.com/beekeeper-2-arg-cipher-1/",
+    "summary": "Marvel is bringin Avengers: Doomsday to gaming in massive push that invades Fortnite, Marvel Rivals, and more",
+    "date": "Tue, 22 Dec 2026 21:51:30 GMT",
+    "link": "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.25,
@@ -195,34 +212,16 @@
     "read_time": "1 min read"
   },
   {
-    "id": 12,
-    "title": "Is There an ‘Avengers: Doomsday’ Extended Cut? Here’s What We Actually Know",
-    "source": "Polygon",
-    "summary": "From confirmed deleted fight scenes to rumors of a longer cut, here's what we know about the Avengers: Doomsday extended cut.",
-    "date": "Tue, 22 Dec 2026 17:01:19 GMT",
-    "link": "https://www.polygon.com/avengers-doomsday-extended-cut-deleted-scenes/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.2,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 13,
-    "title": "You're all being too nice in Exodus' demo",
+    "title": "My favorite game this year is a timely reminder about the importance of human connection",
     "source": "PC Gamer",
-    "summary": "Where are my rotters at?",
-    "date": "Tue, 22 Dec 2026 18:15:51 +0000",
-    "link": "https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/",
+    "summary": "Art is an attempt to connect, and I'm thankful I answered Schrödinger's Call.",
+    "date": "Wed, 23 Dec 2026 03:49:40 +0000",
+    "link": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.6,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.03,
+      "badge": "info"
     },
     "tags": [
       "News",
@@ -232,32 +231,33 @@
   },
   {
     "id": 14,
-    "title": "After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks",
+    "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
     "source": "PC Gamer",
-    "summary": "It all seems to have worked out for the best.",
-    "date": "Tue, 22 Dec 2026 17:32:35 +0000",
-    "link": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/",
+    "summary": "The sort of casual FPS that's become far too rare.",
+    "date": "Wed, 23 Dec 2026 00:27:32 +0000",
+    "link": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.75,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.03,
+      "badge": "info"
     },
     "tags": [
-      "AI"
+      "Steam",
+      "FPS"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 15,
-    "title": "Nonlinearity is a big priority for the The Witcher 4's Kovir and Cintra arcs: 'Most of the things you won't have to do in [a] super special order'",
+    "title": "The 6 things we want most from GTA 6 Online",
     "source": "PC Gamer",
-    "summary": "\"Both arcs are adding to each other in a very important way.\"",
-    "date": "Tue, 22 Dec 2026 17:24:08 +0000",
-    "link": "https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/",
+    "summary": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
+    "date": "Wed, 23 Dec 2026 00:18:56 +0000",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.26,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
     },
     "tags": [
       "News",
@@ -267,14 +267,14 @@
   },
   {
     "id": 16,
-    "title": "Microsoft has dropped two new Bliss-inspired wallpapers to thank Windows 11 Insiders, but you can download them as themes, too",
+    "title": "Lost Ark players, it's time to get ready for the big handover in January",
     "source": "PC Gamer",
-    "summary": "A little end of year gift.",
-    "date": "Tue, 22 Dec 2026 16:07:00 +0000",
-    "link": "https://www.pcgamer.com/software/windows/microsoft-has-dropped-two-new-bliss-inspired-wallpapers-to-thank-windows-11-insiders-but-you-can-download-them-as-themes-too/",
+    "summary": "The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect.",
+    "date": "Tue, 22 Dec 2026 21:10:20 +0000",
+    "link": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.03,
+      "score": 0.07,
       "badge": "info"
     },
     "tags": [
