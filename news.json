@@ -1,14 +1,31 @@
 [
   {
     "id": 1,
-    "title": "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia",
+    "title": "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare For the Race to World First",
     "source": "IGN",
-    "summary": "GTA 6's Mike Forbs is the latest actor to receive hate messages over the actions of the fictional character he portrays.",
-    "date": "Wed, 23 Dec 2026 11:30:45 +0000",
-    "link": "https://www.ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs",
+    "summary": "Even though Blizzard has delayed World of Warcraft Midnight's final season, the best guilds in the world are actively preparing for the Race to World First. Ahead of the season start, Team Liquid's raid leader has described how the team is using AI to prepare for the next raid.",
+    "date": "Wed, 23 Dec 2026 20:56:22 +0000",
+    "link": "https://www.ign.com/articles/five-time-race-to-world-first-champion-details-how-hes-using-ai-for-wow-raiding",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.18,
+      "badge": "success"
+    },
+    "tags": [
+      "AI"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
+    "title": "No, You Probably Won’t Get to Play as Chris Redfield in Resident Evil Requiem’s Echoes of Spencer DLC",
+    "source": "IGN",
+    "summary": "Speaking with Karim Chaoui, senior brand marketing manager at Capcom, producer Masato Kumazawa explained why the team chose to introduce a new character in Canine as opposed to sticking with a tried-and-true fan-favorite like Chris or Leon.",
+    "date": "Wed, 23 Dec 2026 20:45:25 +0000",
+    "link": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
     "sentiment": {
       "label": "Critical / Mixed",
-      "score": -0.1,
+      "score": -0.43,
       "badge": "danger"
     },
     "tags": [
@@ -18,34 +35,16 @@
     "read_time": "1 min read"
   },
   {
-    "id": 2,
-    "title": "Sekiro: No Defeat Anime Producer Apologizes for Misleading Fans About Movie",
+    "id": 3,
+    "title": "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video",
     "source": "IGN",
-    "summary": "Anime movie Sekiro: No Defeat hit theaters in Japan back in September. However, its production committee issued an apology today for failing to communicate that the movie was just an edited down version of an upcoming 8-episode TV series set to air in January 2027.",
-    "date": "Wed, 23 Dec 2026 10:29:33 +0000",
-    "link": "https://www.ign.com/articles/sekiro-no-defeat-anime-producer-apologizes-for-misleading-fans-about-movie",
+    "summary": "Lucia actress Manni L. Perez has reprised her GTA 6 role in a newly released music video of Travis Scott's \"Burn This S**t Down.\"",
+    "date": "Wed, 23 Dec 2026 20:40:43 +0000",
+    "link": "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.08,
+      "score": 0.04,
       "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "Hollow Knight: Silksong Announces Steelslayer, a New Free DLC Built Around Assassin Sharpe",
-    "source": "IGN",
-    "summary": "Hollow Knight: Silksong is getting another free DLC in 2027. Steelslayer pits you against a trio of shadowy assassins.",
-    "date": "Wed, 23 Dec 2026 10:18:14 +0000",
-    "link": "https://www.ign.com/articles/hollow-knight-silksong-announces-steelslayer",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.15,
-      "badge": "success"
     },
     "tags": [
       "News",
@@ -55,15 +54,15 @@
   },
   {
     "id": 4,
-    "title": "Clint Eastwood Movies to Appreciate That Aren’t Unforgiven, Dirty Harry or The Man With No Name",
+    "title": "The Bose Smart Ultra Soundbar Just Hit a New All-Time Low on Amazon",
     "source": "IGN",
-    "summary": "While many of the tributes rolling in for the late Clint Eastwood are focusing on his most famous turns as the Man With No Name, Dirty Harry Callahan, and William Munny, we're going to shine a light on some of his other most notable works as both an actor and a director.",
-    "date": "Wed, 23 Dec 2026 06:32:54 +0000",
-    "link": "https://www.ign.com/articles/clint-eastwood-movies-to-appreciate-that-arent-unforgiven-dirty-harry-or-the-man-with-no-name",
+    "summary": "Upgrade your home theater setup with savings that beat Black Friday.",
+    "date": "Wed, 23 Dec 2026 20:05:00 +0000",
+    "link": "https://www.ign.com/articles/bose-smart-ultra-soundbar-amazon-deal-december-2026",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.13,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.05,
+      "badge": "info"
     },
     "tags": [
       "News",
@@ -73,14 +72,32 @@
   },
   {
     "id": 5,
-    "title": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
+    "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
     "source": "Eurogamer",
-    "summary": "The US Federal Trade Commission (FTC), alongside the American states of Utah and Pennsylvania, are suing the Roblox Corporation for putting children at risk of online sexual predation, as well as deceiving users of safety and control features, and violating the privacy of children. Read more...",
-    "date": "Wed, 23 Dec 2026 12:21:00 +0000",
-    "link": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
+    "summary": "To make amends for anyone who had to suffer through two long games worth of Chadley - the Final Fantasy 7 Remake trilogy's android intern, who absolutely sucks - Final Fantasy 7 Revelation is finally letting folks choose how often they're interrupted by its AI NPCs. Read more...",
+    "date": "Wed, 23 Dec 2026 20:58:00 +0000",
+    "link": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.08,
+      "badge": "info"
+    },
+    "tags": [
+      "AI",
+      "Remake"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
+    "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
+    "source": "Eurogamer",
+    "summary": "Team Cherry has announced a second expansion coming to Hollow Knight: Silksong next year, just weeks after dropping the awesome and unsurprisingly beefy Sea of Sorrow DLC. It's called Steelslayer, and it'll also be totally free for all players. Read more...",
+    "date": "Wed, 23 Dec 2026 18:53:00 +0000",
+    "link": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.38,
+      "score": 0.22,
       "badge": "success"
     },
     "tags": [
@@ -90,69 +107,49 @@
     "read_time": "1 min read"
   },
   {
-    "id": 6,
-    "title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
-    "source": "Eurogamer",
-    "summary": "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S, achieved the sales milestone in four months. Read more...",
-    "date": "Wed, 23 Dec 2026 11:36:40 +0000",
-    "link": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.08,
-      "badge": "info"
-    },
-    "tags": [
-      "Xbox",
-      "RPG"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 7,
-    "title": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
+    "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
     "source": "Eurogamer",
-    "summary": "Project G.G, the superhero game being developed by PlatinumGames, which was originally announced back in 2020 but has been missing in action ever since, has been placed into suspended development. While not cancelled outright, PlatinumGames has moved onto making other projects. Read more...",
-    "date": "Wed, 23 Dec 2026 09:57:10 +0000",
-    "link": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
+    "summary": "After waiting for what feels like a bajillion years for one KOTOR remake to release, developer Saber Interactive has said the chances of another KOTOR remake are high - talking, of course, about Obsidian's Star Wars: Knights of the Old Republic 2. Read more...",
+    "date": "Wed, 23 Dec 2026 18:09:30 +0000",
+    "link": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.01,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.23,
+      "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
-    "source": "Eurogamer",
-    "summary": "Prior to its official reveal at The Game Awards 2026, the Star Wars: Knights of the Old Republic Remake suffered a pretty major leak. The game's Microsoft Store page went up early, revealing the story details, the new real-time combat system, the first screenshots and - the big one - the full reveal...",
-    "date": "Wed, 23 Dec 2026 09:37:00 +0000",
-    "link": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.03,
-      "badge": "info"
-    },
-    "tags": [
-      "Xbox",
       "Remake"
     ],
     "read_time": "1 min read"
   },
   {
+    "id": 8,
+    "title": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
+    "source": "Eurogamer",
+    "summary": "Félix \"xQc\" Lengyel, the former Overwatch pro turned general streamer, is facing backlash after AI-cloning an indie game live on camera to his large audience. Read more...",
+    "date": "Wed, 23 Dec 2026 14:10:20 +0000",
+    "link": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.08,
+      "badge": "info"
+    },
+    "tags": [
+      "AI"
+    ],
+    "read_time": "1 min read"
+  },
+  {
     "id": 9,
-    "title": "Stanley Kubrick’s 159-Minute Erotic Christmas Thriller Is Officially Free to Stream",
+    "title": "5 Beloved Pop Culture Characters Who Wouldn’t Exist Without Clint Eastwood",
     "source": "Polygon",
-    "summary": "Stanley Kubrick’s Eyes Wide Shut turns Christmas into a marital nightmare for Tom Cruise and Nicole Kidman. Watch it for free on Pluto TV.",
-    "date": "Wed, 23 Dec 2026 13:00:18 GMT",
-    "link": "https://www.polygon.com/stanley-kubrick-eyes-wide-shut-christmas-movie/",
+    "summary": "From Boba Fett to Judge Dredd, these five iconic pop culture characters drew inspiration from Clint Eastwood.",
+    "date": "Wed, 23 Dec 2026 21:30:29 GMT",
+    "link": "https://www.polygon.com/clint-eastwood-inspired-pop-culture-characters/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.35,
+      "score": 0.6,
       "badge": "success"
     },
     "tags": [
@@ -163,65 +160,11 @@
   },
   {
     "id": 10,
-    "title": "Hollow Knight: Silksong Closes out the Year with a New Free DLC Reveal",
+    "title": "5 Huge Marvel Moments ‘Avengers: Doomsday’ Never Bothered to Show Us",
     "source": "Polygon",
-    "summary": "Team Cherry has announced a free expansion pack for Hollow Knight: Silksong with a mysterious teaser that has fans begging for more.",
-    "date": "Wed, 23 Dec 2026 12:11:40 GMT",
-    "link": "https://www.polygon.com/hollow-knight-silksong-steelslayer-announcement/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.18,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "10 Most Valuable Magic: The Gathering Cards of 2026",
-    "source": "Polygon",
-    "summary": "For just $30,000, you too could own one piece of cardboard!",
-    "date": "Wed, 23 Dec 2026 12:00:18 GMT",
-    "link": "https://www.polygon.com/magic-the-gathering-most-valuable-cards-2026/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.58,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "Marvel’s Wolverine Star Reveals How Ending Sets the Stage for Insomniac’s Rumored X-Men Game",
-    "source": "Polygon",
-    "summary": "Actor Liam Mcintyre explains why state-of-the-art mocap still hasn't cracked smooching",
-    "date": "Wed, 23 Dec 2026 12:00:18 GMT",
-    "link": "https://www.polygon.com/wolverine-kiss/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.4,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "Best cheap PC controller deals",
-    "source": "PC Gamer",
-    "summary": "Kick back and ditch the mouse and keyboard with these gamepad deals.",
-    "date": "Wed, 23 Dec 2026 11:23:38 +0000",
-    "link": "https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/",
+    "summary": "Avengers: Doomsday featured many offscreen developments that we should have seen in the movie. These are the top five",
+    "date": "Wed, 23 Dec 2026 21:01:17 GMT",
+    "link": "https://www.polygon.com/avengers-doomsday-offscreen-moments/",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.47,
@@ -234,15 +177,69 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
-    "title": "Gaming keyboard deals",
+    "id": 11,
+    "title": "GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie",
+    "source": "Polygon",
+    "summary": "Manni Perez assumes the role of GTA 6's Lucia for the ‘Burn This Shit Down’ MV",
+    "date": "Wed, 23 Dec 2026 20:47:27 GMT",
+    "link": "https://www.polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.18,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "The Lord of the Rings Officially Heads to Fortnite in New Year's Event",
+    "source": "Polygon",
+    "summary": "Leakers have dug into Fortnite game files and uncovered that the Lord of the Rings collab will begin with the New Year’s countdown.",
+    "date": "Wed, 23 Dec 2026 20:39:12 GMT",
+    "link": "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.04,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
     "source": "PC Gamer",
-    "summary": "We test a lot of gaming keyboards, so let's find you a good deal on one.",
-    "date": "Wed, 23 Dec 2026 11:22:47 +0000",
-    "link": "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/",
+    "summary": "The suspension is temporary, but going forward Brotato mods will have to be approved by the game's developers before they're made available to the public.",
+    "date": "Wed, 23 Dec 2026 19:48:39 +0000",
+    "link": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "AI",
+      "Steam"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
+    "source": "PC Gamer",
+    "summary": "Steelslayer, like Sea of Sorrow before it, will be free for all players.",
+    "date": "Wed, 23 Dec 2026 18:29:09 +0000",
+    "link": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.7,
+      "score": 0.18,
       "badge": "success"
     },
     "tags": [
@@ -253,33 +250,32 @@
   },
   {
     "id": 15,
-    "title": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
+    "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
     "source": "PC Gamer",
-    "summary": "Don't underestimate how much more immersive a good headset can make your games.",
-    "date": "Wed, 23 Dec 2026 11:00:59 +0000",
-    "link": "https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/",
+    "summary": "There's been a lot of talk about the potential of AI this year, but talk is cheap.",
+    "date": "Wed, 23 Dec 2026 17:42:30 +0000",
+    "link": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.8,
+      "score": 0.2,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "AI"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 16,
-    "title": "After Ace Combat 8, all I want is more time in the cockpit",
+    "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
     "source": "PC Gamer",
-    "summary": "It's better up there.",
-    "date": "Wed, 23 Dec 2026 11:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/",
+    "summary": "The first update since Project GG was announced nearly seven years ago may also be its last.",
+    "date": "Wed, 23 Dec 2026 17:23:59 +0000",
+    "link": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.5,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
       "News",
