@@ -1,32 +1,33 @@
 [
   {
     "id": 1,
-    "title": "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare For the Race to World First",
+    "title": "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
     "source": "IGN",
-    "summary": "Even though Blizzard has delayed World of Warcraft Midnight's final season, the best guilds in the world are actively preparing for the Race to World First. Ahead of the season start, Team Liquid's raid leader has described how the team is using AI to prepare for the next raid.",
-    "date": "Wed, 23 Dec 2026 20:56:22 +0000",
-    "link": "https://www.ign.com/articles/five-time-race-to-world-first-champion-details-how-hes-using-ai-for-wow-raiding",
+    "summary": "Fan-made modern recreation of LEGO Racers partners with original developers, using source material from the original development.",
+    "date": "Thu, 24 Dec 2026 01:35:01 +0000",
+    "link": "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.18,
+      "score": 0.27,
       "badge": "success"
     },
     "tags": [
-      "AI"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "No, You Probably Won’t Get to Play as Chris Redfield in Resident Evil Requiem’s Echoes of Spencer DLC",
+    "title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
     "source": "IGN",
-    "summary": "Speaking with Karim Chaoui, senior brand marketing manager at Capcom, producer Masato Kumazawa explained why the team chose to introduce a new character in Canine as opposed to sticking with a tried-and-true fan-favorite like Chris or Leon.",
-    "date": "Wed, 23 Dec 2026 20:45:25 +0000",
-    "link": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
+    "summary": "Call of Duty sales appear to be down and fans seem to be checked out. Are we witnessing the fall of a gaming empire?",
+    "date": "Wed, 23 Dec 2026 23:15:34 +0000",
+    "link": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.43,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.14,
+      "badge": "success"
     },
     "tags": [
       "News",
@@ -36,15 +37,15 @@
   },
   {
     "id": 3,
-    "title": "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video",
+    "title": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)",
     "source": "IGN",
-    "summary": "Lucia actress Manni L. Perez has reprised her GTA 6 role in a newly released music video of Travis Scott's \"Burn This S**t Down.\"",
-    "date": "Wed, 23 Dec 2026 20:40:43 +0000",
-    "link": "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
+    "summary": "How GTA 6 puts the auto in Grand Theft Auto better than any other game in the series.",
+    "date": "Wed, 23 Dec 2026 22:49:53 +0000",
+    "link": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.04,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.17,
+      "badge": "success"
     },
     "tags": [
       "News",
@@ -54,14 +55,14 @@
   },
   {
     "id": 4,
-    "title": "The Bose Smart Ultra Soundbar Just Hit a New All-Time Low on Amazon",
+    "title": "'I'm Trying to Get Into the Mind of Those Guys' — Jonathan Majors Reacts to Kang the Conqueror's Fate in Avengers: Doomsday",
     "source": "IGN",
-    "summary": "Upgrade your home theater setup with savings that beat Black Friday.",
-    "date": "Wed, 23 Dec 2026 20:05:00 +0000",
-    "link": "https://www.ign.com/articles/bose-smart-ultra-soundbar-amazon-deal-december-2026",
+    "summary": "Jonathan Majors says he’s keen on seeing Avengers: Doomsday and is supportive of the movie, despite his dramatic exit from the MCU as Kang the Conqueror.",
+    "date": "Wed, 23 Dec 2026 22:28:32 +0000",
+    "link": "https://www.ign.com/articles/im-trying-to-get-into-the-mind-of-those-guys-jonathan-majors-reacts-to-kang-the-conquerors-fate-in-avengers-doomsday",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.05,
+      "score": 0.03,
       "badge": "info"
     },
     "tags": [
@@ -83,8 +84,8 @@
       "badge": "info"
     },
     "tags": [
-      "AI",
-      "Remake"
+      "Remake",
+      "AI"
     ],
     "read_time": "1 min read"
   },
@@ -142,14 +143,14 @@
   },
   {
     "id": 9,
-    "title": "5 Beloved Pop Culture Characters Who Wouldn’t Exist Without Clint Eastwood",
+    "title": "Dwayne Johnson’s Jumanji Movies Are Better Than Robin Williams’ — and It’s Not Even Close",
     "source": "Polygon",
-    "summary": "From Boba Fett to Judge Dredd, these five iconic pop culture characters drew inspiration from Clint Eastwood.",
-    "date": "Wed, 23 Dec 2026 21:30:29 GMT",
-    "link": "https://www.polygon.com/clint-eastwood-inspired-pop-culture-characters/",
+    "summary": "The reboot of Jumanji starring Dwayne Johnson, Kevin Hart, Karen Gillan, and Jack Black are way better than the Robin Williams original",
+    "date": "Thu, 24 Dec 2026 03:30:17 GMT",
+    "link": "https://www.polygon.com/best-jumanji-movies-dwayne-johnson-the-rock-vs-robin-williams/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.6,
+      "score": 0.3,
       "badge": "success"
     },
     "tags": [
@@ -160,14 +161,14 @@
   },
   {
     "id": 10,
-    "title": "5 Huge Marvel Moments ‘Avengers: Doomsday’ Never Bothered to Show Us",
+    "title": "Sonic the Hedgehog Is Officially Being Cut from Streaming in December",
     "source": "Polygon",
-    "summary": "Avengers: Doomsday featured many offscreen developments that we should have seen in the movie. These are the top five",
-    "date": "Wed, 23 Dec 2026 21:01:17 GMT",
-    "link": "https://www.polygon.com/avengers-doomsday-offscreen-moments/",
+    "summary": "Sonic the Hedgehog is leaving Paramount Plus in December. Catch the original before Sonic the Hedgehog 4 arrives in theaters in March 2027.",
+    "date": "Thu, 24 Dec 2026 03:10:17 GMT",
+    "link": "https://www.polygon.com/sonic-the-hedgehog-streaming-paramount-plus-december-2026/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.47,
+      "score": 0.38,
       "badge": "success"
     },
     "tags": [
@@ -178,15 +179,15 @@
   },
   {
     "id": 11,
-    "title": "GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie",
+    "title": "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
     "source": "Polygon",
-    "summary": "Manni Perez assumes the role of GTA 6's Lucia for the ‘Burn This Shit Down’ MV",
-    "date": "Wed, 23 Dec 2026 20:47:27 GMT",
-    "link": "https://www.polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia/",
+    "summary": "Volvy's Adventure: Reslimed started as a Devolver Digital joke tweet that went head to head with Grand Theft Auto 6's historic release date.",
+    "date": "Thu, 24 Dec 2026 01:00:17 GMT",
+    "link": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.18,
-      "badge": "danger"
+      "label": "Neutral / Informative",
+      "score": 0.1,
+      "badge": "info"
     },
     "tags": [
       "News",
@@ -196,14 +197,14 @@
   },
   {
     "id": 12,
-    "title": "The Lord of the Rings Officially Heads to Fortnite in New Year's Event",
+    "title": "‘Avengers: Doomsday’ Ends With an Overlooked Mystery About Steve Rogers",
     "source": "Polygon",
-    "summary": "Leakers have dug into Fortnite game files and uncovered that the Lord of the Rings collab will begin with the New Year’s countdown.",
-    "date": "Wed, 23 Dec 2026 20:39:12 GMT",
-    "link": "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/",
+    "summary": "In Avengers: Doomsday, Steve Rogers loses the ability to wield Thor’s hammer, Mjolnir. Let's explore what's really happening.",
+    "date": "Thu, 24 Dec 2026 01:00:17 GMT",
+    "link": "https://www.polygon.com/avengers-doomsday-ending-steve-rogers-mjolnir-worthy/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.04,
+      "score": -0.05,
       "badge": "info"
     },
     "tags": [
@@ -214,6 +215,41 @@
   },
   {
     "id": 13,
+    "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
+    "source": "PC Gamer",
+    "summary": "This is my boomstick. No, trust me.",
+    "date": "Thu, 24 Dec 2026 01:58:48 +0000",
+    "link": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.1,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
+    "source": "PC Gamer",
+    "summary": "It had 87% positive user reviews, so it was probably one of the good ones.",
+    "date": "Wed, 23 Dec 2026 23:59:30 +0000",
+    "link": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.13,
+      "badge": "success"
+    },
+    "tags": [
+      "Steam"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
     "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
     "source": "PC Gamer",
     "summary": "The suspension is temporary, but going forward Brotato mods will have to be approved by the game's developers before they're made available to the public.",
@@ -225,13 +261,13 @@
       "badge": "info"
     },
     "tags": [
-      "AI",
-      "Steam"
+      "Steam",
+      "AI"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 14,
+    "id": 16,
     "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
     "source": "PC Gamer",
     "summary": "Steelslayer, like Sea of Sorrow before it, will be free for all players.",
@@ -241,41 +277,6 @@
       "label": "Positive / Hype",
       "score": 0.18,
       "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
-    "source": "PC Gamer",
-    "summary": "There's been a lot of talk about the potential of AI this year, but talk is cheap.",
-    "date": "Wed, 23 Dec 2026 17:42:30 +0000",
-    "link": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.2,
-      "badge": "success"
-    },
-    "tags": [
-      "AI"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
-    "source": "PC Gamer",
-    "summary": "The first update since Project GG was announced nearly seven years ago may also be its last.",
-    "date": "Wed, 23 Dec 2026 17:23:59 +0000",
-    "link": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
     },
     "tags": [
       "News",
