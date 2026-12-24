@@ -73,29 +73,154 @@
   },
   {
     "id": 5,
-    "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
+    "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
     "source": "Eurogamer",
-    "summary": "To make amends for anyone who had to suffer through two long games worth of Chadley - the Final Fantasy 7 Remake trilogy's android intern, who absolutely sucks - Final Fantasy 7 Revelation is finally letting folks choose how often they're interrupted by its AI NPCs. Read more...",
-    "date": "Wed, 23 Dec 2026 20:58:00 +0000",
-    "link": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+    "summary": "Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games. Read more...",
+    "date": "Thu, 24 Dec 2026 12:41:10 +0000",
+    "link": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.08,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.23,
+      "badge": "success"
     },
     "tags": [
-      "Remake",
-      "AI"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 6,
-    "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
+    "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
     "source": "Eurogamer",
-    "summary": "Team Cherry has announced a second expansion coming to Hollow Knight: Silksong next year, just weeks after dropping the awesome and unsurprisingly beefy Sea of Sorrow DLC. It's called Steelslayer, and it'll also be totally free for all players. Read more...",
-    "date": "Wed, 23 Dec 2026 18:53:00 +0000",
-    "link": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+    "summary": "As 2026 comes to a close, AI-powered malware attacks have taken  two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair. Read more...",
+    "date": "Thu, 24 Dec 2026 12:40:10 +0000",
+    "link": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.3,
+      "badge": "success"
+    },
+    "tags": [
+      "AI",
+      "Steam"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
+    "source": "Eurogamer",
+    "summary": "Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Online. Read more...",
+    "date": "Thu, 24 Dec 2026 10:00:50 +0000",
+    "link": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.18,
+      "badge": "success"
+    },
+    "tags": [
+      "RPG"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
+    "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
+    "source": "Eurogamer",
+    "summary": "Some Fortnite players have started receiving refunds as a result of a legal settlement between Epic Games and  the US Federal Trade Commission (FTC) over a dispute about Fortnite's \"dark patterns\". Read more...",
+    "date": "Thu, 24 Dec 2026 09:55:40 +0000",
+    "link": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.15,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 9,
+    "title": "Disney’s 23-Minute Mickey Mouse Christmas Special Is a Holiday Comedy Masterpiece",
+    "source": "Polygon",
+    "summary": "The 2016 holiday special Duck the Halls: A Mickey Mouse Christmas Special is a hilarious special to watch on Disney Plus",
+    "date": "Thu, 24 Dec 2026 13:00:19 GMT",
+    "link": "https://www.polygon.com/duck-the-halls-mickey-mouse-christmas-special/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.39,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "Where to Watch the Charlie Brown Christmas Special on Streaming",
+    "source": "Polygon",
+    "summary": "A Charlie Brown Christmas and the new 12 Days of Snoopy specials are officially streaming on Apple TV.",
+    "date": "Thu, 24 Dec 2026 12:30:18 GMT",
+    "link": "https://www.polygon.com/charlie-brown-christmas-special-streaming-where-to-watch/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.25,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "The Best Puzzle Games of 2026 Completely Broke Our Brains",
+    "source": "Polygon",
+    "summary": "Despite not getting much recognition at The Game Awards, 2026's fantastic slate of puzzle games is worthy of praise.",
+    "date": "Thu, 24 Dec 2026 12:00:18 GMT",
+    "link": "https://www.polygon.com/best-puzzle-games-of-2026/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.27,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "5 Perfect ‘Peanuts’ Comics That Capture the Excitement of Christmas Eve",
+    "source": "Polygon",
+    "summary": "Christmas is a big deal for Charles Schulz’s Peanuts charcters, and that’s also true for Chistmas Eve. Here are 5 comics that capture that excitment.",
+    "date": "Thu, 24 Dec 2026 11:01:19 GMT",
+    "link": "https://www.polygon.com/best-peanuts-christmas-eve-comics/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.45,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "Valve is terrorising its own MOBA with game-breaking items",
+    "source": "PC Gamer",
+    "summary": "The naughty elves have run amok in Deadlock.",
+    "date": "Thu, 24 Dec 2026 10:39:11 +0000",
+    "link": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.22,
@@ -108,113 +233,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 7,
-    "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
-    "source": "Eurogamer",
-    "summary": "After waiting for what feels like a bajillion years for one KOTOR remake to release, developer Saber Interactive has said the chances of another KOTOR remake are high - talking, of course, about Obsidian's Star Wars: Knights of the Old Republic 2. Read more...",
-    "date": "Wed, 23 Dec 2026 18:09:30 +0000",
-    "link": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.23,
-      "badge": "success"
-    },
-    "tags": [
-      "Remake"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
-    "source": "Eurogamer",
-    "summary": "Félix \"xQc\" Lengyel, the former Overwatch pro turned general streamer, is facing backlash after AI-cloning an indie game live on camera to his large audience. Read more...",
-    "date": "Wed, 23 Dec 2026 14:10:20 +0000",
-    "link": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.08,
-      "badge": "info"
-    },
-    "tags": [
-      "AI"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 9,
-    "title": "Dwayne Johnson’s Jumanji Movies Are Better Than Robin Williams’ — and It’s Not Even Close",
-    "source": "Polygon",
-    "summary": "The reboot of Jumanji starring Dwayne Johnson, Kevin Hart, Karen Gillan, and Jack Black are way better than the Robin Williams original",
-    "date": "Thu, 24 Dec 2026 03:30:17 GMT",
-    "link": "https://www.polygon.com/best-jumanji-movies-dwayne-johnson-the-rock-vs-robin-williams/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.3,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "Sonic the Hedgehog Is Officially Being Cut from Streaming in December",
-    "source": "Polygon",
-    "summary": "Sonic the Hedgehog is leaving Paramount Plus in December. Catch the original before Sonic the Hedgehog 4 arrives in theaters in March 2027.",
-    "date": "Thu, 24 Dec 2026 03:10:17 GMT",
-    "link": "https://www.polygon.com/sonic-the-hedgehog-streaming-paramount-plus-december-2026/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.38,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
-    "source": "Polygon",
-    "summary": "Volvy's Adventure: Reslimed started as a Devolver Digital joke tweet that went head to head with Grand Theft Auto 6's historic release date.",
-    "date": "Thu, 24 Dec 2026 01:00:17 GMT",
-    "link": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.1,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "‘Avengers: Doomsday’ Ends With an Overlooked Mystery About Steve Rogers",
-    "source": "Polygon",
-    "summary": "In Avengers: Doomsday, Steve Rogers loses the ability to wield Thor’s hammer, Mjolnir. Let's explore what's really happening.",
-    "date": "Thu, 24 Dec 2026 01:00:17 GMT",
-    "link": "https://www.polygon.com/avengers-doomsday-ending-steve-rogers-mjolnir-worthy/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.05,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
+    "id": 14,
     "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
     "source": "PC Gamer",
     "summary": "This is my boomstick. No, trust me.",
@@ -232,7 +251,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
+    "id": 15,
     "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
     "source": "PC Gamer",
     "summary": "It had 87% positive user reviews, so it was probably one of the good ones.",
@@ -249,7 +268,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 15,
+    "id": 16,
     "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
     "source": "PC Gamer",
     "summary": "The suspension is temporary, but going forward Brotato mods will have to be approved by the game's developers before they're made available to the public.",
@@ -261,26 +280,8 @@
       "badge": "info"
     },
     "tags": [
-      "Steam",
-      "AI"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
-    "source": "PC Gamer",
-    "summary": "Steelslayer, like Sea of Sorrow before it, will be free for all players.",
-    "date": "Wed, 23 Dec 2026 18:29:09 +0000",
-    "link": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.18,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
+      "AI",
+      "Steam"
     ],
     "read_time": "1 min read"
   },
