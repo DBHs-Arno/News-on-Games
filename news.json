@@ -1,6 +1,24 @@
 [
   {
     "id": 1,
+    "title": "Harry Potter and the Philosopher’s Stone Episodes 1 & 2 Recap and Review",
+    "source": "IGN",
+    "summary": "HBO's Harry Potter and the Philosopher's Stone pairs book-faithful reverence with bold new scenes. Here's our review of the first two episodes, now on HBO Max.",
+    "date": "Fri, 25 Dec 2026 09:01:00 +0000",
+    "link": "https://www.ign.com/articles/harry-potter-hbo-series-recap-review-episodes-1-2",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.24,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
     "title": "The Russo Brothers Fuel Speculation After Avengers: Doomsday Leaves Much-Loved Characters' Fates a Mystery",
     "source": "IGN",
     "summary": "Directors the Russo Brothers have fueled speculation online after Avengers: Doomsday left the fate of a few much-loved MCU characters up in the air.",
@@ -18,7 +36,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "Avengers: Doomsday Directors Have an Off-Screen Explanation for Doctor Doom's Failed Experiment",
     "source": "IGN",
     "summary": "Avengers: Doomsday directors Joe and Anthony Russo said they have an off-screen explanation for what Doctor Doom's failed experiment was, but fans wish they had just included it in the movie.",
@@ -36,7 +54,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "Sugar, Dark Matter, Citadel, and More TV Shows Are Dead as Some of the Biggest Streamers Quietly Cancel Multiple Projects",
     "source": "IGN",
     "summary": "Sugar, Dark Matter, Man on Fire, Citadel, and more TV shows are reportedly dead after some of the biggest streaming services quietly canceled an extensive list of series today.",
@@ -50,23 +68,6 @@
     "tags": [
       "Gaming",
       "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "Save 20% on Select eGift Cards for the Perfect Last-Minute Gift",
-    "source": "IGN",
-    "summary": "Wrap up your holiday shopping with gift card deals from DoorDash, Starbucks, Fandango, Nintendo, and more.",
-    "date": "Thu, 24 Dec 2026 18:40:00 +0000",
-    "link": "https://www.ign.com/articles/egift-card-deals-december-2026",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.75,
-      "badge": "success"
-    },
-    "tags": [
-      "Nintendo"
     ],
     "read_time": "1 min read"
   },
@@ -101,8 +102,8 @@
       "badge": "success"
     },
     "tags": [
-      "Steam",
-      "AI"
+      "AI",
+      "Steam"
     ],
     "read_time": "1 min read"
   },
@@ -143,29 +144,11 @@
   },
   {
     "id": 9,
-    "title": "Al Pacino’s 10/10 ’80s Gangster Thriller Is Leaving Streaming",
+    "title": "Star Trek: Picard Showrunner Officially Admits Star Trek: Legacy May Have Missed Its Window",
     "source": "Polygon",
-    "summary": "One of the greatest gangster movies ever made, Scarface, leaves Netflix at the end of the month.",
-    "date": "Fri, 25 Dec 2026 02:15:17 GMT",
-    "link": "https://www.polygon.com/scarface-streaming-leaving-netflix-december-2026/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 1.0,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
-    "source": "Polygon",
-    "summary": "Set to launch in January, Prison of Husks looks to shake up the Soulslike genre by taking it back to the PS2 era.",
-    "date": "Fri, 25 Dec 2026 02:00:17 GMT",
-    "link": "https://www.polygon.com/prison-of-husks-fyi/",
+    "summary": "Star Trek: Picard showrunner Terry Matalas says the undeveloped Legacy series may never happen following the death of Patrick Stewart",
+    "date": "Fri, 25 Dec 2026 12:30:17 GMT",
+    "link": "https://www.polygon.com/star-trek-picard-terry-matalas-interview-patrcick-stewart-legacy-hbo/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.0,
@@ -178,16 +161,34 @@
     "read_time": "1 min read"
   },
   {
-    "id": 11,
-    "title": "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame",
+    "id": 10,
+    "title": "13 Best Video Game Remakes and Remasters of 2026",
     "source": "Polygon",
-    "summary": "It’s time to leave Hogwarts behind",
-    "date": "Fri, 25 Dec 2026 01:00:17 GMT",
-    "link": "https://www.polygon.com/best-fantasy-books-like-harry-potter-magical-schools/",
+    "summary": "2026 was filled with great remakes and remasters. Here are the best, from The Legend of Zelda Ocarina of Time to Assassin's Creed Black Flag Resynced.",
+    "date": "Fri, 25 Dec 2026 12:00:17 GMT",
+    "link": "https://www.polygon.com/best-video-game-remakes-remasters-2026/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.05,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.44,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards",
+    "source": "Polygon",
+    "summary": "Leaving the theater ready to brew a deck? Here are 10 Avengers: Doomsday characters with spot-on Magic cards.",
+    "date": "Fri, 25 Dec 2026 11:00:17 GMT",
+    "link": "https://www.polygon.com/mtg-avengers-doomsday-best-magic-the-gathering-cards/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.55,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -197,15 +198,15 @@
   },
   {
     "id": 12,
-    "title": "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
+    "title": "3 Elite Shows To Watch on Netflix This Weekend",
     "source": "Polygon",
-    "summary": "Leon Kennedy's past heroics posed a challenge for Capcom's team as it went to work on Resident Evil: Requiem.",
-    "date": "Fri, 25 Dec 2026 00:30:17 GMT",
-    "link": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
+    "summary": "These exceptional shows can help you wind down once the festivities are over.",
+    "date": "Fri, 25 Dec 2026 10:57:17 GMT",
+    "link": "https://www.polygon.com/best-shows-on-netflix-right-now/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.75,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.26,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -215,6 +216,24 @@
   },
   {
     "id": 13,
+    "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
+    "source": "PC Gamer",
+    "summary": "For the second year running, Razer's bagged the best gaming laptop crown.",
+    "date": "Fri, 25 Dec 2026 12:00:00 +0000",
+    "link": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.67,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
     "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
     "source": "PC Gamer",
     "summary": "What could possibly go wrong?",
@@ -232,7 +251,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
+    "id": 15,
     "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
     "source": "PC Gamer",
     "summary": "That sounds like a challenge.",
@@ -250,7 +269,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 15,
+    "id": 16,
     "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
     "source": "PC Gamer",
     "summary": "The ambitious remake of the classic RPG might now actually come out within our lifetimes.",
@@ -264,24 +283,6 @@
     "tags": [
       "Remake",
       "RPG"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "Fortnite players get another $48 million in refunds from the US government",
-    "source": "PC Gamer",
-    "summary": "The payout is the latest round of refunds to emerge from Epic's settlement with the FTC over COPPA violations and \"dark patterns.\"",
-    "date": "Thu, 24 Dec 2026 19:33:04 +0000",
-    "link": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.06,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
     ],
     "read_time": "1 min read"
   },
