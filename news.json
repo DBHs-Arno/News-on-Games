@@ -1,6 +1,42 @@
 [
   {
     "id": 1,
+    "title": "HBO's Harry Potter Star Daniel Rigby Begged To Fall Down the Stairs as Vernon",
+    "source": "IGN",
+    "summary": "Daniel Rigby, who plays Vernon Dursley in HBO's Harry Potter series, told IGN he begged to do his own stair fall. The show premieres December 25.",
+    "date": "Fri, 25 Dec 2026 15:00:00 +0000",
+    "link": "https://www.ign.com/articles/hbos-harry-potter-star-daniel-rigby-begged-to-fall-down-the-stairs-as-vernon",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.22,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
+    "title": "Harry Potter HBO Premiere Adds a Non-Canon Scene, Director Explains Why",
+    "source": "IGN",
+    "summary": "Harry Potter HBO director Mark Mylod explains why the premiere shows Harry searching phone books for the Potters, and what it says about the series.",
+    "date": "Fri, 25 Dec 2026 14:00:00 +0000",
+    "link": "https://www.ign.com/articles/harry-potter-hbo-premiere-adds-a-non-canon-scene-director-explains-why",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
     "title": "Harry Potter and the Philosopher’s Stone Episodes 1 & 2 Recap and Review",
     "source": "IGN",
     "summary": "HBO's Harry Potter and the Philosopher's Stone pairs book-faithful reverence with bold new scenes. Here's our review of the first two episodes, now on HBO Max.",
@@ -12,13 +48,13 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 2,
+    "id": 4,
     "title": "The Russo Brothers Fuel Speculation After Avengers: Doomsday Leaves Much-Loved Characters' Fates a Mystery",
     "source": "IGN",
     "summary": "Directors the Russo Brothers have fueled speculation online after Avengers: Doomsday left the fate of a few much-loved MCU characters up in the air.",
@@ -30,44 +66,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "Avengers: Doomsday Directors Have an Off-Screen Explanation for Doctor Doom's Failed Experiment",
-    "source": "IGN",
-    "summary": "Avengers: Doomsday directors Joe and Anthony Russo said they have an off-screen explanation for what Doctor Doom's failed experiment was, but fans wish they had just included it in the movie.",
-    "date": "Thu, 24 Dec 2026 21:56:58 +0000",
-    "link": "https://www.ign.com/articles/avengers-doomsday-directors-have-an-off-screen-explanation-for-doctor-dooms-failed-experiment",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.5,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "Sugar, Dark Matter, Citadel, and More TV Shows Are Dead as Some of the Biggest Streamers Quietly Cancel Multiple Projects",
-    "source": "IGN",
-    "summary": "Sugar, Dark Matter, Man on Fire, Citadel, and more TV shows are reportedly dead after some of the biggest streaming services quietly canceled an extensive list of series today.",
-    "date": "Thu, 24 Dec 2026 20:47:39 +0000",
-    "link": "https://www.ign.com/articles/sugar-dark-matter-citadel-and-more-tv-shows-are-dead-as-some-of-the-biggest-streamers-quietly-cancel-multiple-projects",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.03,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -84,8 +84,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -102,8 +102,8 @@
       "badge": "success"
     },
     "tags": [
-      "AI",
-      "Steam"
+      "Steam",
+      "AI"
     ],
     "read_time": "1 min read"
   },
@@ -137,152 +137,153 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
-    "title": "Star Trek: Picard Showrunner Officially Admits Star Trek: Legacy May Have Missed Its Window",
+    "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 25 – 27)",
     "source": "Polygon",
-    "summary": "Star Trek: Picard showrunner Terry Matalas says the undeveloped Legacy series may never happen following the death of Patrick Stewart",
-    "date": "Fri, 25 Dec 2026 12:30:17 GMT",
-    "link": "https://www.polygon.com/star-trek-picard-terry-matalas-interview-patrcick-stewart-legacy-hbo/",
+    "summary": "In this week's streaming column, we have the new Nicolas Winding Refn, Quentin Tarantino's new story, and more.",
+    "date": "Fri, 25 Dec 2026 22:00:17 GMT",
+    "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-25-27/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.23,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 10,
-    "title": "13 Best Video Game Remakes and Remasters of 2026",
+    "title": "Christopher Nolan's 2014 Modern Sci-Fi Classic Is Getting an Unexpected New Release",
     "source": "Polygon",
-    "summary": "2026 was filled with great remakes and remasters. Here are the best, from The Legend of Zelda Ocarina of Time to Assassin's Creed Black Flag Resynced.",
-    "date": "Fri, 25 Dec 2026 12:00:17 GMT",
-    "link": "https://www.polygon.com/best-video-game-remakes-remasters-2026/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.44,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards",
-    "source": "Polygon",
-    "summary": "Leaving the theater ready to brew a deck? Here are 10 Avengers: Doomsday characters with spot-on Magic cards.",
-    "date": "Fri, 25 Dec 2026 11:00:17 GMT",
-    "link": "https://www.polygon.com/mtg-avengers-doomsday-best-magic-the-gathering-cards/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.55,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "3 Elite Shows To Watch on Netflix This Weekend",
-    "source": "Polygon",
-    "summary": "These exceptional shows can help you wind down once the festivities are over.",
-    "date": "Fri, 25 Dec 2026 10:57:17 GMT",
-    "link": "https://www.polygon.com/best-shows-on-netflix-right-now/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.26,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
-    "source": "PC Gamer",
-    "summary": "For the second year running, Razer's bagged the best gaming laptop crown.",
-    "date": "Fri, 25 Dec 2026 12:00:00 +0000",
-    "link": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.67,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
-    "source": "PC Gamer",
-    "summary": "What could possibly go wrong?",
-    "date": "Thu, 24 Dec 2026 22:17:16 +0000",
-    "link": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.5,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
-    "source": "PC Gamer",
-    "summary": "That sounds like a challenge.",
-    "date": "Thu, 24 Dec 2026 22:02:10 +0000",
-    "link": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.02,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
-    "source": "PC Gamer",
-    "summary": "The ambitious remake of the classic RPG might now actually come out within our lifetimes.",
-    "date": "Thu, 24 Dec 2026 21:55:31 +0000",
-    "link": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+    "summary": "Interstellar, Christopher Nolan's sci-fi space epic, is getting an official Lego set, thanks to the fan-fueled Lego Ideas program.",
+    "date": "Fri, 25 Dec 2026 21:30:17 GMT",
+    "link": "https://www.polygon.com/christopher-nolan-interstellar-lego-set-ideas-build/",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.15,
       "badge": "success"
     },
     "tags": [
-      "Remake",
-      "RPG"
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "8 New TV Shows to Watch this Weekend on Netflix, HBO and AMC (December 25 – 27)",
+    "source": "Polygon",
+    "summary": "In this week's TV column, there's the release of one of the most discussed TV shows of the year, the ending of a Netflix hit, and more.",
+    "date": "Fri, 25 Dec 2026 21:00:17 GMT",
+    "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-25-27/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.38,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "Disney Plus just gave Marvel fans the best Christmas present: a break",
+    "source": "Polygon",
+    "summary": "There's only so many heroes one can handle",
+    "date": "Fri, 25 Dec 2026 20:00:17 GMT",
+    "link": "https://www.polygon.com/disney-plus-marvel-television-break-avengers-secret-wars/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.38,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "Boxing Day PC gaming deals 2026",
+    "source": "PC Gamer",
+    "summary": "The Boxing Day sales are the next event on the merry-go-round of endless capitalism.",
+    "date": "Fri, 25 Dec 2026 20:00:00 +0000",
+    "link": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.06,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "Genuine question: does anyone really care about DLSS 5 now?",
+    "source": "PC Gamer",
+    "summary": "From an AI pariah to a graphics feature most will never think about again.",
+    "date": "Fri, 25 Dec 2026 18:00:00 +0000",
+    "link": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.37,
+      "badge": "success"
+    },
+    "tags": [
+      "AI",
+      "Graphics",
+      "DLSS"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
+    "source": "PC Gamer",
+    "summary": "I was totally captivated by this game's warmth and charm this year.",
+    "date": "Fri, 25 Dec 2026 18:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.1,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 16,
+    "title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
+    "source": "PC Gamer",
+    "summary": "Big Walk would not have hit the same if it went all-in on replay value.",
+    "date": "Fri, 25 Dec 2026 17:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -299,8 +300,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -351,8 +352,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   }
