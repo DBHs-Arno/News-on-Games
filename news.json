@@ -1,6 +1,42 @@
 [
   {
     "id": 1,
+    "title": "The Russo Brothers Fuel Speculation After Avengers: Doomsday Leaves Much-Loved Characters' Fates a Mystery",
+    "source": "IGN",
+    "summary": "Directors the Russo Brothers have fueled speculation online after Avengers: Doomsday left the fate of a few much-loved MCU characters up in the air.",
+    "date": "Thu, 24 Dec 2026 23:06:36 +0000",
+    "link": "https://www.ign.com/articles/the-russo-brothers-fuel-speculation-after-avengers-doomsday-leaves-much-loved-characters-fates-a-mystery",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.1,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
+    "title": "Avengers: Doomsday Directors Have an Off-Screen Explanation for Doctor Doom's Failed Experiment",
+    "source": "IGN",
+    "summary": "Avengers: Doomsday directors Joe and Anthony Russo said they have an off-screen explanation for what Doctor Doom's failed experiment was, but fans wish they had just included it in the movie.",
+    "date": "Thu, 24 Dec 2026 21:56:58 +0000",
+    "link": "https://www.ign.com/articles/avengers-doomsday-directors-have-an-off-screen-explanation-for-doctor-dooms-failed-experiment",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.5,
+      "badge": "danger"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
     "title": "Sugar, Dark Matter, Citadel, and More TV Shows Are Dead as Some of the Biggest Streamers Quietly Cancel Multiple Projects",
     "source": "IGN",
     "summary": "Sugar, Dark Matter, Man on Fire, Citadel, and more TV shows are reportedly dead after some of the biggest streaming services quietly canceled an extensive list of series today.",
@@ -18,7 +54,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 2,
+    "id": 4,
     "title": "Save 20% on Select eGift Cards for the Perfect Last-Minute Gift",
     "source": "IGN",
     "summary": "Wrap up your holiday shopping with gift card deals from DoorDash, Starbucks, Fandango, Nintendo, and more.",
@@ -31,42 +67,6 @@
     },
     "tags": [
       "Nintendo"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "Fable Makes Divorce So Expensive That You Probably Won't Be Able To Marry Every NPC You Come Across",
-    "source": "IGN",
-    "summary": "You can still marry whoever you want in Fable, but if they divorce you, they're taking half your money.",
-    "date": "Thu, 24 Dec 2026 18:26:12 +0000",
-    "link": "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.06,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
-    "source": "IGN",
-    "summary": "Catch up on the complete first season of Avatar: Seven Havens.",
-    "date": "Thu, 24 Dec 2026 18:15:00 +0000",
-    "link": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.09,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
     ],
     "read_time": "1 min read"
   },
@@ -101,8 +101,8 @@
       "badge": "success"
     },
     "tags": [
-      "AI",
-      "Steam"
+      "Steam",
+      "AI"
     ],
     "read_time": "1 min read"
   },
@@ -143,11 +143,29 @@
   },
   {
     "id": 9,
-    "title": "How to get the cursed knife from the ghost ship Easter egg in GTA 6",
+    "title": "Al Pacino’s 10/10 ’80s Gangster Thriller Is Leaving Streaming",
     "source": "Polygon",
-    "summary": "The ghost ship Easter egg in GTA 6 takes you on a short trip into the sea, and you'll earn the cursed knife as a reward.",
-    "date": "Thu, 24 Dec 2026 21:43:46 GMT",
-    "link": "https://www.polygon.com/gta-6-ghost-ship-cursed-knife-location-easter-egg/",
+    "summary": "One of the greatest gangster movies ever made, Scarface, leaves Netflix at the end of the month.",
+    "date": "Fri, 25 Dec 2026 02:15:17 GMT",
+    "link": "https://www.polygon.com/scarface-streaming-leaving-netflix-december-2026/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 1.0,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
+    "source": "Polygon",
+    "summary": "Set to launch in January, Prison of Husks looks to shake up the Soulslike genre by taking it back to the PS2 era.",
+    "date": "Fri, 25 Dec 2026 02:00:17 GMT",
+    "link": "https://www.polygon.com/prison-of-husks-fyi/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.0,
@@ -160,33 +178,15 @@
     "read_time": "1 min read"
   },
   {
-    "id": 10,
-    "title": "10 Must-Play Co-Op Games for People With Real-Life Schedules",
-    "source": "Polygon",
-    "summary": "Short on time but ready to game? These 10 co-op games range from one-level sessions to month-long campaigns, from Overcooked! to Gears of War: E-Day.",
-    "date": "Thu, 24 Dec 2026 20:45:17 GMT",
-    "link": "https://www.polygon.com/low-commitment-co-op-games/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.1,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 11,
-    "title": "Final Fantasy Resonance's Producer Snuck a Beloved Recurring Character Into the Game Late in Development",
+    "title": "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame",
     "source": "Polygon",
-    "summary": "In retrospect, one character seems like a natural fit for Final Fantasy Resonance, but he only made the cut late in the process.",
-    "date": "Thu, 24 Dec 2026 20:00:17 GMT",
-    "link": "https://www.polygon.com/final-fantasy-resonance-recurring-character-gilgamesh/",
+    "summary": "It’s time to leave Hogwarts behind",
+    "date": "Fri, 25 Dec 2026 01:00:17 GMT",
+    "link": "https://www.polygon.com/best-fantasy-books-like-harry-potter-magical-schools/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.02,
+      "score": 0.05,
       "badge": "info"
     },
     "tags": [
@@ -197,15 +197,15 @@
   },
   {
     "id": 12,
-    "title": "What time are the Infinite Hours in Fortnite Infinite Season 1?",
+    "title": "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
     "source": "Polygon",
-    "summary": "Infinite Hours grant you higher odds at finding certain sprites in Fortnite Infinite Season 1. Here's what time they start in your time zone.",
-    "date": "Thu, 24 Dec 2026 19:25:13 GMT",
-    "link": "https://www.polygon.com/fortnite-infinite-season-1-hours-start-time/",
+    "summary": "Leon Kennedy's past heroics posed a challenge for Capcom's team as it went to work on Resident Evil: Requiem.",
+    "date": "Fri, 25 Dec 2026 00:30:17 GMT",
+    "link": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.23,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.75,
+      "badge": "danger"
     },
     "tags": [
       "Gaming",
