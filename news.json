@@ -1,6 +1,41 @@
 [
   {
     "id": 1,
+    "title": "What to Expect From Nintendo in 2027",
+    "source": "IGN",
+    "summary": "From Metroid Ravenous and an open-world Kirby game, to The Duskbloods and the possibility of a new Mario Party, 2027 is going to be another big year for Nintendo.",
+    "date": "Sat, 26 Dec 2026 17:00:00 +0000",
+    "link": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.09,
+      "badge": "info"
+    },
+    "tags": [
+      "Nintendo"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
+    "title": "The New Jason Movie Can’t Use Crystal Lake, But Can It Still Deliver the Friday the 13th Goods?",
+    "source": "IGN",
+    "summary": "The new Jason movie can’t use Crystal Lake, but can it still deliver the Friday the 13th goods in 2027?",
+    "date": "Sat, 26 Dec 2026 14:00:00 +0000",
+    "link": "https://www.ign.com/articles/the-new-jason-movie-cant-use-crystal-lake-but-can-it-still-deliver-the-friday-the-13th-goods",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
     "title": "HBO's Harry Potter Star Daniel Rigby Begged To Fall Down the Stairs as Vernon",
     "source": "IGN",
     "summary": "Daniel Rigby, who plays Vernon Dursley in HBO's Harry Potter series, told IGN he begged to do his own stair fall. The show premieres December 25.",
@@ -12,13 +47,13 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 2,
+    "id": 4,
     "title": "Harry Potter HBO Premiere Adds a Non-Canon Scene, Director Explains Why",
     "source": "IGN",
     "summary": "Harry Potter HBO director Mark Mylod explains why the premiere shows Harry searching phone books for the Potters, and what it says about the series.",
@@ -30,44 +65,8 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "Harry Potter and the Philosopher’s Stone Episodes 1 & 2 Recap and Review",
-    "source": "IGN",
-    "summary": "HBO's Harry Potter and the Philosopher's Stone pairs book-faithful reverence with bold new scenes. Here's our review of the first two episodes, now on HBO Max.",
-    "date": "Fri, 25 Dec 2026 09:01:00 +0000",
-    "link": "https://www.ign.com/articles/harry-potter-hbo-series-recap-review-episodes-1-2",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.24,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "The Russo Brothers Fuel Speculation After Avengers: Doomsday Leaves Much-Loved Characters' Fates a Mystery",
-    "source": "IGN",
-    "summary": "Directors the Russo Brothers have fueled speculation online after Avengers: Doomsday left the fate of a few much-loved MCU characters up in the air.",
-    "date": "Thu, 24 Dec 2026 23:06:36 +0000",
-    "link": "https://www.ign.com/articles/the-russo-brothers-fuel-speculation-after-avengers-doomsday-leaves-much-loved-characters-fates-a-mystery",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.1,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -84,8 +83,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -102,8 +101,8 @@
       "badge": "success"
     },
     "tags": [
-      "AI",
-      "Steam"
+      "Steam",
+      "AI"
     ],
     "read_time": "1 min read"
   },
@@ -137,153 +136,152 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
-    "title": "20 Years Later, ‘Doctor Who’ Director Explains What the Show’s Scariest Monster Really Represents",
+    "title": "'Avengers: Doomsday' Directors Reveal Why Female X-Men Took a Backseat Against Doom",
     "source": "Polygon",
-    "summary": "The director behind the most terrifying episodes in sci-fi history explains the evil behind its most diabolical enemy.",
-    "date": "Sat, 26 Dec 2026 12:00:17 GMT",
-    "link": "https://www.polygon.com/doctor-who-satan-pit-beast-james-strong-interview/",
+    "summary": "The new film 'Avengers: Doomsday' had a problem with female characters. Where were the female X-Men heroes?",
+    "date": "Sat, 26 Dec 2026 21:00:17 GMT",
+    "link": "https://www.polygon.com/avengers-doomsday-director-on-female-x-men/",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.2,
-      "badge": "danger"
+      "label": "Neutral / Informative",
+      "score": 0.03,
+      "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 10,
-    "title": "10 Classic Books That Are Page-Turners From Start to Finish",
+    "title": "Batman's New Movie Makes a (Very) R-Rated Change from the Comics",
     "source": "Polygon",
-    "summary": "Classic books like Rebecca by Daphne du Maurier and The Hobbit by J.R.R Tolkien are still page-turners from start to finish.",
-    "date": "Sat, 26 Dec 2026 10:57:17 GMT",
-    "link": "https://www.polygon.com/classic-books-page-turners-start-to-finish/",
+    "summary": "“It shows how powerful and savage he is.”",
+    "date": "Sat, 26 Dec 2026 21:00:17 GMT",
+    "link": "https://www.polygon.com/batman-knightquest-jim-krieg-interview-bane/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.17,
+      "score": 0.21,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 11,
-    "title": "Brandon Sanderson’s 10 Best Books, Ranked",
+    "title": "Marvel is Officially Rebooting The Hulk in 2027",
     "source": "Polygon",
-    "summary": "From sprawling Cosmere epics to high-flying young adult sci-fi, here are the highest-rated Brandon Sanderson novels according to Goodreads readers.",
-    "date": "Sat, 26 Dec 2026 09:05:17 GMT",
-    "link": "https://www.polygon.com/brandon-sanderson-best-books-ranked-goodreads/",
+    "summary": "Marvel has officially announced an all-new Hulk series coming in 2027 after the fallout of the Infernal Hulk saga",
+    "date": "Sat, 26 Dec 2026 19:45:17 GMT",
+    "link": "https://www.polygon.com/hulk-new-series-2027-free-comic-book-day/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.4,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 12,
-    "title": "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’",
+    "title": "J.K. Rowling Takes a Subtle Jab at the 'Harry Potter' Movies While Praising HBO’s New Reboot",
     "source": "Polygon",
-    "summary": "Who is Rune King Thor? Marvel Comics’ most powerful version of Thor could offer clues to his future in Avengers: Secret Wars.",
-    "date": "Sat, 26 Dec 2026 09:00:17 GMT",
-    "link": "https://www.polygon.com/avengers-doomsday-rune-king-thor-marvel/",
+    "summary": "The new Harry Potter series premiered on Christmas Day. And it has the author's stamp of approval.",
+    "date": "Sat, 26 Dec 2026 19:00:17 GMT",
+    "link": "https://www.polygon.com/jk-rowling-jabs-the-harry-potter-movies-while-praising-hbos-new-reboot/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.0,
+      "score": -0.02,
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 13,
-    "title": "Best deals on gaming laptops",
+    "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
     "source": "PC Gamer",
-    "summary": "Our regularly curated list of all the best gaming laptop deals you'll find today.",
-    "date": "Sat, 26 Dec 2026 12:15:06 +0000",
-    "link": "https://www.pcgamer.com/gaming-laptop-deals/",
+    "summary": "Be still, my speeding kart: Jak X: Combat Racing is free from its console prison.",
+    "date": "Sat, 26 Dec 2026 19:44:26 +0000",
+    "link": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.67,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.01,
+      "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 14,
-    "title": "PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8",
+    "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
     "source": "PC Gamer",
-    "summary": "Yes, the new Intel handheld chips are really that good right now.",
-    "date": "Sat, 26 Dec 2026 12:00:00 +0000",
-    "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/",
+    "summary": "\"We will not tolerate actions that compromise the expectations of those eagerly anticipating this title.\"",
+    "date": "Sat, 26 Dec 2026 18:29:55 +0000",
+    "link": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.46,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.05,
+      "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 15,
-    "title": "Boxing Day PC gaming deals 2026",
+    "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
     "source": "PC Gamer",
-    "summary": "The Boxing Day sales are the next event on the merry-go-round of endless capitalism.",
-    "date": "Fri, 25 Dec 2026 20:00:00 +0000",
-    "link": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
+    "summary": "We've got ours, let us know what your favourites were.",
+    "date": "Sat, 26 Dec 2026 18:00:00 +0000",
+    "link": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.06,
+      "score": 0.0,
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 16,
-    "title": "Genuine question: does anyone really care about DLSS 5 now?",
+    "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
     "source": "PC Gamer",
-    "summary": "From an AI pariah to a graphics feature most will never think about again.",
-    "date": "Fri, 25 Dec 2026 18:00:00 +0000",
-    "link": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
+    "summary": "Total fan mission victory.",
+    "date": "Sat, 26 Dec 2026 18:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.37,
+      "score": 0.5,
       "badge": "success"
     },
     "tags": [
-      "DLSS",
-      "Graphics",
-      "AI"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -300,8 +298,8 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -352,8 +350,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   }
