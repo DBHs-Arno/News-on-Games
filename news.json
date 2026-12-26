@@ -144,14 +144,14 @@
   },
   {
     "id": 9,
-    "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 25 – 27)",
+    "title": "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
     "source": "Polygon",
-    "summary": "In this week's streaming column, we have the new Nicolas Winding Refn, Quentin Tarantino's new story, and more.",
-    "date": "Fri, 25 Dec 2026 22:00:17 GMT",
-    "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-25-27/",
+    "summary": "Watch Bruce Willis and Milla Jovovich in The Fifth Element free on Tubi before the 1997 sci-fi adventure leaves.",
+    "date": "Sat, 26 Dec 2026 01:35:17 GMT",
+    "link": "https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.23,
+      "score": 0.27,
       "badge": "success"
     },
     "tags": [
@@ -162,15 +162,15 @@
   },
   {
     "id": 10,
-    "title": "Christopher Nolan's 2014 Modern Sci-Fi Classic Is Getting an Unexpected New Release",
+    "title": "8 Must-Play Open-World RPGs for People With Real-Life Schedules",
     "source": "Polygon",
-    "summary": "Interstellar, Christopher Nolan's sci-fi space epic, is getting an official Lego set, thanks to the fan-fueled Lego Ideas program.",
-    "date": "Fri, 25 Dec 2026 21:30:17 GMT",
-    "link": "https://www.polygon.com/christopher-nolan-interstellar-lego-set-ideas-build/",
+    "summary": "Busy schedule with no time to game? These eight open-world RPGs fit into short sessions, one quest or shrine at a time.",
+    "date": "Sat, 26 Dec 2026 01:01:17 GMT",
+    "link": "https://www.polygon.com/low-commitment-open-world-rpgs/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.15,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.02,
+      "badge": "info"
     },
     "tags": [
       "News",
@@ -180,37 +180,35 @@
   },
   {
     "id": 11,
-    "title": "8 New TV Shows to Watch this Weekend on Netflix, HBO and AMC (December 25 – 27)",
+    "title": "6 Upcoming Steam Games to Wishlist After Christmas",
     "source": "Polygon",
-    "summary": "In this week's TV column, there's the release of one of the most discussed TV shows of the year, the ending of a Netflix hit, and more.",
-    "date": "Fri, 25 Dec 2026 21:00:17 GMT",
-    "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-25-27/",
+    "summary": "Now that your holiday shopping is done, it's time to window shop for upcoming Steam games that you can add to your wishlist today.",
+    "date": "Sat, 26 Dec 2026 00:30:16 GMT",
+    "link": "https://www.polygon.com/wishlister-dec-25/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.38,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Steam"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 12,
-    "title": "Disney Plus just gave Marvel fans the best Christmas present: a break",
+    "title": "The 25 Best Switch 2 Games",
     "source": "Polygon",
-    "summary": "There's only so many heroes one can handle",
-    "date": "Fri, 25 Dec 2026 20:00:17 GMT",
-    "link": "https://www.polygon.com/disney-plus-marvel-television-break-avengers-secret-wars/",
+    "summary": "The best Nintendo Switch 2 games include Zelda: Ocarina of Time, Fire Emblem: Fortune's Weave, and plenty more.",
+    "date": "Sat, 26 Dec 2026 00:24:56 GMT",
+    "link": "https://www.polygon.com/best-switch-2-games-december-2026/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.38,
+      "score": 0.83,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Nintendo"
     ],
     "read_time": "1 min read"
   },
@@ -245,8 +243,8 @@
       "badge": "success"
     },
     "tags": [
-      "AI",
       "Graphics",
+      "AI",
       "DLSS"
     ],
     "read_time": "1 min read"
