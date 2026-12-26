@@ -102,8 +102,8 @@
       "badge": "success"
     },
     "tags": [
-      "Steam",
-      "AI"
+      "AI",
+      "Steam"
     ],
     "read_time": "1 min read"
   },
@@ -144,15 +144,15 @@
   },
   {
     "id": 9,
-    "title": "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
+    "title": "20 Years Later, ‘Doctor Who’ Director Explains What the Show’s Scariest Monster Really Represents",
     "source": "Polygon",
-    "summary": "Watch Bruce Willis and Milla Jovovich in The Fifth Element free on Tubi before the 1997 sci-fi adventure leaves.",
-    "date": "Sat, 26 Dec 2026 01:35:17 GMT",
-    "link": "https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026/",
+    "summary": "The director behind the most terrifying episodes in sci-fi history explains the evil behind its most diabolical enemy.",
+    "date": "Sat, 26 Dec 2026 12:00:17 GMT",
+    "link": "https://www.polygon.com/doctor-who-satan-pit-beast-james-strong-interview/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.27,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.2,
+      "badge": "danger"
     },
     "tags": [
       "News",
@@ -162,15 +162,15 @@
   },
   {
     "id": 10,
-    "title": "8 Must-Play Open-World RPGs for People With Real-Life Schedules",
+    "title": "10 Classic Books That Are Page-Turners From Start to Finish",
     "source": "Polygon",
-    "summary": "Busy schedule with no time to game? These eight open-world RPGs fit into short sessions, one quest or shrine at a time.",
-    "date": "Sat, 26 Dec 2026 01:01:17 GMT",
-    "link": "https://www.polygon.com/low-commitment-open-world-rpgs/",
+    "summary": "Classic books like Rebecca by Daphne du Maurier and The Hobbit by J.R.R Tolkien are still page-turners from start to finish.",
+    "date": "Sat, 26 Dec 2026 10:57:17 GMT",
+    "link": "https://www.polygon.com/classic-books-page-turners-start-to-finish/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.02,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.17,
+      "badge": "success"
     },
     "tags": [
       "News",
@@ -180,40 +180,78 @@
   },
   {
     "id": 11,
-    "title": "6 Upcoming Steam Games to Wishlist After Christmas",
+    "title": "Brandon Sanderson’s 10 Best Books, Ranked",
     "source": "Polygon",
-    "summary": "Now that your holiday shopping is done, it's time to window shop for upcoming Steam games that you can add to your wishlist today.",
-    "date": "Sat, 26 Dec 2026 00:30:16 GMT",
-    "link": "https://www.polygon.com/wishlister-dec-25/",
+    "summary": "From sprawling Cosmere epics to high-flying young adult sci-fi, here are the highest-rated Brandon Sanderson novels according to Goodreads readers.",
+    "date": "Sat, 26 Dec 2026 09:05:17 GMT",
+    "link": "https://www.polygon.com/brandon-sanderson-best-books-ranked-goodreads/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.4,
+      "badge": "success"
     },
     "tags": [
-      "Steam"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 12,
-    "title": "The 25 Best Switch 2 Games",
+    "title": "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’",
     "source": "Polygon",
-    "summary": "The best Nintendo Switch 2 games include Zelda: Ocarina of Time, Fire Emblem: Fortune's Weave, and plenty more.",
-    "date": "Sat, 26 Dec 2026 00:24:56 GMT",
-    "link": "https://www.polygon.com/best-switch-2-games-december-2026/",
+    "summary": "Who is Rune King Thor? Marvel Comics’ most powerful version of Thor could offer clues to his future in Avengers: Secret Wars.",
+    "date": "Sat, 26 Dec 2026 09:00:17 GMT",
+    "link": "https://www.polygon.com/avengers-doomsday-rune-king-thor-marvel/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.83,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.0,
+      "badge": "info"
     },
     "tags": [
-      "Nintendo"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 13,
+    "title": "Best deals on gaming laptops",
+    "source": "PC Gamer",
+    "summary": "Our regularly curated list of all the best gaming laptop deals you'll find today.",
+    "date": "Sat, 26 Dec 2026 12:15:06 +0000",
+    "link": "https://www.pcgamer.com/gaming-laptop-deals/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.67,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8",
+    "source": "PC Gamer",
+    "summary": "Yes, the new Intel handheld chips are really that good right now.",
+    "date": "Sat, 26 Dec 2026 12:00:00 +0000",
+    "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.46,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
     "title": "Boxing Day PC gaming deals 2026",
     "source": "PC Gamer",
     "summary": "The Boxing Day sales are the next event on the merry-go-round of endless capitalism.",
@@ -231,7 +269,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
+    "id": 16,
     "title": "Genuine question: does anyone really care about DLSS 5 now?",
     "source": "PC Gamer",
     "summary": "From an AI pariah to a graphics feature most will never think about again.",
@@ -243,45 +281,9 @@
       "badge": "success"
     },
     "tags": [
+      "DLSS",
       "Graphics",
-      "AI",
-      "DLSS"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
-    "source": "PC Gamer",
-    "summary": "I was totally captivated by this game's warmth and charm this year.",
-    "date": "Fri, 25 Dec 2026 18:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.1,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
-    "source": "PC Gamer",
-    "summary": "Big Walk would not have hit the same if it went all-in on replay value.",
-    "date": "Fri, 25 Dec 2026 17:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.07,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
+      "AI"
     ],
     "read_time": "1 min read"
   },
