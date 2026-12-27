@@ -1,72 +1,72 @@
 [
   {
     "id": 1,
-    "title": "The Best Deals Today: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3, and More",
+    "title": "Avengers: Doomsday Keeps Top Spot in Theaters at $1.5 Billion Total but Falls Behind Spider-Man in Weekend 2 at the Box Office",
+    "source": "IGN",
+    "summary": "Avengers: Doomsday kept its top spot in theaters after reaching an estimated $1.5 billion worldwide in its second weekend but has fallen behind the pace set by Spider-Man: Brand New Day earlier this year.",
+    "date": "Sun, 27 Dec 2026 20:27:11 +0000",
+    "link": "https://www.ign.com/articles/avengers-doomsday-keeps-top-spot-in-theaters-at-15-billion-total-but-falls-behind-spider-man-in-weekend-2-at-the-box-office",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.04,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
+    "title": "The Best Deals Today: Metroid Ravenous, Konosuba Season 3 Blu-ray, Control Resonant, and More",
     "source": "IGN",
     "summary": "",
-    "date": "Sat, 26 Dec 2026 22:16:49 +0000",
-    "link": "https://www.ign.com/articles/best-deals-for-december-26-2026",
+    "date": "Sun, 27 Dec 2026 18:09:42 +0000",
+    "link": "https://www.ign.com/articles/best-deals-for-december-27-2026",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.75,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 2,
-    "title": "What to Expect From Nintendo in 2027",
-    "source": "IGN",
-    "summary": "From Metroid Ravenous and an open-world Kirby game, to The Duskbloods and the possibility of a new Mario Party, 2027 is going to be another big year for Nintendo.",
-    "date": "Sat, 26 Dec 2026 17:00:00 +0000",
-    "link": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.09,
-      "badge": "info"
-    },
-    "tags": [
-      "Nintendo"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "The New Jason Movie Can’t Use Crystal Lake, But Can It Still Deliver the Friday the 13th Goods?",
+    "title": "Robert Downey Jr. Posts Doctor Doom's Christmas List, and Now Fans Think They Know Avengers: Secret Wars' Cast",
     "source": "IGN",
-    "summary": "The new Jason movie can’t use Crystal Lake, but can it still deliver the Friday the 13th goods in 2027?",
-    "date": "Sat, 26 Dec 2026 14:00:00 +0000",
-    "link": "https://www.ign.com/articles/the-new-jason-movie-cant-use-crystal-lake-but-can-it-still-deliver-the-friday-the-13th-goods",
+    "summary": "Robert Downey Jr. sent the internet into a frenzy after he posted Doctor Doom's Christmas list, teasing that he's going after characters like Miles Morales, Blade, Mephisto, Thanos, and more ahead of Avengers: Secret Wars.",
+    "date": "Sun, 27 Dec 2026 18:06:56 +0000",
+    "link": "https://www.ign.com/articles/robert-downey-jr-posts-doctor-dooms-christmas-list-and-now-fans-think-they-know-avengers-secret-wars-cast",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.07,
-      "badge": "info"
+      "label": "Critical / Mixed",
+      "score": -0.1,
+      "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "HBO's Harry Potter Star Daniel Rigby Begged To Fall Down the Stairs as Vernon",
+    "title": "What to Expect From Xbox in 2027",
     "source": "IGN",
-    "summary": "Daniel Rigby, who plays Vernon Dursley in HBO's Harry Potter series, told IGN he begged to do his own stair fall. The show premieres December 25.",
-    "date": "Fri, 25 Dec 2026 15:00:00 +0000",
-    "link": "https://www.ign.com/articles/hbos-harry-potter-star-daniel-rigby-begged-to-fall-down-the-stairs-as-vernon",
+    "summary": "Fable, Project Helix, Fallout 3 Remaster and The Elder Scrolls 6: Sentinel. Here's what to expect from Xbox in 2027.",
+    "date": "Sun, 27 Dec 2026 17:00:00 +0000",
+    "link": "https://www.ign.com/articles/what-to-expect-from-xbox-in-2027",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.22,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Xbox"
     ],
     "read_time": "1 min read"
   },
@@ -83,8 +83,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -136,152 +136,150 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
-    "title": "The Best Video Game Music of 2026, Ranked",
+    "title": "Turns Out People Really Did Want a Sexier Wuthering Heights — It’s Officially One of the Biggest Movies of 2026",
     "source": "Polygon",
-    "summary": "007 First Light, GTA 6, and Ace Combat 8 have a few of our favorite tracks in a banner year for video game music.",
-    "date": "Sun, 27 Dec 2026 12:00:18 GMT",
-    "link": "https://www.polygon.com/best-video-game-music-2026/",
+    "summary": "Margot Robbie and Jacob Elordi starred in Emerald Fennell's adaptation of 'Wuthering Heights'. And it was one of 2026's biggest films.",
+    "date": "Sun, 27 Dec 2026 21:00:18 GMT",
+    "link": "https://www.polygon.com/wuthering-heights-margot-robbie-jacob-elordi-imdb-most-popular-movies-2026/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.2,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "Fortnite's Final Fantasy 7 Remake Collab Is Packed with Skins, Insider Says",
+    "source": "Polygon",
+    "summary": "An insider claims that at least six Final Fantasy 7 Remake characters are coming to Fortnite in the upcoming collaboration.",
+    "date": "Sun, 27 Dec 2026 20:13:12 GMT",
+    "link": "https://www.polygon.com/fortnite-final-fantasy-7-ff7-remake-collab-january-2027/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.1,
+      "badge": "info"
+    },
+    "tags": [
+      "Remake"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "The 8 Best Cozy Games for People with Real-Life Schedules",
+    "source": "Polygon",
+    "summary": "From Stardew Valley to Spiritfarer, these eight cozy games come with built-in bedtimes, so a quick session never turns into a lost weekend",
+    "date": "Sun, 27 Dec 2026 20:00:18 GMT",
+    "link": "https://www.polygon.com/best-cozy-games-real-life-schedules/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.23,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "Vindictus: Defying Fate Team Surprised by Western Love of Beautiful Characters",
+    "source": "Polygon",
+    "summary": "The new ARPG goes into open beta in January, and is optimized for global appeal.",
+    "date": "Sun, 27 Dec 2026 19:00:17 GMT",
+    "link": "https://www.polygon.com/vindictus-defying-fate-global-approach/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.23,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
+    "source": "PC Gamer",
+    "summary": "It's not the first time she's expressed her gaming frustrations on social media.",
+    "date": "Sun, 27 Dec 2026 18:03:36 +0000",
+    "link": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.14,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
+    "source": "PC Gamer",
+    "summary": "The virtual hangout tool continues its tradition of smashing records right around the new year.",
+    "date": "Sun, 27 Dec 2026 18:01:35 +0000",
+    "link": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.16,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "26 Years Ago, One Brutal Action Thriller Changed Movies and Video Games Forever",
-    "source": "Polygon",
-    "summary": "Kinji Fukasaku’s Battle Royale helped shape an entire video game genre. The brutal Japanese action thriller is free to watch on Tubi.",
-    "date": "Sun, 27 Dec 2026 11:00:17 GMT",
-    "link": "https://www.polygon.com/battle-royale-action-movie-fortnite-free-on-tubi/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.19,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "10 Stephen King Books That Are Page-Turners From Start to Finish",
-    "source": "Polygon",
-    "summary": "From The Shining to Carrie, these brilliant books illustrate King's many strengths as a writer.",
-    "date": "Sun, 27 Dec 2026 10:58:17 GMT",
-    "link": "https://www.polygon.com/stephen-king-books-page-turners/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.7,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "The 10 Best Sci-Fi Movies Not Set in Space, Ranked",
-    "source": "Polygon",
-    "summary": "Children of Men and Arrival are among the best science fiction movies that aren't set in space.",
-    "date": "Sun, 27 Dec 2026 10:38:17 GMT",
-    "link": "https://www.polygon.com/best-sci-fi-movies-not-set-in-space-ranked/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 1.0,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2",
-    "source": "PC Gamer",
-    "summary": "Wooting pushed its gaming keyboard dominance to the next level this year.",
-    "date": "Sun, 27 Dec 2026 12:00:00 +0000",
-    "link": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.5,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
-    "source": "PC Gamer",
-    "summary": "Be still, my speeding kart: Jak X: Combat Racing is free from its console prison.",
-    "date": "Sat, 26 Dec 2026 19:44:26 +0000",
-    "link": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.01,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
+      "Steam"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 15,
-    "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+    "title": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there",
     "source": "PC Gamer",
-    "summary": "\"We will not tolerate actions that compromise the expectations of those eagerly anticipating this title.\"",
-    "date": "Sat, 26 Dec 2026 18:29:55 +0000",
-    "link": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+    "summary": "They aren't real, but my heart rate says otherwise.",
+    "date": "Sun, 27 Dec 2026 18:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.05,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.28,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 16,
-    "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
+    "title": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026",
     "source": "PC Gamer",
-    "summary": "We've got ours, let us know what your favourites were.",
-    "date": "Sat, 26 Dec 2026 18:00:00 +0000",
-    "link": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
+    "summary": "Significantly less crafting than expected, but there's a theme here if you squint.",
+    "date": "Sun, 27 Dec 2026 17:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.0,
+      "score": 0.08,
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -298,8 +296,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -350,8 +348,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   }
