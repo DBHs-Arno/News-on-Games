@@ -1,6 +1,24 @@
 [
   {
     "id": 1,
+    "title": "The Best Deals Today: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3, and More",
+    "source": "IGN",
+    "summary": "",
+    "date": "Sat, 26 Dec 2026 22:16:49 +0000",
+    "link": "https://www.ign.com/articles/best-deals-for-december-26-2026",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.75,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
     "title": "What to Expect From Nintendo in 2027",
     "source": "IGN",
     "summary": "From Metroid Ravenous and an open-world Kirby game, to The Duskbloods and the possibility of a new Mario Party, 2027 is going to be another big year for Nintendo.",
@@ -17,7 +35,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "The New Jason Movie Can’t Use Crystal Lake, But Can It Still Deliver the Friday the 13th Goods?",
     "source": "IGN",
     "summary": "The new Jason movie can’t use Crystal Lake, but can it still deliver the Friday the 13th goods in 2027?",
@@ -35,7 +53,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "HBO's Harry Potter Star Daniel Rigby Begged To Fall Down the Stairs as Vernon",
     "source": "IGN",
     "summary": "Daniel Rigby, who plays Vernon Dursley in HBO's Harry Potter series, told IGN he begged to do his own stair fall. The show premieres December 25.",
@@ -45,24 +63,6 @@
       "label": "Positive / Hype",
       "score": 0.22,
       "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "Harry Potter HBO Premiere Adds a Non-Canon Scene, Director Explains Why",
-    "source": "IGN",
-    "summary": "Harry Potter HBO director Mark Mylod explains why the premiere shows Harry searching phone books for the Potters, and what it says about the series.",
-    "date": "Fri, 25 Dec 2026 14:00:00 +0000",
-    "link": "https://www.ign.com/articles/harry-potter-hbo-premiere-adds-a-non-canon-scene-director-explains-why",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
     },
     "tags": [
       "Gaming",
@@ -143,15 +143,15 @@
   },
   {
     "id": 9,
-    "title": "'Avengers: Doomsday' Directors Reveal Why Female X-Men Took a Backseat Against Doom",
+    "title": "Netflix Officially Confirms New Twilight Series for Two Seasons",
     "source": "Polygon",
-    "summary": "The new film 'Avengers: Doomsday' had a problem with female characters. Where were the female X-Men heroes?",
-    "date": "Sat, 26 Dec 2026 21:00:17 GMT",
-    "link": "https://www.polygon.com/avengers-doomsday-director-on-female-x-men/",
+    "summary": "Midnight Sun, the retelling of Twilight from Edward Cullen's point of view, is coming to Netflix as a two-season animated series.",
+    "date": "Sun, 27 Dec 2026 02:45:17 GMT",
+    "link": "https://www.polygon.com/twilight-netflix-new-series-midnight-sun/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.03,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.14,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -161,14 +161,14 @@
   },
   {
     "id": 10,
-    "title": "Batman's New Movie Makes a (Very) R-Rated Change from the Comics",
+    "title": "11 Ways Star Wars Proved It’s Far From Dead in 2026",
     "source": "Polygon",
-    "summary": "“It shows how powerful and savage he is.”",
-    "date": "Sat, 26 Dec 2026 21:00:17 GMT",
-    "link": "https://www.polygon.com/batman-knightquest-jim-krieg-interview-bane/",
+    "summary": "Star Wars may not be the juggernaut it used to be, but as 2026 proves, Lucasfilm is still capable of delivering wins for a galaxy far, far away.",
+    "date": "Sun, 27 Dec 2026 01:01:17 GMT",
+    "link": "https://www.polygon.com/star-wars-2026-best-movies-shows-books-series/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.21,
+      "score": 0.13,
       "badge": "success"
     },
     "tags": [
@@ -179,15 +179,15 @@
   },
   {
     "id": 11,
-    "title": "Marvel is Officially Rebooting The Hulk in 2027",
+    "title": "Forget New Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now",
     "source": "Polygon",
-    "summary": "Marvel has officially announced an all-new Hulk series coming in 2027 after the fallout of the Infernal Hulk saga",
-    "date": "Sat, 26 Dec 2026 19:45:17 GMT",
-    "link": "https://www.polygon.com/hulk-new-series-2027-free-comic-book-day/",
+    "summary": "Nicolas Cage has plenty of movies that deserved better. And one has found streaming success on Netflix.",
+    "date": "Sat, 26 Dec 2026 23:00:17 GMT",
+    "link": "https://www.polygon.com/nicolas-cage-the-retirement-plan-netflix-success/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.34,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -197,14 +197,14 @@
   },
   {
     "id": 12,
-    "title": "J.K. Rowling Takes a Subtle Jab at the 'Harry Potter' Movies While Praising HBO’s New Reboot",
+    "title": "'Avengers: Doomsday' Directors Reveal Why Female X-Men Took a Backseat Against Doom",
     "source": "Polygon",
-    "summary": "The new Harry Potter series premiered on Christmas Day. And it has the author's stamp of approval.",
-    "date": "Sat, 26 Dec 2026 19:00:17 GMT",
-    "link": "https://www.polygon.com/jk-rowling-jabs-the-harry-potter-movies-while-praising-hbos-new-reboot/",
+    "summary": "The new film 'Avengers: Doomsday' had a problem with female characters. Where were the female X-Men heroes?",
+    "date": "Sat, 26 Dec 2026 21:00:17 GMT",
+    "link": "https://www.polygon.com/avengers-doomsday-director-on-female-x-men/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.02,
+      "score": 0.03,
       "badge": "info"
     },
     "tags": [
