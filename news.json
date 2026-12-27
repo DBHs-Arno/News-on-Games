@@ -143,14 +143,14 @@
   },
   {
     "id": 9,
-    "title": "Netflix Officially Confirms New Twilight Series for Two Seasons",
+    "title": "The Best Video Game Music of 2026, Ranked",
     "source": "Polygon",
-    "summary": "Midnight Sun, the retelling of Twilight from Edward Cullen's point of view, is coming to Netflix as a two-season animated series.",
-    "date": "Sun, 27 Dec 2026 02:45:17 GMT",
-    "link": "https://www.polygon.com/twilight-netflix-new-series-midnight-sun/",
+    "summary": "007 First Light, GTA 6, and Ace Combat 8 have a few of our favorite tracks in a banner year for video game music.",
+    "date": "Sun, 27 Dec 2026 12:00:18 GMT",
+    "link": "https://www.polygon.com/best-video-game-music-2026/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.14,
+      "score": 0.16,
       "badge": "success"
     },
     "tags": [
@@ -161,15 +161,15 @@
   },
   {
     "id": 10,
-    "title": "11 Ways Star Wars Proved It’s Far From Dead in 2026",
+    "title": "26 Years Ago, One Brutal Action Thriller Changed Movies and Video Games Forever",
     "source": "Polygon",
-    "summary": "Star Wars may not be the juggernaut it used to be, but as 2026 proves, Lucasfilm is still capable of delivering wins for a galaxy far, far away.",
-    "date": "Sun, 27 Dec 2026 01:01:17 GMT",
-    "link": "https://www.polygon.com/star-wars-2026-best-movies-shows-books-series/",
+    "summary": "Kinji Fukasaku’s Battle Royale helped shape an entire video game genre. The brutal Japanese action thriller is free to watch on Tubi.",
+    "date": "Sun, 27 Dec 2026 11:00:17 GMT",
+    "link": "https://www.polygon.com/battle-royale-action-movie-fortnite-free-on-tubi/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.13,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.19,
+      "badge": "danger"
     },
     "tags": [
       "Gaming",
@@ -179,14 +179,14 @@
   },
   {
     "id": 11,
-    "title": "Forget New Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now",
+    "title": "10 Stephen King Books That Are Page-Turners From Start to Finish",
     "source": "Polygon",
-    "summary": "Nicolas Cage has plenty of movies that deserved better. And one has found streaming success on Netflix.",
-    "date": "Sat, 26 Dec 2026 23:00:17 GMT",
-    "link": "https://www.polygon.com/nicolas-cage-the-retirement-plan-netflix-success/",
+    "summary": "From The Shining to Carrie, these brilliant books illustrate King's many strengths as a writer.",
+    "date": "Sun, 27 Dec 2026 10:58:17 GMT",
+    "link": "https://www.polygon.com/stephen-king-books-page-turners/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.34,
+      "score": 0.7,
       "badge": "success"
     },
     "tags": [
@@ -197,15 +197,15 @@
   },
   {
     "id": 12,
-    "title": "'Avengers: Doomsday' Directors Reveal Why Female X-Men Took a Backseat Against Doom",
+    "title": "The 10 Best Sci-Fi Movies Not Set in Space, Ranked",
     "source": "Polygon",
-    "summary": "The new film 'Avengers: Doomsday' had a problem with female characters. Where were the female X-Men heroes?",
-    "date": "Sat, 26 Dec 2026 21:00:17 GMT",
-    "link": "https://www.polygon.com/avengers-doomsday-director-on-female-x-men/",
+    "summary": "Children of Men and Arrival are among the best science fiction movies that aren't set in space.",
+    "date": "Sun, 27 Dec 2026 10:38:17 GMT",
+    "link": "https://www.polygon.com/best-sci-fi-movies-not-set-in-space-ranked/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.03,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 1.0,
+      "badge": "success"
     },
     "tags": [
       "Gaming",
@@ -215,6 +215,24 @@
   },
   {
     "id": 13,
+    "title": "PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2",
+    "source": "PC Gamer",
+    "summary": "Wooting pushed its gaming keyboard dominance to the next level this year.",
+    "date": "Sun, 27 Dec 2026 12:00:00 +0000",
+    "link": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.5,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
     "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
     "source": "PC Gamer",
     "summary": "Be still, my speeding kart: Jak X: Combat Racing is free from its console prison.",
@@ -232,7 +250,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
+    "id": 15,
     "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
     "source": "PC Gamer",
     "summary": "\"We will not tolerate actions that compromise the expectations of those eagerly anticipating this title.\"",
@@ -250,7 +268,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 15,
+    "id": 16,
     "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
     "source": "PC Gamer",
     "summary": "We've got ours, let us know what your favourites were.",
@@ -260,24 +278,6 @@
       "label": "Neutral / Informative",
       "score": 0.0,
       "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
-    "source": "PC Gamer",
-    "summary": "Total fan mission victory.",
-    "date": "Sat, 26 Dec 2026 18:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.5,
-      "badge": "success"
     },
     "tags": [
       "Gaming",
