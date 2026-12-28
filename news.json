@@ -1,6 +1,42 @@
 [
   {
     "id": 1,
+    "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+    "source": "IGN",
+    "summary": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\"",
+    "date": "Sun, 27 Dec 2026 23:28:33 +0000",
+    "link": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.53,
+      "badge": "danger"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
+    "title": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
+    "source": "IGN",
+    "summary": "Doja Cat has apologized to Square Enix after she unleashed a string of posts calling the game company \"pathetic\" and \"embarrassing,\" only to realize she \"got phished by a phony\" link.",
+    "date": "Sun, 27 Dec 2026 21:42:41 +0000",
+    "link": "https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.6,
+      "badge": "danger"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
     "title": "Avengers: Doomsday Keeps Top Spot in Theaters at $1.5 Billion Total but Falls Behind Spider-Man in Weekend 2 at the Box Office",
     "source": "IGN",
     "summary": "Avengers: Doomsday kept its top spot in theaters after reaching an estimated $1.5 billion worldwide in its second weekend but has fallen behind the pace set by Spider-Man: Brand New Day earlier this year.",
@@ -12,13 +48,13 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 2,
+    "id": 4,
     "title": "The Best Deals Today: Metroid Ravenous, Konosuba Season 3 Blu-ray, Control Resonant, and More",
     "source": "IGN",
     "summary": "",
@@ -30,43 +66,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "Robert Downey Jr. Posts Doctor Doom's Christmas List, and Now Fans Think They Know Avengers: Secret Wars' Cast",
-    "source": "IGN",
-    "summary": "Robert Downey Jr. sent the internet into a frenzy after he posted Doctor Doom's Christmas list, teasing that he's going after characters like Miles Morales, Blade, Mephisto, Thanos, and more ahead of Avengers: Secret Wars.",
-    "date": "Sun, 27 Dec 2026 18:06:56 +0000",
-    "link": "https://www.ign.com/articles/robert-downey-jr-posts-doctor-dooms-christmas-list-and-now-fans-think-they-know-avengers-secret-wars-cast",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.1,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "What to Expect From Xbox in 2027",
-    "source": "IGN",
-    "summary": "Fable, Project Helix, Fallout 3 Remaster and The Elder Scrolls 6: Sentinel. Here's what to expect from Xbox in 2027.",
-    "date": "Sun, 27 Dec 2026 17:00:00 +0000",
-    "link": "https://www.ign.com/articles/what-to-expect-from-xbox-in-2027",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Xbox"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -83,8 +84,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -101,8 +102,8 @@
       "badge": "success"
     },
     "tags": [
-      "Steam",
-      "AI"
+      "AI",
+      "Steam"
     ],
     "read_time": "1 min read"
   },
@@ -136,79 +137,80 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
-    "title": "Turns Out People Really Did Want a Sexier Wuthering Heights — It’s Officially One of the Biggest Movies of 2026",
+    "title": "32 Years Later, Star Trek's Most Important Movie Is Officially Free on Streaming",
     "source": "Polygon",
-    "summary": "Margot Robbie and Jacob Elordi starred in Emerald Fennell's adaptation of 'Wuthering Heights'. And it was one of 2026's biggest films.",
-    "date": "Sun, 27 Dec 2026 21:00:18 GMT",
-    "link": "https://www.polygon.com/wuthering-heights-margot-robbie-jacob-elordi-imdb-most-popular-movies-2026/",
+    "summary": "Star Trek: Generations is streaming free on Pluto TV. Here's why the underrated Kirk and Picard crossover deserves another look.",
+    "date": "Mon, 28 Dec 2026 03:55:17 GMT",
+    "link": "https://www.polygon.com/star-trek-generations-streaming-free-december-2026/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.34,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "Steven Spielberg Officially Taking on New Genre for Next Movie",
+    "source": "Polygon",
+    "summary": "Steven Spielberg’s first Western, The Heart in Winter, has assembled a star-studded cast and is targeting a 2028 release.",
+    "date": "Mon, 28 Dec 2026 02:45:17 GMT",
+    "link": "https://www.polygon.com/steven-spielberg-new-movie-western-heart-in-winter/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.1,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "Robert Pattinson's James Bond Officially Has a New Role in Bond 26",
+    "source": "Polygon",
+    "summary": "Denis Villeneuve talks about the qualities in Robert Pattinson that made him right for the role of James Bond — \"an assassin,\" the director says.",
+    "date": "Mon, 28 Dec 2026 01:15:17 GMT",
+    "link": "https://www.polygon.com/james-bond-26-robert-pattinson-007-changes/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.21,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "Samuel L. Jackson’s R-Rated 105-Minute Disaster Movie Is Officially Free to Stream",
+    "source": "Polygon",
+    "summary": "Now free on Pluto TV, Snakes on a Plane remains a gloriously absurd disaster movie thanks to Samuel L. Jackson’s creative conviction.",
+    "date": "Mon, 28 Dec 2026 01:01:17 GMT",
+    "link": "https://www.polygon.com/snakes-on-a-plane-20th-anniversary-pluto-tv-free-streaming/",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.2,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "Fortnite's Final Fantasy 7 Remake Collab Is Packed with Skins, Insider Says",
-    "source": "Polygon",
-    "summary": "An insider claims that at least six Final Fantasy 7 Remake characters are coming to Fortnite in the upcoming collaboration.",
-    "date": "Sun, 27 Dec 2026 20:13:12 GMT",
-    "link": "https://www.polygon.com/fortnite-final-fantasy-7-ff7-remake-collab-january-2027/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.1,
-      "badge": "info"
-    },
-    "tags": [
-      "Remake"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "The 8 Best Cozy Games for People with Real-Life Schedules",
-    "source": "Polygon",
-    "summary": "From Stardew Valley to Spiritfarer, these eight cozy games come with built-in bedtimes, so a quick session never turns into a lost weekend",
-    "date": "Sun, 27 Dec 2026 20:00:18 GMT",
-    "link": "https://www.polygon.com/best-cozy-games-real-life-schedules/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.23,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "Vindictus: Defying Fate Team Surprised by Western Love of Beautiful Characters",
-    "source": "Polygon",
-    "summary": "The new ARPG goes into open beta in January, and is optimized for global appeal.",
-    "date": "Sun, 27 Dec 2026 19:00:17 GMT",
-    "link": "https://www.polygon.com/vindictus-defying-fate-global-approach/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.23,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -225,8 +227,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -260,8 +262,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -278,8 +280,8 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -296,8 +298,8 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -348,8 +350,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   }
