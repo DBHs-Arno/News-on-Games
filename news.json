@@ -1,6 +1,23 @@
 [
   {
     "id": 1,
+    "title": "PlayStation Tells Fans It's OK to Throw Away PS5 Boxes, Immediately Told Its Own Return Policy Suggests the Opposite",
+    "source": "IGN",
+    "summary": "PlayStation is being publicly mocked yet again after one of its official accounts told players it's OK to throw away their PS5 console's box despite Sony's own return policy suggesting the opposite.",
+    "date": "Mon, 28 Dec 2026 08:13:52 +0000",
+    "link": "https://www.ign.com/articles/playstation-tells-fans-its-ok-to-throw-away-ps5-boxes-immediately-told-its-own-return-policy-suggests-the-opposite",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.31,
+      "badge": "success"
+    },
+    "tags": [
+      "PlayStation"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
     "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
     "source": "IGN",
     "summary": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\"",
@@ -12,13 +29,13 @@
       "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
     "source": "IGN",
     "summary": "Doja Cat has apologized to Square Enix after she unleashed a string of posts calling the game company \"pathetic\" and \"embarrassing,\" only to realize she \"got phished by a phony\" link.",
@@ -30,13 +47,13 @@
       "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "Avengers: Doomsday Keeps Top Spot in Theaters at $1.5 Billion Total but Falls Behind Spider-Man in Weekend 2 at the Box Office",
     "source": "IGN",
     "summary": "Avengers: Doomsday kept its top spot in theaters after reaching an estimated $1.5 billion worldwide in its second weekend but has fallen behind the pace set by Spider-Man: Brand New Day earlier this year.",
@@ -48,31 +65,66 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "The Best Deals Today: Metroid Ravenous, Konosuba Season 3 Blu-ray, Control Resonant, and More",
-    "source": "IGN",
-    "summary": "",
-    "date": "Sun, 27 Dec 2026 18:09:42 +0000",
-    "link": "https://www.ign.com/articles/best-deals-for-december-27-2026",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.75,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 5,
+    "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
+    "source": "Eurogamer",
+    "summary": "PlayStation UK has found itself corrected by its own returns policy after telling fans it's okay to throw away their PS5 boxes. Read more...",
+    "date": "Mon, 28 Dec 2026 12:51:00 +0000",
+    "link": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.55,
+      "badge": "success"
+    },
+    "tags": [
+      "PlayStation"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
+    "title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
+    "source": "Eurogamer",
+    "summary": "Game Freak has revealed development on Pokémon Winds and Waves is \"still going strong\" but did not firm up either game's existing 2027 window. Read more...",
+    "date": "Mon, 28 Dec 2026 12:20:10 +0000",
+    "link": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.04,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
+    "source": "Eurogamer",
+    "summary": "It's happening: Kingdom Hearts 4 co-director Tai Yasue has confirmed that 2027 will be the year the hugely anticipated game will finally launch. Read more...",
+    "date": "Mon, 28 Dec 2026 10:59:30 +0000",
+    "link": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.18,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
     "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
     "source": "Eurogamer",
     "summary": "Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games. Read more...",
@@ -84,204 +136,152 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 6,
-    "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
-    "source": "Eurogamer",
-    "summary": "As 2026 comes to a close, AI-powered malware attacks have taken  two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair. Read more...",
-    "date": "Thu, 24 Dec 2026 12:40:10 +0000",
-    "link": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+    "id": 9,
+    "title": "Pokémon Pokopia 'Delibird's Gift Swap' event guide",
+    "source": "Polygon",
+    "summary": "Here's how to complete the Pokémon Pokopia \"Delibird's Gift Swap\" event, the full list of rewards and habitats, and how to get gifts",
+    "date": "Mon, 28 Dec 2026 14:55:14 GMT",
+    "link": "https://www.polygon.com/pokemon-pokopia-delibirds-gift-swap-event-christmas-holiday/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.3,
+      "score": 0.22,
       "badge": "success"
     },
     "tags": [
-      "AI",
-      "Steam"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 7,
-    "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
-    "source": "Eurogamer",
-    "summary": "Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Online. Read more...",
-    "date": "Thu, 24 Dec 2026 10:00:50 +0000",
-    "link": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+    "id": 10,
+    "title": "The Best Metroidvanias of 2026",
+    "source": "Polygon",
+    "summary": "Metroidvania fans had a surprisingly great year in 2026 thanks to a slew of genre-bending adventure games.",
+    "date": "Mon, 28 Dec 2026 14:01:17 GMT",
+    "link": "https://www.polygon.com/best-metroidvanias-2026/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.18,
+      "score": 0.67,
       "badge": "success"
     },
     "tags": [
-      "RPG"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 8,
-    "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
-    "source": "Eurogamer",
-    "summary": "Some Fortnite players have started receiving refunds as a result of a legal settlement between Epic Games and  the US Federal Trade Commission (FTC) over a dispute about Fortnite's \"dark patterns\". Read more...",
-    "date": "Thu, 24 Dec 2026 09:55:40 +0000",
-    "link": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+    "id": 11,
+    "title": "Disney Under Fire After Plan Restrictions Block Streaming Away from Home",
+    "source": "Polygon",
+    "summary": "Disney Plus's 'I'm away' option clashes with the service's single-household policy, rendering it useless.",
+    "date": "Mon, 28 Dec 2026 13:30:24 GMT",
+    "link": "https://www.polygon.com/disney-plus-im-away-request-single-household-controversy/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.5,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "Nintendo Was Practically Invincible in 2026",
+    "source": "Polygon",
+    "summary": "Nintendo had a great second year of Switch 2, with tons of games headlined by Tomodachi Life and the Zelda: Ocarina of Time remake",
+    "date": "Mon, 28 Dec 2026 13:00:18 GMT",
+    "link": "https://www.polygon.com/nintendo-2026-switch-2-year-in-review/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.4,
+      "badge": "success"
+    },
+    "tags": [
+      "Remake",
+      "Nintendo"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "2026 was the year of Deadlock—a high-quality live service antidote, lifted high by the power of fanart",
+    "source": "PC Gamer",
+    "summary": "Never underestimate Ao3.",
+    "date": "Mon, 28 Dec 2026 15:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/moba/2026-was-the-year-of-deadlock-a-high-quality-live-service-antidote-lifted-high-by-the-power-of-fanart/",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.15,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 9,
-    "title": "32 Years Later, Star Trek's Most Important Movie Is Officially Free on Streaming",
-    "source": "Polygon",
-    "summary": "Star Trek: Generations is streaming free on Pluto TV. Here's why the underrated Kirk and Picard crossover deserves another look.",
-    "date": "Mon, 28 Dec 2026 03:55:17 GMT",
-    "link": "https://www.polygon.com/star-trek-generations-streaming-free-december-2026/",
+    "id": 14,
+    "title": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW",
+    "source": "PC Gamer",
+    "summary": "Alienware's again driving down prices and driving up gaming monitor quality. I know. Alienware.",
+    "date": "Mon, 28 Dec 2026 14:00:00 +0000",
+    "link": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.34,
+      "score": 0.42,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 10,
-    "title": "Steven Spielberg Officially Taking on New Genre for Next Movie",
-    "source": "Polygon",
-    "summary": "Steven Spielberg’s first Western, The Heart in Winter, has assembled a star-studded cast and is targeting a 2028 release.",
-    "date": "Mon, 28 Dec 2026 02:45:17 GMT",
-    "link": "https://www.polygon.com/steven-spielberg-new-movie-western-heart-in-winter/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.1,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "Robert Pattinson's James Bond Officially Has a New Role in Bond 26",
-    "source": "Polygon",
-    "summary": "Denis Villeneuve talks about the qualities in Robert Pattinson that made him right for the role of James Bond — \"an assassin,\" the director says.",
-    "date": "Mon, 28 Dec 2026 01:15:17 GMT",
-    "link": "https://www.polygon.com/james-bond-26-robert-pattinson-007-changes/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.21,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "Samuel L. Jackson’s R-Rated 105-Minute Disaster Movie Is Officially Free to Stream",
-    "source": "Polygon",
-    "summary": "Now free on Pluto TV, Snakes on a Plane remains a gloriously absurd disaster movie thanks to Samuel L. Jackson’s creative conviction.",
-    "date": "Mon, 28 Dec 2026 01:01:17 GMT",
-    "link": "https://www.polygon.com/snakes-on-a-plane-20th-anniversary-pluto-tv-free-streaming/",
+    "id": 15,
+    "title": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026",
+    "source": "PC Gamer",
+    "summary": "How many Fallout games are in development, and how far along is The Elder Scrolls 6: Sentinel?",
+    "date": "Mon, 28 Dec 2026 14:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026/",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.2,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
-    "source": "PC Gamer",
-    "summary": "It's not the first time she's expressed her gaming frustrations on social media.",
-    "date": "Sun, 27 Dec 2026 18:03:36 +0000",
-    "link": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.14,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
-    "source": "PC Gamer",
-    "summary": "The virtual hangout tool continues its tradition of smashing records right around the new year.",
-    "date": "Sun, 27 Dec 2026 18:01:35 +0000",
-    "link": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.16,
-      "badge": "success"
-    },
-    "tags": [
-      "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there",
-    "source": "PC Gamer",
-    "summary": "They aren't real, but my heart rate says otherwise.",
-    "date": "Sun, 27 Dec 2026 18:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.28,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 16,
-    "title": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026",
+    "title": "PC Gamer Hardware Awards: The best GPU of 2026 is... the AMD Radeon RX 9070 GRE",
     "source": "PC Gamer",
-    "summary": "Significantly less crafting than expected, but there's a theme here if you squint.",
-    "date": "Sun, 27 Dec 2026 17:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026/",
+    "summary": "The best of a bad year.",
+    "date": "Mon, 28 Dec 2026 12:00:00 +0000",
+    "link": "https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.08,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.43,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "AMD",
+      "GPU"
     ],
     "read_time": "1 min read"
   },
@@ -298,8 +298,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -350,8 +350,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   }
