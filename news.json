@@ -1,72 +1,73 @@
 [
   {
     "id": 1,
-    "title": "Sony Takes Down AI-Generated Demon Slayer Movie, Creator Responds",
+    "title": "Cole Young Actor Suggests Mortal Kombat 3 News Is Coming Early 2027, Teases 'A Lot of New Characters'",
     "source": "IGN",
-    "summary": "The creator of a popular AI Demon Slayer movie has spoken out after Sony Pictures stepped in to have the full 103-minute video taken down.",
-    "date": "Mon, 28 Dec 2026 22:55:46 +0000",
-    "link": "https://www.ign.com/articles/sony-takes-down-ai-generated-demon-slayer-movie-creator-responds",
+    "summary": "We may have just got our first confirmation that Mortal Kombat 3 is happening, following a debate around the performance of the second film earlier this year.",
+    "date": "Tue, 29 Dec 2026 12:29:54 +0000",
+    "link": "https://www.ign.com/articles/mortal-kombat-3-movie-script-finishes-reveal-2027",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.16,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.08,
+      "badge": "info"
     },
     "tags": [
-      "AI"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "Robert Eggers Has No Interest in a Dark Souls or Bloodborne Movie, Despite Fans Wanting Him to Direct One",
+    "title": "Cailee Spaeny Calls Elden Ring Movie 'Lynchian' and Compares the Game to a Hieronymous Bosch Painting",
     "source": "IGN",
-    "summary": "Robert Eggers knows you want him to make a Dark Souls or Bloodborne movie, but he's not particularly interested.",
-    "date": "Mon, 28 Dec 2026 22:53:17 +0000",
-    "link": "https://www.ign.com/articles/robert-eggers-has-no-interest-in-a-dark-souls-or-bloodborne-movie-despite-fans-wanting-him-to-direct-one",
+    "summary": "Cailee Spaeny (Beef Season 2) recently spoke about her long-running working relationship with Alex Garland, the director behind the upcoming Elden Ring movie.",
+    "date": "Tue, 29 Dec 2026 11:42:54 +0000",
+    "link": "https://www.ign.com/articles/cailee-spaeny-calls-elden-ring-movie-lynchian",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.08,
-      "badge": "info"
+      "label": "Critical / Mixed",
+      "score": -0.27,
+      "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "Harry Potter Series Premiere Conjures 46.8 Million Viewers in First 3 Days, Destroying HBO Records",
+    "title": "Fresh Pokémon Winds and Waves Leak Sparks Debate About Combat System Despite Appearing to Come From a Years Old Build",
     "source": "IGN",
-    "summary": "HBO's Harry Potter series premiere conjured an unbelievable 46.8 million viewers in its first three days, obliterating the network's previous records in the process.",
-    "date": "Mon, 28 Dec 2026 21:37:52 +0000",
-    "link": "https://www.ign.com/articles/harry-potter-series-premiere-conjures-468-million-viewers-in-first-3-days-destroying-hbo-records",
+    "summary": "Pokémon fans are reacting to fresh Winds and Waves leaks that were shared online over the holidays, although they revolve around an old build of the game.",
+    "date": "Tue, 29 Dec 2026 11:34:51 +0000",
+    "link": "https://www.ign.com/articles/pokemon-winds-and-waves-gameplay-leak-controversy",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.02,
+      "score": 0.08,
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
+    "title": "Astartes 2 Was the Most Anticipated Warhammer 40,000 Animation of All Time, So Why Did It Fall So Flat?",
     "source": "IGN",
-    "summary": "Catch up on the complete first season of Avatar: Seven Havens.",
-    "date": "Mon, 28 Dec 2026 20:45:00 +0000",
-    "link": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
+    "summary": "Astartes 2 was the most anticipated Warhammer 40,000 animation of all time, so why did it fall so flat?",
+    "date": "Tue, 29 Dec 2026 11:01:16 +0000",
+    "link": "https://www.ign.com/articles/astartes-2-was-the-most-anticipated-warhammer-40000-animation-of-all-time-so-why-did-it-fall-so-flat",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.09,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.24,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -100,8 +101,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -118,8 +119,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -136,150 +137,150 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
-    "title": "Brad Pitt's Return to an Oscar-Winning Role Is the Biggest Movie on Netflix Right Now",
+    "title": "The Best Roguelikes of 2026",
     "source": "Polygon",
-    "summary": "The Once Upon a Time in Hollywood follow-up starring Brad Pitt has topped Netflix’s movie chart.",
-    "date": "Mon, 28 Dec 2026 23:37:28 GMT",
-    "link": "https://www.polygon.com/brad-pitt-cliff-booth-netflix-streaming-success-december-2026/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.29,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 10,
-    "title": "Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones",
-    "source": "Polygon",
-    "summary": "To prevent AI clones from popping up before launch, an indie studio has published it on Roblox ahead of release.",
-    "date": "Mon, 28 Dec 2026 23:05:24 GMT",
-    "link": "https://www.polygon.com/draw-a-line-roblox-pre-release-ai-clones/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.13,
-      "badge": "danger"
-    },
-    "tags": [
-      "AI"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "One of the Year's Best Indie Games Was Made Largely in 40-Minute Increments",
-    "source": "Polygon",
-    "summary": "Titanium Court developer AP Thomson explains how the quirky indie was built in short spurts that defined its design.",
-    "date": "Mon, 28 Dec 2026 20:46:48 GMT",
-    "link": "https://www.polygon.com/titanium-court-ap-thomson-interview/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.2,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "8 Near-Perfect Thriller Miniseries That Hook You in the First Episode",
-    "source": "Polygon",
-    "summary": "Ripley, Sharp Objects, and The Night Of are taut miniseries that understand the gap between show and tell.",
-    "date": "Mon, 28 Dec 2026 20:42:21 GMT",
-    "link": "https://www.polygon.com/8-near-perfect-thriller-miniseries-instant-hook/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.06,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
-    "source": "PC Gamer",
-    "summary": "Berserk Games' AI statement attempts to address the community's biggest concerns about AI.",
-    "date": "Mon, 28 Dec 2026 22:42:48 +0000",
-    "link": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "AI"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
-    "source": "PC Gamer",
-    "summary": "Sometimes a game can hit all the right notes in a single session.",
-    "date": "Mon, 28 Dec 2026 17:29:20 +0000",
-    "link": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.15,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest",
-    "source": "PC Gamer",
-    "summary": "We've reviewed 205 different products this year. It was definitely not a fallow 12 months.",
-    "date": "Mon, 28 Dec 2026 17:00:00 +0000",
-    "link": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
-    "source": "PC Gamer",
-    "summary": "I'm here for the tech if not fully for the mouse itself.",
-    "date": "Mon, 28 Dec 2026 16:00:00 +0000",
-    "link": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
+    "summary": "This year's best roguelikes experimented with the genre to create run-based games that were unlike anything we've ever played.",
+    "date": "Tue, 29 Dec 2026 14:00:21 GMT",
+    "link": "https://www.polygon.com/best-roguelikes-2026/",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 1.0,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "PlayStation's Controversial 2026 Ended in the Biggest Win Imaginable",
+    "source": "Polygon",
+    "summary": "Sony killed physical games and fumbled Wolverine and Marathon, but with GTA 6 in its pocket, none of it mattered",
+    "date": "Tue, 29 Dec 2026 13:01:20 GMT",
+    "link": "https://www.polygon.com/playstation-sony-2026-gta-6-year-in-review/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.29,
+      "badge": "success"
+    },
+    "tags": [
+      "PlayStation"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "Resident Evil Requiem Producer Wants to Tell the Stories of More Characters From the Franchise",
+    "source": "Polygon",
+    "summary": "Producer Masato Kumazawa envisions a future where the stories of new characters bring out the appeal of Resident Evil.",
+    "date": "Tue, 29 Dec 2026 11:00:20 GMT",
+    "link": "https://www.polygon.com/resident-evil-requiem-producer-new-characters/",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.19,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "Disney Is in Danger of Wasting One of Its Biggest TV Wins of 2026",
+    "source": "Polygon",
+    "summary": "The Muppet Show special frokm February 2026 was a huge success, so why hasn't Disney greenlit a reboot yet?",
+    "date": "Tue, 29 Dec 2026 09:00:20 GMT",
+    "link": "https://www.polygon.com/the-muppet-show-2026-special-reboot-announcement/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.34,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
+    "source": "PC Gamer",
+    "summary": "*in private, off-the-record conversations only.",
+    "date": "Tue, 29 Dec 2026 14:00:00 +0000",
+    "link": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.17,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
+    "source": "PC Gamer",
+    "summary": "Its greatest achievement is taking the hassle out of virtual reality.",
+    "date": "Tue, 29 Dec 2026 14:00:00 +0000",
+    "link": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 1.0,
+      "badge": "success"
+    },
+    "tags": [
+      "Steam"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "PC Gamer survival sicko Christopher Livingston's top 10 games of the year",
+    "source": "PC Gamer",
+    "summary": "Note that not all of them came out in 2026, most of them aren't actually in the survival genre, and a couple aren't even videogames.",
+    "date": "Tue, 29 Dec 2026 13:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/pc-gamer-survival-dweeb-christopher-livingstons-top-10-games-of-the-year/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.33,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 16,
+    "title": "PC Gamer Hardware Awards: The best gaming mouse of 2026 is... the Razer Viper V4 Pro",
+    "source": "PC Gamer",
+    "summary": "There are plenty of contenders for the best gaming mouse released this year, but this Razer one is almost flawless.",
+    "date": "Tue, 29 Dec 2026 12:00:00 +0000",
+    "link": "https://www.pcgamer.com/hardware/gaming-mice/pc-gamer-hardware-awards-the-best-gaming-mouse-of-2026-is-the-razer-viper-v4-pro/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 1.0,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -296,8 +297,8 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -348,8 +349,8 @@
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   }
