@@ -1,14 +1,14 @@
 [
   {
     "id": 1,
-    "title": "Cole Young Actor Suggests Mortal Kombat 3 News Is Coming Early 2027, Teases 'A Lot of New Characters'",
+    "title": "Dave Filoni Insists Returning to Clone Wars and Rebels Characters Doesn't Mean Star Wars Is Playing It Safe",
     "source": "IGN",
-    "summary": "We may have just got our first confirmation that Mortal Kombat 3 is happening, following a debate around the performance of the second film earlier this year.",
-    "date": "Tue, 29 Dec 2026 12:29:54 +0000",
-    "link": "https://www.ign.com/articles/mortal-kombat-3-movie-script-finishes-reveal-2027",
+    "summary": "Star Wars boss Dave Filoni doesn't agree with critics who think the franchise relies too heavily on old characters and stories.",
+    "date": "Tue, 29 Dec 2026 21:16:13 +0000",
+    "link": "https://www.ign.com/articles/dave-filoni-insists-returning-to-clone-wars-and-rebels-characters-doesnt-mean-star-wars-is-playing-it-safe",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.08,
+      "score": 0.1,
       "badge": "info"
     },
     "tags": [
@@ -19,15 +19,15 @@
   },
   {
     "id": 2,
-    "title": "Cailee Spaeny Calls Elden Ring Movie 'Lynchian' and Compares the Game to a Hieronymous Bosch Painting",
+    "title": "Marvel Is Encouraging Repeat Viewings of Avengers: Doomsday Thanks to New Director's Commentary",
     "source": "IGN",
-    "summary": "Cailee Spaeny (Beef Season 2) recently spoke about her long-running working relationship with Alex Garland, the director behind the upcoming Elden Ring movie.",
-    "date": "Tue, 29 Dec 2026 11:42:54 +0000",
-    "link": "https://www.ign.com/articles/cailee-spaeny-calls-elden-ring-movie-lynchian",
+    "summary": "Marvel has given fans a reason to see Avengers: Doomsday again, as it is releasing a director's commentary track that you can listen to in theaters.",
+    "date": "Tue, 29 Dec 2026 19:54:30 +0000",
+    "link": "https://www.ign.com/articles/marvel-is-encouraging-repeat-viewings-of-avengers-doomsday-thanks-to-new-directors-commentary",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.27,
-      "badge": "danger"
+      "label": "Positive / Hype",
+      "score": 0.17,
+      "badge": "success"
     },
     "tags": [
       "News",
@@ -37,32 +37,31 @@
   },
   {
     "id": 3,
-    "title": "Fresh Pokémon Winds and Waves Leak Sparks Debate About Combat System Despite Appearing to Come From a Years Old Build",
+    "title": "Zelda Ocarina of Time Remake Map and Guide Update: Have You Really Reached 100%?",
     "source": "IGN",
-    "summary": "Pokémon fans are reacting to fresh Winds and Waves leaks that were shared online over the holidays, although they revolve around an old build of the game.",
-    "date": "Tue, 29 Dec 2026 11:34:51 +0000",
-    "link": "https://www.ign.com/articles/pokemon-winds-and-waves-gameplay-leak-controversy",
+    "summary": "",
+    "date": "Tue, 29 Dec 2026 19:30:00 +0000",
+    "link": "https://www.ign.com/articles/zelda-ocarina-of-time-remake-map-and-guide-update-have-you-really-reached-100",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.08,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.2,
+      "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Remake"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "Astartes 2 Was the Most Anticipated Warhammer 40,000 Animation of All Time, So Why Did It Fall So Flat?",
+    "title": "Save 56% Off the Massive 2026 98\" TCL QM8L 4K TV With Super Quantum Dot Technology",
     "source": "IGN",
-    "summary": "Astartes 2 was the most anticipated Warhammer 40,000 animation of all time, so why did it fall so flat?",
-    "date": "Tue, 29 Dec 2026 11:01:16 +0000",
-    "link": "https://www.ign.com/articles/astartes-2-was-the-most-anticipated-warhammer-40000-animation-of-all-time-so-why-did-it-fall-so-flat",
+    "summary": "If you're aiming for a near 100\" scren size, this is one of the best TVs you can get.",
+    "date": "Tue, 29 Dec 2026 19:00:00 +0000",
+    "link": "https://www.ign.com/articles/tcl-qm8l-sqd-mini-led-tv-deal-december-2026",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.24,
+      "score": 0.36,
       "badge": "success"
     },
     "tags": [
@@ -73,6 +72,59 @@
   },
   {
     "id": 5,
+    "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
+    "source": "Eurogamer",
+    "summary": "The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI. Read more...",
+    "date": "Tue, 29 Dec 2026 15:52:10 +0000",
+    "link": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.05,
+      "badge": "info"
+    },
+    "tags": [
+      "Steam",
+      "AI"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
+    "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+    "source": "Eurogamer",
+    "summary": "An actor who worked on GTA 6 is suing Rockstar Games, claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor. Read more...",
+    "date": "Tue, 29 Dec 2026 15:14:20 +0000",
+    "link": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.17,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
+    "source": "Eurogamer",
+    "summary": "Konami has confirmed it hopes to extend its Silent Hill revival with \"second and third waves\" of games. Read more...",
+    "date": "Tue, 29 Dec 2026 14:30:30 +0000",
+    "link": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.15,
+      "badge": "success"
+    },
+    "tags": [
+      "Remake"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
     "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
     "source": "Eurogamer",
     "summary": "PlayStation UK has found itself corrected by its own returns policy after telling fans it's okay to throw away their PS5 boxes. Read more...",
@@ -89,15 +141,15 @@
     "read_time": "1 min read"
   },
   {
-    "id": 6,
-    "title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
-    "source": "Eurogamer",
-    "summary": "Game Freak has revealed development on Pokémon Winds and Waves is \"still going strong\" but did not firm up either game's existing 2027 window. Read more...",
-    "date": "Mon, 28 Dec 2026 12:20:10 +0000",
-    "link": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+    "id": 9,
+    "title": "Every kid had this experience",
+    "source": "Polygon",
+    "summary": "Sometimes you just want to be included.",
+    "date": "Tue, 29 Dec 2026 21:51:07 GMT",
+    "link": "https://www.polygon.com/video/every-kid-had-this-experience/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.04,
+      "score": 0.0,
       "badge": "info"
     },
     "tags": [
@@ -107,86 +159,15 @@
     "read_time": "1 min read"
   },
   {
-    "id": 7,
-    "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
-    "source": "Eurogamer",
-    "summary": "It's happening: Kingdom Hearts 4 co-director Tai Yasue has confirmed that 2027 will be the year the hugely anticipated game will finally launch. Read more...",
-    "date": "Mon, 28 Dec 2026 10:59:30 +0000",
-    "link": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.18,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
-    "source": "Eurogamer",
-    "summary": "Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games. Read more...",
-    "date": "Thu, 24 Dec 2026 12:41:10 +0000",
-    "link": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.23,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 9,
-    "title": "The Best Roguelikes of 2026",
-    "source": "Polygon",
-    "summary": "This year's best roguelikes experimented with the genre to create run-based games that were unlike anything we've ever played.",
-    "date": "Tue, 29 Dec 2026 14:00:21 GMT",
-    "link": "https://www.polygon.com/best-roguelikes-2026/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 1.0,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 10,
-    "title": "PlayStation's Controversial 2026 Ended in the Biggest Win Imaginable",
+    "title": "Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming",
     "source": "Polygon",
-    "summary": "Sony killed physical games and fumbled Wolverine and Marathon, but with GTA 6 in its pocket, none of it mattered",
-    "date": "Tue, 29 Dec 2026 13:01:20 GMT",
-    "link": "https://www.polygon.com/playstation-sony-2026-gta-6-year-in-review/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.29,
-      "badge": "success"
-    },
-    "tags": [
-      "PlayStation"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "Resident Evil Requiem Producer Wants to Tell the Stories of More Characters From the Franchise",
-    "source": "Polygon",
-    "summary": "Producer Masato Kumazawa envisions a future where the stories of new characters bring out the appeal of Resident Evil.",
-    "date": "Tue, 29 Dec 2026 11:00:20 GMT",
-    "link": "https://www.polygon.com/resident-evil-requiem-producer-new-characters/",
+    "summary": "Tom Holland's Uncharted movie is leaving Hulu soon, so here's what to know before it goes and where you can rent the video game adaptation afterward.",
+    "date": "Tue, 29 Dec 2026 20:06:31 GMT",
+    "link": "https://www.polygon.com/uncharted-movie-leaving-hulu-january-2027/",
     "sentiment": {
       "label": "Critical / Mixed",
-      "score": -0.19,
+      "score": -0.4,
       "badge": "danger"
     },
     "tags": [
@@ -196,15 +177,33 @@
     "read_time": "1 min read"
   },
   {
-    "id": 12,
-    "title": "Disney Is in Danger of Wasting One of Its Biggest TV Wins of 2026",
+    "id": 11,
+    "title": "Pokémon Go 'New Year's 2027' event and Timed Research guide",
     "source": "Polygon",
-    "summary": "The Muppet Show special frokm February 2026 was a huge success, so why hasn't Disney greenlit a reboot yet?",
-    "date": "Tue, 29 Dec 2026 09:00:20 GMT",
-    "link": "https://www.polygon.com/the-muppet-show-2026-special-reboot-announcement/",
+    "summary": "Should you choose Aipom, Abra, or Popplio for the Pokémon Go \"New Year's 2027\" event Timed Research? We detail the rewards in our guide.",
+    "date": "Tue, 29 Dec 2026 18:58:43 GMT",
+    "link": "https://www.polygon.com/pokemon-go-new-years-2027-timed-research-aipom-abra-popplio/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.34,
+      "score": 0.14,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "Visionquest Showrunner Says He’s Far From Done With Marvel",
+    "source": "Polygon",
+    "summary": "VisionQuest showrunner Terry Matalas teases more Marvel projects on the horizon in a post-Doomsday MCU",
+    "date": "Tue, 29 Dec 2026 18:46:58 GMT",
+    "link": "https://www.polygon.com/visionquest-showrunner-teases-more-marvel-projects-terry-matalas/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.3,
       "badge": "success"
     },
     "tags": [
@@ -215,33 +214,15 @@
   },
   {
     "id": 13,
-    "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
+    "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
     "source": "PC Gamer",
-    "summary": "*in private, off-the-record conversations only.",
-    "date": "Tue, 29 Dec 2026 14:00:00 +0000",
-    "link": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
+    "summary": "Over 35,000 games released on Steam this year. Where do we go from here?",
+    "date": "Tue, 29 Dec 2026 20:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.17,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
-    "source": "PC Gamer",
-    "summary": "Its greatest achievement is taking the hassle out of virtual reality.",
-    "date": "Tue, 29 Dec 2026 14:00:00 +0000",
-    "link": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 1.0,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
       "Steam"
@@ -249,15 +230,33 @@
     "read_time": "1 min read"
   },
   {
-    "id": 15,
-    "title": "PC Gamer survival sicko Christopher Livingston's top 10 games of the year",
+    "id": 14,
+    "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
     "source": "PC Gamer",
-    "summary": "Note that not all of them came out in 2026, most of them aren't actually in the survival genre, and a couple aren't even videogames.",
-    "date": "Tue, 29 Dec 2026 13:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/pc-gamer-survival-dweeb-christopher-livingstons-top-10-games-of-the-year/",
+    "summary": "I am altering the deal, pray I don't alter it any further.",
+    "date": "Tue, 29 Dec 2026 18:56:30 +0000",
+    "link": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "AI",
+      "PlayStation"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "GTA 6 just made me love Crimson Desert even more",
+    "source": "PC Gamer",
+    "summary": "Pywel is just fantasy Florida.",
+    "date": "Tue, 29 Dec 2026 18:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.33,
+      "score": 0.5,
       "badge": "success"
     },
     "tags": [
@@ -268,15 +267,15 @@
   },
   {
     "id": 16,
-    "title": "PC Gamer Hardware Awards: The best gaming mouse of 2026 is... the Razer Viper V4 Pro",
+    "title": "I've loved a few painfully expensive laptops this year, but the utterly endearing Framework 13 Pro still has hold of my heart",
     "source": "PC Gamer",
-    "summary": "There are plenty of contenders for the best gaming mouse released this year, but this Razer one is almost flawless.",
-    "date": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "link": "https://www.pcgamer.com/hardware/gaming-mice/pc-gamer-hardware-awards-the-best-gaming-mouse-of-2026-is-the-razer-viper-v4-pro/",
+    "summary": "There's only one thing I would change… aside from the price.",
+    "date": "Tue, 29 Dec 2026 16:00:00 +0000",
+    "link": "https://www.pcgamer.com/hardware/gaming-laptops/ive-loved-a-few-painfully-expensive-laptops-this-year-but-the-utterly-endearing-framework-13-pro-still-has-hold-of-my-heart/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 1.0,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.1,
+      "badge": "info"
     },
     "tags": [
       "News",
