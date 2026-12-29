@@ -1,72 +1,72 @@
 [
   {
     "id": 1,
-    "title": "PlayStation Tells Fans It's OK to Throw Away PS5 Boxes, Immediately Told Its Own Return Policy Suggests the Opposite",
+    "title": "Sony Takes Down AI-Generated Demon Slayer Movie, Creator Responds",
     "source": "IGN",
-    "summary": "PlayStation is being publicly mocked yet again after one of its official accounts told players it's OK to throw away their PS5 console's box despite Sony's own return policy suggesting the opposite.",
-    "date": "Mon, 28 Dec 2026 08:13:52 +0000",
-    "link": "https://www.ign.com/articles/playstation-tells-fans-its-ok-to-throw-away-ps5-boxes-immediately-told-its-own-return-policy-suggests-the-opposite",
+    "summary": "The creator of a popular AI Demon Slayer movie has spoken out after Sony Pictures stepped in to have the full 103-minute video taken down.",
+    "date": "Mon, 28 Dec 2026 22:55:46 +0000",
+    "link": "https://www.ign.com/articles/sony-takes-down-ai-generated-demon-slayer-movie-creator-responds",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.31,
+      "score": 0.16,
       "badge": "success"
     },
     "tags": [
-      "PlayStation"
+      "AI"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+    "title": "Robert Eggers Has No Interest in a Dark Souls or Bloodborne Movie, Despite Fans Wanting Him to Direct One",
     "source": "IGN",
-    "summary": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\"",
-    "date": "Sun, 27 Dec 2026 23:28:33 +0000",
-    "link": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+    "summary": "Robert Eggers knows you want him to make a Dark Souls or Bloodborne movie, but he's not particularly interested.",
+    "date": "Mon, 28 Dec 2026 22:53:17 +0000",
+    "link": "https://www.ign.com/articles/robert-eggers-has-no-interest-in-a-dark-souls-or-bloodborne-movie-despite-fans-wanting-him-to-direct-one",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.53,
-      "badge": "danger"
+      "label": "Neutral / Informative",
+      "score": -0.08,
+      "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
+    "title": "Harry Potter Series Premiere Conjures 46.8 Million Viewers in First 3 Days, Destroying HBO Records",
     "source": "IGN",
-    "summary": "Doja Cat has apologized to Square Enix after she unleashed a string of posts calling the game company \"pathetic\" and \"embarrassing,\" only to realize she \"got phished by a phony\" link.",
-    "date": "Sun, 27 Dec 2026 21:42:41 +0000",
-    "link": "https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic",
+    "summary": "HBO's Harry Potter series premiere conjured an unbelievable 46.8 million viewers in its first three days, obliterating the network's previous records in the process.",
+    "date": "Mon, 28 Dec 2026 21:37:52 +0000",
+    "link": "https://www.ign.com/articles/harry-potter-series-premiere-conjures-468-million-viewers-in-first-3-days-destroying-hbo-records",
     "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.6,
-      "badge": "danger"
+      "label": "Neutral / Informative",
+      "score": -0.02,
+      "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 4,
-    "title": "Avengers: Doomsday Keeps Top Spot in Theaters at $1.5 Billion Total but Falls Behind Spider-Man in Weekend 2 at the Box Office",
+    "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
     "source": "IGN",
-    "summary": "Avengers: Doomsday kept its top spot in theaters after reaching an estimated $1.5 billion worldwide in its second weekend but has fallen behind the pace set by Spider-Man: Brand New Day earlier this year.",
-    "date": "Sun, 27 Dec 2026 20:27:11 +0000",
-    "link": "https://www.ign.com/articles/avengers-doomsday-keeps-top-spot-in-theaters-at-15-billion-total-but-falls-behind-spider-man-in-weekend-2-at-the-box-office",
+    "summary": "Catch up on the complete first season of Avatar: Seven Havens.",
+    "date": "Mon, 28 Dec 2026 20:45:00 +0000",
+    "link": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.04,
+      "score": 0.09,
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -100,8 +100,8 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -118,8 +118,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -136,152 +136,150 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
-    "title": "Pokémon Pokopia 'Delibird's Gift Swap' event guide",
+    "title": "Brad Pitt's Return to an Oscar-Winning Role Is the Biggest Movie on Netflix Right Now",
     "source": "Polygon",
-    "summary": "Here's how to complete the Pokémon Pokopia \"Delibird's Gift Swap\" event, the full list of rewards and habitats, and how to get gifts",
-    "date": "Mon, 28 Dec 2026 14:55:14 GMT",
-    "link": "https://www.polygon.com/pokemon-pokopia-delibirds-gift-swap-event-christmas-holiday/",
+    "summary": "The Once Upon a Time in Hollywood follow-up starring Brad Pitt has topped Netflix’s movie chart.",
+    "date": "Mon, 28 Dec 2026 23:37:28 GMT",
+    "link": "https://www.polygon.com/brad-pitt-cliff-booth-netflix-streaming-success-december-2026/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.22,
+      "score": 0.29,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 10,
-    "title": "The Best Metroidvanias of 2026",
+    "title": "Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones",
     "source": "Polygon",
-    "summary": "Metroidvania fans had a surprisingly great year in 2026 thanks to a slew of genre-bending adventure games.",
-    "date": "Mon, 28 Dec 2026 14:01:17 GMT",
-    "link": "https://www.polygon.com/best-metroidvanias-2026/",
+    "summary": "To prevent AI clones from popping up before launch, an indie studio has published it on Roblox ahead of release.",
+    "date": "Mon, 28 Dec 2026 23:05:24 GMT",
+    "link": "https://www.polygon.com/draw-a-line-roblox-pre-release-ai-clones/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.67,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.13,
+      "badge": "danger"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "AI"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 11,
-    "title": "Disney Under Fire After Plan Restrictions Block Streaming Away from Home",
+    "title": "One of the Year's Best Indie Games Was Made Largely in 40-Minute Increments",
     "source": "Polygon",
-    "summary": "Disney Plus's 'I'm away' option clashes with the service's single-household policy, rendering it useless.",
-    "date": "Mon, 28 Dec 2026 13:30:24 GMT",
-    "link": "https://www.polygon.com/disney-plus-im-away-request-single-household-controversy/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.5,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "Nintendo Was Practically Invincible in 2026",
-    "source": "Polygon",
-    "summary": "Nintendo had a great second year of Switch 2, with tons of games headlined by Tomodachi Life and the Zelda: Ocarina of Time remake",
-    "date": "Mon, 28 Dec 2026 13:00:18 GMT",
-    "link": "https://www.polygon.com/nintendo-2026-switch-2-year-in-review/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.4,
-      "badge": "success"
-    },
-    "tags": [
-      "Remake",
-      "Nintendo"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
-    "title": "2026 was the year of Deadlock—a high-quality live service antidote, lifted high by the power of fanart",
-    "source": "PC Gamer",
-    "summary": "Never underestimate Ao3.",
-    "date": "Mon, 28 Dec 2026 15:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/moba/2026-was-the-year-of-deadlock-a-high-quality-live-service-antidote-lifted-high-by-the-power-of-fanart/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.15,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 14,
-    "title": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW",
-    "source": "PC Gamer",
-    "summary": "Alienware's again driving down prices and driving up gaming monitor quality. I know. Alienware.",
-    "date": "Mon, 28 Dec 2026 14:00:00 +0000",
-    "link": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.42,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026",
-    "source": "PC Gamer",
-    "summary": "How many Fallout games are in development, and how far along is The Elder Scrolls 6: Sentinel?",
-    "date": "Mon, 28 Dec 2026 14:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026/",
+    "summary": "Titanium Court developer AP Thomson explains how the quirky indie was built in short spurts that defined its design.",
+    "date": "Mon, 28 Dec 2026 20:46:48 GMT",
+    "link": "https://www.polygon.com/titanium-court-ap-thomson-interview/",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.2,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
+    "title": "8 Near-Perfect Thriller Miniseries That Hook You in the First Episode",
+    "source": "Polygon",
+    "summary": "Ripley, Sharp Objects, and The Night Of are taut miniseries that understand the gap between show and tell.",
+    "date": "Mon, 28 Dec 2026 20:42:21 GMT",
+    "link": "https://www.polygon.com/8-near-perfect-thriller-miniseries-instant-hook/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.06,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 13,
+    "title": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
+    "source": "PC Gamer",
+    "summary": "Berserk Games' AI statement attempts to address the community's biggest concerns about AI.",
+    "date": "Mon, 28 Dec 2026 22:42:48 +0000",
+    "link": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "AI"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
+    "source": "PC Gamer",
+    "summary": "Sometimes a game can hit all the right notes in a single session.",
+    "date": "Mon, 28 Dec 2026 17:29:20 +0000",
+    "link": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.15,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
+    "title": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest",
+    "source": "PC Gamer",
+    "summary": "We've reviewed 205 different products this year. It was definitely not a fallow 12 months.",
+    "date": "Mon, 28 Dec 2026 17:00:00 +0000",
+    "link": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 16,
-    "title": "PC Gamer Hardware Awards: The best GPU of 2026 is... the AMD Radeon RX 9070 GRE",
+    "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
     "source": "PC Gamer",
-    "summary": "The best of a bad year.",
-    "date": "Mon, 28 Dec 2026 12:00:00 +0000",
-    "link": "https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre/",
+    "summary": "I'm here for the tech if not fully for the mouse itself.",
+    "date": "Mon, 28 Dec 2026 16:00:00 +0000",
+    "link": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.43,
+      "score": 1.0,
       "badge": "success"
     },
     "tags": [
-      "AMD",
-      "GPU"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -298,8 +296,8 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -350,8 +348,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   }
