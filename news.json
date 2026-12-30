@@ -1,76 +1,131 @@
 [
   {
     "id": 1,
-    "title": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
+    "title": "The Baseus 20,000mAh 45W Power Bank With Dual USB-C Cables Drops to $20.99 After Coupon",
     "source": "IGN",
-    "summary": "One of the more prolific Rockstar fan accounts has been digging through the game’s metadata lately and they believe Rockstar quietly nerfed relationship activity boosts in GTA 6, making it harder to maintain a high relationship level between Jason and Lucia.",
-    "date": "Wed, 30 Dec 2026 12:20:11 +0000",
-    "link": "https://www.ign.com/articles/relationship-level-patch-gta-6",
+    "summary": "Charge and play on the Nintendo Switch 2 or Steam Deck at the same time.",
+    "date": "Wed, 30 Dec 2026 22:00:00 +0000",
+    "link": "https://www.ign.com/articles/baseus-20000mah-45w-power-bank-deal-december-2026",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.03,
+      "score": 0.0,
       "badge": "info"
     },
     "tags": [
-      "Patch"
+      "Nintendo",
+      "Steam"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "The Warhammer 40,000 Community Is Pushing Back Against the Flood of AI-generated Animations",
+    "title": "Save 43% Off This Massive 49\" Samsung OLED G9 144Hz DQHD Gaming Monitor From Amazon",
     "source": "IGN",
-    "summary": "It was inevitable that the AI animations would come for Warhammer 40,000, as they have come for most things, but the community is pushing back.",
-    "date": "Wed, 30 Dec 2026 11:53:41 +0000",
-    "link": "https://www.ign.com/articles/the-warhammer-40000-community-is-pushing-back-against-the-flood-of-ai-generated-animations",
+    "summary": "Equivalent to having two 27\" QHD monitors placed side by side (with no bezel).",
+    "date": "Wed, 30 Dec 2026 21:40:00 +0000",
+    "link": "https://www.ign.com/articles/samsung-oled-g9-gaming-monitor-deal-december-2026",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.12,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
     },
     "tags": [
-      "AI"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "Everything We Know About Alex Garland's Elden Ring Movie — and Our Burning Questions",
+    "title": "Proton’s Holiday Deal Brings Our Favorite VPN Down to Its Lowest Price Yet",
     "source": "IGN",
-    "summary": "We’re getting an Elden Ring movie in 2028 and despite a secretive filming process and very little press from the creatives behind it, there’s actually plenty to deduce about the adaptation from what’s out there. Here's everything we know, and our burning questions.",
-    "date": "Wed, 30 Dec 2026 10:24:09 +0000",
-    "link": "https://www.ign.com/articles/everything-we-know-about-alex-garlands-elden-ring-movie-and-our-burning-questions",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.21,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
-    "source": "IGN",
-    "summary": "GTA 6 fans believe cut content indicates potential single-player DLC expansions. Here's the latest speculation.",
-    "date": "Wed, 30 Dec 2026 09:36:29 +0000",
-    "link": "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
+    "summary": "Get two years for 70% off.",
+    "date": "Wed, 30 Dec 2026 21:35:00 +0000",
+    "link": "https://www.ign.com/articles/proton-black-friday-deal-brings-our-favorite-vpn-down-to-its-lowest-price-yet",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.17,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 4,
+    "title": "Save 43% Off a Sonos Pro-Ject T1 Evo Phono Turntable",
+    "source": "IGN",
+    "summary": "Time to start compiling your video game vinyl LP collection.",
+    "date": "Wed, 30 Dec 2026 21:35:00 +0000",
+    "link": "https://www.ign.com/articles/sonos-pro-ject-t1-evo-phono-turntable-deal-december-2026",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.4,
+      "badge": "danger"
+    },
+    "tags": [
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 5,
+    "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+    "source": "Eurogamer",
+    "summary": "Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks. Read more...",
+    "date": "Wed, 30 Dec 2026 17:12:50 +0000",
+    "link": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.17,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
+    "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
+    "source": "Eurogamer",
+    "summary": "If you have a PlayStation account, Sony can now use your personal information to help develop and train AI, and there's no dedicated way to opt out. Read more...",
+    "date": "Wed, 30 Dec 2026 16:14:20 +0000",
+    "link": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.21,
+      "badge": "success"
+    },
+    "tags": [
+      "AI",
+      "PlayStation"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+    "source": "Eurogamer",
+    "summary": "Valve's Best of 2026 list shows that Steam players spent much of 2026 going back to older games. Read more...",
+    "date": "Wed, 30 Dec 2026 15:01:40 +0000",
+    "link": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.37,
+      "badge": "success"
+    },
+    "tags": [
+      "Steam"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 8,
     "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
     "source": "Eurogamer",
     "summary": "The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI. Read more...",
@@ -82,177 +137,107 @@
       "badge": "info"
     },
     "tags": [
-      "Steam",
-      "AI"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 6,
-    "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
-    "source": "Eurogamer",
-    "summary": "An actor who worked on GTA 6 is suing Rockstar Games, claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor. Read more...",
-    "date": "Tue, 29 Dec 2026 15:14:20 +0000",
-    "link": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.17,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
-    "source": "Eurogamer",
-    "summary": "Konami has confirmed it hopes to extend its Silent Hill revival with \"second and third waves\" of games. Read more...",
-    "date": "Tue, 29 Dec 2026 14:30:30 +0000",
-    "link": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.15,
-      "badge": "success"
-    },
-    "tags": [
-      "Remake"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 8,
-    "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
-    "source": "Eurogamer",
-    "summary": "PlayStation UK has found itself corrected by its own returns policy after telling fans it's okay to throw away their PS5 boxes. Read more...",
-    "date": "Mon, 28 Dec 2026 12:51:00 +0000",
-    "link": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.55,
-      "badge": "success"
-    },
-    "tags": [
-      "PlayStation"
+      "AI",
+      "Steam"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
-    "title": "Xbox Ends 2026 with More Changes, More Drama, and Still No Plan",
+    "title": "All gang hideout locations in GTA 6",
     "source": "Polygon",
-    "summary": "New CEO Asha Sharma's reset sent Halo to Activision and laid off 3,200 people without explaining what comes next",
-    "date": "Wed, 30 Dec 2026 13:00:21 GMT",
-    "link": "https://www.polygon.com/xbox-2026-year-in-review/",
+    "summary": "GTA 6's gang hideouts are your ticket to cash, rare weapons, and standout vehicles. Here's where to find every gang hideout location in GTA 6.",
+    "date": "Wed, 30 Dec 2026 23:04:49 GMT",
+    "link": "https://www.polygon.com/gta-6-gang-hideout-operations-locations/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.28,
+      "score": 0.3,
       "badge": "success"
     },
     "tags": [
-      "Xbox"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 10,
-    "title": "7 Greatest Werewolf Horror Movies of All Time",
+    "title": "The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games",
     "source": "Polygon",
-    "summary": "In honor of Robert Eggers’ Werwulf, we rank the seven greatest werewolf horror movies ever made.",
-    "date": "Wed, 30 Dec 2026 11:00:20 GMT",
-    "link": "https://www.polygon.com/best-werewolf-horror-movies/",
+    "summary": "The Blood of Dawnwalker director Konrad Tomaszkiewicz chats with Polygon about crafting the RPG's controversial time mechanic.",
+    "date": "Wed, 30 Dec 2026 22:47:54 GMT",
+    "link": "https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.4,
+      "score": 0.18,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "RPG"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 11,
-    "title": "5 Hilariously Dark ‘Far Side’ Comics Starring Polar Bears",
+    "title": "Inside the Great Deku Tree dungeon walkthrough in Ocarina of Time",
     "source": "Polygon",
-    "summary": "Gary Larson gave polar bears a wonderfully sinister sense of humor in The Far Side. Here are five of his funniest polar bear comics.",
-    "date": "Wed, 30 Dec 2026 09:00:20 GMT",
-    "link": "https://www.polygon.com/best-far-side-polar-bear-comics/",
+    "summary": "The Great Deku Tree is the first dungeon in The Legend of Zelda: Ocarina of Time. Here's how to complete it and defeat Gohma.",
+    "date": "Wed, 30 Dec 2026 21:18:35 GMT",
+    "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-great-deku-tree-walkthrough-fairy-slingshot/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.1,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.49,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 12,
-    "title": "6 Modern Fantasy Books That Rival The Lord of the Rings",
+    "title": "Matt Damon's Blockbuster Space Survival Story Is About to Leave Free Streaming",
     "source": "Polygon",
-    "summary": "From Brandon Sanderson's sprawling epics to ambitious new fantasy worlds, these six series give The Lord of the Rings a run for its money.",
-    "date": "Wed, 30 Dec 2026 04:03:42 GMT",
-    "link": "https://www.polygon.com/6-modern-fantasy-books-like-lord-of-the-rings/",
+    "summary": "Matt Damon's The Martian is about to leave Tubi, giving you one last chance to stream Ridley Scott's space survival hit for free.",
+    "date": "Wed, 30 Dec 2026 19:49:05 GMT",
+    "link": "https://www.polygon.com/the-martian-matt-damon-leaving-tubi-january-2027/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.2,
+      "score": 0.27,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 13,
-    "title": "PC Gamer Hardware Awards: The best webcam of 2026 is... the Yololiv Yolocam S3",
+    "title": "My favorite game of 2026 looks like it comes from 1996",
     "source": "PC Gamer",
-    "summary": "A webcam you could easily shoot a video on.",
-    "date": "Wed, 30 Dec 2026 12:00:00 +0000",
-    "link": "https://www.pcgamer.com/hardware/webcams/pc-gamer-hardware-awards-the-best-webcam-of-2026-is-the-yololiv-yolocam-s3/",
+    "summary": "Underkeep brings the feeling of classic dungeon crawlers into the 21st century.",
+    "date": "Wed, 30 Dec 2026 16:19:33 +0000",
+    "link": "https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.72,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": 0.07,
+      "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 14,
-    "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
+    "title": "The definition of a PC is changing, and I don't mind",
     "source": "PC Gamer",
-    "summary": "Patrick Gibson talks being Bond in videogame form.",
-    "date": "Tue, 29 Dec 2026 23:07:14 +0000",
-    "link": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.33,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
-    "source": "PC Gamer",
-    "summary": "Over 35,000 games released on Steam this year. Where do we go from here?",
-    "date": "Tue, 29 Dec 2026 20:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
+    "summary": "Linux, Arm, Proton, the Steam Frame, RTX Spark… heck, Apple even slapped a keyboard on a phone chip and called it a laptop this year.",
+    "date": "Wed, 30 Dec 2026 16:19:01 +0000",
+    "link": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.0,
@@ -264,25 +249,59 @@
     "read_time": "1 min read"
   },
   {
-    "id": 16,
-    "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+    "id": 15,
+    "title": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game",
     "source": "PC Gamer",
-    "summary": "I am altering the deal, pray I don't alter it any further.",
-    "date": "Tue, 29 Dec 2026 18:56:30 +0000",
-    "link": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+    "summary": "The 2025 'MMO massacre' is still being felt.",
+    "date": "Wed, 30 Dec 2026 16:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.0,
+      "score": 0.02,
       "badge": "info"
     },
     "tags": [
-      "PlayStation",
-      "AI"
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 16,
+    "title": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026",
+    "source": "PC Gamer",
+    "summary": "It's 9 cozy games and one RPG that may be one of the least cozy things of the entire year.",
+    "date": "Wed, 30 Dec 2026 15:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.07,
+      "badge": "info"
+    },
+    "tags": [
+      "RPG"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 17,
+    "title": "PlayStation Plus Free Games For January 2027 Revealed",
+    "source": "GameSpot",
+    "summary": "PlayStation has revealed this month's batch of free games for PlayStation Plus subscribers. All PS Plus members will be able to claim four freebies starting January 5--Ghost of Yotei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter. If you haven't claimed December...",
+    "date": "Wed, 30 Dec 2026 10:19:01 +0000",
+    "link": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.33,
+      "badge": "success"
+    },
+    "tags": [
+      "PlayStation"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 18,
     "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
     "source": "GameSpot",
     "summary": "The Epic Games Store continues to give away a free game each week, and this week's offering is another nice find at a price that can't be beat. Every Thursday at 8 AM PT / 11 AM ET, Epic offers at least one free PC game (and sometimes even as many as two or three). All you need to do to claim the fr...",
@@ -294,13 +313,13 @@
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 18,
+    "id": 19,
     "title": "The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals",
     "source": "GameSpot",
     "summary": "While most people are taking the week off for some festive fun, Nintendo dropped a new Direct themed entirely around its upcoming The Legend of Zelda movie. This is the first live-action Nintendo adaptation since the infamous 1993 Super Mario Bros. Movie, and it's being directed by Wes Ball.\nIn case...",
@@ -317,7 +336,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 19,
+    "id": 20,
     "title": "BioShock Creator Was Asked About Things He’d Fix In Remake, But He’s Not Very Involved",
     "source": "GameSpot",
     "summary": "A BioShock remake was announced at The Game Awards, and one of the questions people had was if the franchise's creator, Ken Levine, is involved. \nHe told IGN that he's not, though he was asked for his input. Levine said he had a 30-minute discussion with people at BioShock publisher 2K, during which...",
@@ -330,24 +349,6 @@
     },
     "tags": [
       "Remake"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 20,
-    "title": "A Lot Went Into Making Onimusha: Way Of The Sword Sound So Good",
-    "source": "GameSpot",
-    "summary": "Onimusha: Way of the Sword is a fantastic game, capturing a spot on GameSpot's top 10 list for 2026 and garnering plenty of acclaim around the industry. Much of the praise has been directed at the game's sword-combat mechanics thus far, but the way Onimusha uses sound also plays a key role in bringi...",
-    "date": "Mon, 21 Dec 2026 19:18:01 +0000",
-    "link": "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.19,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
     ],
     "read_time": "1 min read"
   }
