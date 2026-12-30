@@ -1,6 +1,42 @@
 [
   {
     "id": 1,
+    "title": "Michael C. Hall Had to Stop Watching Dexter: Original Sin Because It Was 'Weird' to See Someone Imitating Him",
+    "source": "IGN",
+    "summary": "Dexter actor Michael C. Hall has revealed that he stopped watching prequel series Dexter: Original Sin because it was too \"weird\" to see someone else imitating him.",
+    "date": "Tue, 29 Dec 2026 23:38:26 +0000",
+    "link": "https://www.ign.com/articles/michael-c-hall-had-to-stop-watching-dexter-original-sin-because-it-was-weird-to-see-someone-imitating-him",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.06,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
+    "title": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness",
+    "source": "IGN",
+    "summary": "Court documents have shone new light on actor George Anthony Richardson's lawsuit with Rockstar Games over the character Boobie Ike in GTA 6.",
+    "date": "Tue, 29 Dec 2026 23:22:11 +0000",
+    "link": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.27,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
     "title": "Dave Filoni Insists Returning to Clone Wars and Rebels Characters Doesn't Mean Star Wars Is Playing It Safe",
     "source": "IGN",
     "summary": "Star Wars boss Dave Filoni doesn't agree with critics who think the franchise relies too heavily on old characters and stories.",
@@ -12,13 +48,13 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 2,
+    "id": 4,
     "title": "Marvel Is Encouraging Repeat Viewings of Avengers: Doomsday Thanks to New Director's Commentary",
     "source": "IGN",
     "summary": "Marvel has given fans a reason to see Avengers: Doomsday again, as it is releasing a director's commentary track that you can listen to in theaters.",
@@ -30,43 +66,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "Zelda Ocarina of Time Remake Map and Guide Update: Have You Really Reached 100%?",
-    "source": "IGN",
-    "summary": "",
-    "date": "Tue, 29 Dec 2026 19:30:00 +0000",
-    "link": "https://www.ign.com/articles/zelda-ocarina-of-time-remake-map-and-guide-update-have-you-really-reached-100",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.2,
-      "badge": "success"
-    },
-    "tags": [
-      "Remake"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "Save 56% Off the Massive 2026 98\" TCL QM8L 4K TV With Super Quantum Dot Technology",
-    "source": "IGN",
-    "summary": "If you're aiming for a near 100\" scren size, this is one of the best TVs you can get.",
-    "date": "Tue, 29 Dec 2026 19:00:00 +0000",
-    "link": "https://www.ign.com/articles/tcl-qm8l-sqd-mini-led-tv-deal-december-2026",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.36,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -83,8 +84,8 @@
       "badge": "info"
     },
     "tags": [
-      "Steam",
-      "AI"
+      "AI",
+      "Steam"
     ],
     "read_time": "1 min read"
   },
@@ -101,8 +102,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -142,6 +143,42 @@
   },
   {
     "id": 9,
+    "title": "6 Modern Fantasy Books That Rival The Lord of the Rings",
+    "source": "Polygon",
+    "summary": "From Brandon Sanderson's sprawling epics to ambitious new fantasy worlds, these six series give The Lord of the Rings a run for its money.",
+    "date": "Wed, 30 Dec 2026 04:03:42 GMT",
+    "link": "https://www.polygon.com/6-modern-fantasy-books-like-lord-of-the-rings/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.2,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "5 Hilarious ‘Peanuts’ Comics Starring Snoopy as an Ice Skater",
+    "source": "Polygon",
+    "summary": "In Charles Schulz’s Peanuts comics, Snoopy the dog was portrayed as an expert ice-skater. Here are five great examples",
+    "date": "Wed, 30 Dec 2026 01:00:21 GMT",
+    "link": "https://www.polygon.com/5-best-peanuts-snoopy-ice-skating/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.65,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
     "title": "Every kid had this experience",
     "source": "Polygon",
     "summary": "Sometimes you just want to be included.",
@@ -153,13 +190,13 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 10,
+    "id": 12,
     "title": "Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming",
     "source": "Polygon",
     "summary": "Tom Holland's Uncharted movie is leaving Hulu soon, so here's what to know before it goes and where you can rent the video game adaptation afterward.",
@@ -171,49 +208,31 @@
       "badge": "danger"
     },
     "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "Pokémon Go 'New Year's 2027' event and Timed Research guide",
-    "source": "Polygon",
-    "summary": "Should you choose Aipom, Abra, or Popplio for the Pokémon Go \"New Year's 2027\" event Timed Research? We detail the rewards in our guide.",
-    "date": "Tue, 29 Dec 2026 18:58:43 GMT",
-    "link": "https://www.polygon.com/pokemon-go-new-years-2027-timed-research-aipom-abra-popplio/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.14,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "Visionquest Showrunner Says He’s Far From Done With Marvel",
-    "source": "Polygon",
-    "summary": "VisionQuest showrunner Terry Matalas teases more Marvel projects on the horizon in a post-Doomsday MCU",
-    "date": "Tue, 29 Dec 2026 18:46:58 GMT",
-    "link": "https://www.polygon.com/visionquest-showrunner-teases-more-marvel-projects-terry-matalas/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.3,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 13,
+    "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
+    "source": "PC Gamer",
+    "summary": "Patrick Gibson talks being Bond in videogame form.",
+    "date": "Tue, 29 Dec 2026 23:07:14 +0000",
+    "link": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.33,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
     "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
     "source": "PC Gamer",
     "summary": "Over 35,000 games released on Steam this year. Where do we go from here?",
@@ -230,7 +249,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
+    "id": 15,
     "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
     "source": "PC Gamer",
     "summary": "I am altering the deal, pray I don't alter it any further.",
@@ -248,7 +267,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 15,
+    "id": 16,
     "title": "GTA 6 just made me love Crimson Desert even more",
     "source": "PC Gamer",
     "summary": "Pywel is just fantasy Florida.",
@@ -260,26 +279,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "I've loved a few painfully expensive laptops this year, but the utterly endearing Framework 13 Pro still has hold of my heart",
-    "source": "PC Gamer",
-    "summary": "There's only one thing I would change… aside from the price.",
-    "date": "Tue, 29 Dec 2026 16:00:00 +0000",
-    "link": "https://www.pcgamer.com/hardware/gaming-laptops/ive-loved-a-few-painfully-expensive-laptops-this-year-but-the-utterly-endearing-framework-13-pro-still-has-hold-of-my-heart/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.1,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -296,8 +297,8 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -348,8 +349,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   }
