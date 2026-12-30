@@ -1,51 +1,49 @@
 [
   {
     "id": 1,
-    "title": "Michael C. Hall Had to Stop Watching Dexter: Original Sin Because It Was 'Weird' to See Someone Imitating Him",
+    "title": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
     "source": "IGN",
-    "summary": "Dexter actor Michael C. Hall has revealed that he stopped watching prequel series Dexter: Original Sin because it was too \"weird\" to see someone else imitating him.",
-    "date": "Tue, 29 Dec 2026 23:38:26 +0000",
-    "link": "https://www.ign.com/articles/michael-c-hall-had-to-stop-watching-dexter-original-sin-because-it-was-weird-to-see-someone-imitating-him",
+    "summary": "One of the more prolific Rockstar fan accounts has been digging through the game’s metadata lately and they believe Rockstar quietly nerfed relationship activity boosts in GTA 6, making it harder to maintain a high relationship level between Jason and Lucia.",
+    "date": "Wed, 30 Dec 2026 12:20:11 +0000",
+    "link": "https://www.ign.com/articles/relationship-level-patch-gta-6",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.06,
+      "score": -0.03,
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "Patch"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness",
+    "title": "The Warhammer 40,000 Community Is Pushing Back Against the Flood of AI-generated Animations",
     "source": "IGN",
-    "summary": "Court documents have shone new light on actor George Anthony Richardson's lawsuit with Rockstar Games over the character Boobie Ike in GTA 6.",
-    "date": "Tue, 29 Dec 2026 23:22:11 +0000",
-    "link": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
+    "summary": "It was inevitable that the AI animations would come for Warhammer 40,000, as they have come for most things, but the community is pushing back.",
+    "date": "Wed, 30 Dec 2026 11:53:41 +0000",
+    "link": "https://www.ign.com/articles/the-warhammer-40000-community-is-pushing-back-against-the-flood-of-ai-generated-animations",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.27,
+      "score": 0.12,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "AI"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 3,
-    "title": "Dave Filoni Insists Returning to Clone Wars and Rebels Characters Doesn't Mean Star Wars Is Playing It Safe",
+    "title": "Everything We Know About Alex Garland's Elden Ring Movie — and Our Burning Questions",
     "source": "IGN",
-    "summary": "Star Wars boss Dave Filoni doesn't agree with critics who think the franchise relies too heavily on old characters and stories.",
-    "date": "Tue, 29 Dec 2026 21:16:13 +0000",
-    "link": "https://www.ign.com/articles/dave-filoni-insists-returning-to-clone-wars-and-rebels-characters-doesnt-mean-star-wars-is-playing-it-safe",
+    "summary": "We’re getting an Elden Ring movie in 2028 and despite a secretive filming process and very little press from the creatives behind it, there’s actually plenty to deduce about the adaptation from what’s out there. Here's everything we know, and our burning questions.",
+    "date": "Wed, 30 Dec 2026 10:24:09 +0000",
+    "link": "https://www.ign.com/articles/everything-we-know-about-alex-garlands-elden-ring-movie-and-our-burning-questions",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.1,
-      "badge": "info"
+      "label": "Critical / Mixed",
+      "score": -0.21,
+      "badge": "danger"
     },
     "tags": [
       "Gaming",
@@ -55,11 +53,11 @@
   },
   {
     "id": 4,
-    "title": "Marvel Is Encouraging Repeat Viewings of Avengers: Doomsday Thanks to New Director's Commentary",
+    "title": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
     "source": "IGN",
-    "summary": "Marvel has given fans a reason to see Avengers: Doomsday again, as it is releasing a director's commentary track that you can listen to in theaters.",
-    "date": "Tue, 29 Dec 2026 19:54:30 +0000",
-    "link": "https://www.ign.com/articles/marvel-is-encouraging-repeat-viewings-of-avengers-doomsday-thanks-to-new-directors-commentary",
+    "summary": "GTA 6 fans believe cut content indicates potential single-player DLC expansions. Here's the latest speculation.",
+    "date": "Wed, 30 Dec 2026 09:36:29 +0000",
+    "link": "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.17,
@@ -84,8 +82,8 @@
       "badge": "info"
     },
     "tags": [
-      "AI",
-      "Steam"
+      "Steam",
+      "AI"
     ],
     "read_time": "1 min read"
   },
@@ -143,6 +141,59 @@
   },
   {
     "id": 9,
+    "title": "Xbox Ends 2026 with More Changes, More Drama, and Still No Plan",
+    "source": "Polygon",
+    "summary": "New CEO Asha Sharma's reset sent Halo to Activision and laid off 3,200 people without explaining what comes next",
+    "date": "Wed, 30 Dec 2026 13:00:21 GMT",
+    "link": "https://www.polygon.com/xbox-2026-year-in-review/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.28,
+      "badge": "success"
+    },
+    "tags": [
+      "Xbox"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "7 Greatest Werewolf Horror Movies of All Time",
+    "source": "Polygon",
+    "summary": "In honor of Robert Eggers’ Werwulf, we rank the seven greatest werewolf horror movies ever made.",
+    "date": "Wed, 30 Dec 2026 11:00:20 GMT",
+    "link": "https://www.polygon.com/best-werewolf-horror-movies/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.4,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "5 Hilariously Dark ‘Far Side’ Comics Starring Polar Bears",
+    "source": "Polygon",
+    "summary": "Gary Larson gave polar bears a wonderfully sinister sense of humor in The Far Side. Here are five of his funniest polar bear comics.",
+    "date": "Wed, 30 Dec 2026 09:00:20 GMT",
+    "link": "https://www.polygon.com/best-far-side-polar-bear-comics/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.1,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
     "title": "6 Modern Fantasy Books That Rival The Lord of the Rings",
     "source": "Polygon",
     "summary": "From Brandon Sanderson's sprawling epics to ambitious new fantasy worlds, these six series give The Lord of the Rings a run for its money.",
@@ -160,15 +211,15 @@
     "read_time": "1 min read"
   },
   {
-    "id": 10,
-    "title": "5 Hilarious ‘Peanuts’ Comics Starring Snoopy as an Ice Skater",
-    "source": "Polygon",
-    "summary": "In Charles Schulz’s Peanuts comics, Snoopy the dog was portrayed as an expert ice-skater. Here are five great examples",
-    "date": "Wed, 30 Dec 2026 01:00:21 GMT",
-    "link": "https://www.polygon.com/5-best-peanuts-snoopy-ice-skating/",
+    "id": 13,
+    "title": "PC Gamer Hardware Awards: The best webcam of 2026 is... the Yololiv Yolocam S3",
+    "source": "PC Gamer",
+    "summary": "A webcam you could easily shoot a video on.",
+    "date": "Wed, 30 Dec 2026 12:00:00 +0000",
+    "link": "https://www.pcgamer.com/hardware/webcams/pc-gamer-hardware-awards-the-best-webcam-of-2026-is-the-yololiv-yolocam-s3/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.65,
+      "score": 0.72,
       "badge": "success"
     },
     "tags": [
@@ -178,43 +229,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 11,
-    "title": "Every kid had this experience",
-    "source": "Polygon",
-    "summary": "Sometimes you just want to be included.",
-    "date": "Tue, 29 Dec 2026 21:51:07 GMT",
-    "link": "https://www.polygon.com/video/every-kid-had-this-experience/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming",
-    "source": "Polygon",
-    "summary": "Tom Holland's Uncharted movie is leaving Hulu soon, so here's what to know before it goes and where you can rent the video game adaptation afterward.",
-    "date": "Tue, 29 Dec 2026 20:06:31 GMT",
-    "link": "https://www.polygon.com/uncharted-movie-leaving-hulu-january-2027/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.4,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 13,
+    "id": 14,
     "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
     "source": "PC Gamer",
     "summary": "Patrick Gibson talks being Bond in videogame form.",
@@ -232,7 +247,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
+    "id": 15,
     "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
     "source": "PC Gamer",
     "summary": "Over 35,000 games released on Steam this year. Where do we go from here?",
@@ -249,7 +264,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 15,
+    "id": 16,
     "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
     "source": "PC Gamer",
     "summary": "I am altering the deal, pray I don't alter it any further.",
@@ -261,26 +276,8 @@
       "badge": "info"
     },
     "tags": [
-      "AI",
-      "PlayStation"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "GTA 6 just made me love Crimson Desert even more",
-    "source": "PC Gamer",
-    "summary": "Pywel is just fantasy Florida.",
-    "date": "Tue, 29 Dec 2026 18:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.5,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
+      "PlayStation",
+      "AI"
     ],
     "read_time": "1 min read"
   },
