@@ -1,292 +1,311 @@
 [
   {
     "id": 1,
-    "title": "What if the Emperor Actually Woke Up? We Asked 3 Warhammer 40,000 Lore Experts What That Might Look Like, and What Might Happen Next",
+    "title": "Look Back Review",
     "source": "IGN",
-    "summary": "Will the Emperor ever actually wake up? We asked three leading Warhammer 40,000 lore experts.",
-    "date": "Thu, 31 Dec 2026 12:05:24 +0000",
-    "link": "https://www.ign.com/articles/what-if-the-emperor-actually-woke-up-we-asked-3-warhammer-40000-lore-experts-what-that-might-look-like-and-what-might-happen-next",
+    "summary": "Hirokazu Kore-eda adapts Chainsaw Man artist Tatsuki Fujimoto’s most delicate work into a warm hug of a live-action feature film.",
+    "date": "Thu, 31 Dec 2026 21:47:18 +0000",
+    "link": "https://www.ign.com/articles/look-back-live-action-review",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.2,
+      "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 2,
-    "title": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
+    "title": "Baywatch Revival Episode 1 — 'Lost Girl' Review",
     "source": "IGN",
-    "summary": "Michael Jai White, the actor behind GTA 6 musclehead Kordell Grant, has clarified his recent statements where he called video games a waste of time.",
-    "date": "Thu, 31 Dec 2026 11:02:48 +0000",
-    "link": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.13,
-      "badge": "danger"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "India Bans Robert Eggers' Werwulf, Reportedly Due to Depictions of Satanism and Cannibalism",
-    "source": "IGN",
-    "summary": "Robert Eggers makes some nasty films, and that’s why a lot of people love his work. The Indian censor board wasn’t impressed with his latest, though.",
-    "date": "Thu, 31 Dec 2026 10:38:49 +0000",
-    "link": "https://www.ign.com/articles/werwulf-refused-certification-in-india",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.17,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "Pragmata Director Says It's Up to the Player to Decide Whether to Accept Diana as a Real Person, Reveals His Stance",
-    "source": "IGN",
-    "summary": "IGN interviews Pragmata director Cho Yonghee to get fresh details on the making of Capcom's new hit game, and reveals whether he accepts Diana as a real person.",
-    "date": "Thu, 31 Dec 2026 10:14:53 +0000",
-    "link": "https://www.ign.com/articles/pragmata-director-says-its-up-to-the-player-to-decide-whether-to-accept-diana-as-a-real-person-reveals-his-stance",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.09,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 5,
-    "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
-    "source": "Eurogamer",
-    "summary": "Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks. Read more...",
-    "date": "Wed, 30 Dec 2026 17:12:50 +0000",
-    "link": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.17,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 6,
-    "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
-    "source": "Eurogamer",
-    "summary": "If you have a PlayStation account, Sony can now use your personal information to help develop and train AI, and there's no dedicated way to opt out. Read more...",
-    "date": "Wed, 30 Dec 2026 16:14:20 +0000",
-    "link": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.21,
-      "badge": "success"
-    },
-    "tags": [
-      "AI",
-      "PlayStation"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 7,
-    "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
-    "source": "Eurogamer",
-    "summary": "Valve's Best of 2026 list shows that Steam players spent much of 2026 going back to older games. Read more...",
-    "date": "Wed, 30 Dec 2026 15:01:40 +0000",
-    "link": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+    "summary": "The new Baywatch knows why you’d be watching the new Baywatch, earnestly and amusingly delivering a new generation of oh-so beautiful and oh-so heroic people running into danger while wearing red bathing suits.",
+    "date": "Thu, 31 Dec 2026 21:23:09 +0000",
+    "link": "https://www.ign.com/articles/baywatch-revival-episode-1-lost-girl-review",
     "sentiment": {
       "label": "Positive / Hype",
       "score": 0.37,
       "badge": "success"
     },
     "tags": [
-      "Steam"
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
+    "title": "The Lisen 6,800mAh Power Bank and Wall Charger Duo Drops to Just $19.99 With Amazon Coupon",
+    "source": "IGN",
+    "summary": "Power bank, wall charger, and USB cable all in one device.",
+    "date": "Thu, 31 Dec 2026 20:40:00 +0000",
+    "link": "https://www.ign.com/articles/lisen-power-bank-and-wall-charger-duo-deal-december-2026",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 4,
+    "title": "Planning a Trip for 2027? Maya Mobile’s Helpful eSIM Plans Now Can Cater to Single-Destination Trips",
+    "source": "IGN",
+    "summary": "One country, extra savings.",
+    "date": "Thu, 31 Dec 2026 19:10:00 +0000",
+    "link": "https://www.ign.com/articles/maya-mobile-esim-plan-now-caters-to-single-destination-trips",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 5,
+    "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+    "source": "Eurogamer",
+    "summary": "GTA 6 has reportedly sold more than 65 million copies since launch. Read more...",
+    "date": "Thu, 31 Dec 2026 17:24:40 +0000",
+    "link": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.38,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 6,
+    "title": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
+    "source": "Eurogamer",
+    "summary": "Russia has declared Metro 2039 developer 4A Games an \"undesirable\" organisation. Read more...",
+    "date": "Thu, 31 Dec 2026 16:57:30 +0000",
+    "link": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.5,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 7,
+    "title": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027",
+    "source": "Eurogamer",
+    "summary": "GSC Game World has released a cryptic New Year teaser for Stalker 2: Heart of Chornobyl, offering a glimpse of the game's next chapter. Read more...",
+    "date": "Thu, 31 Dec 2026 15:41:00 +0000",
+    "link": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 8,
-    "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
+    "title": "Warren Spector's Thick as Thieves goes open source now that development has ended",
     "source": "Eurogamer",
-    "summary": "The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI. Read more...",
-    "date": "Tue, 29 Dec 2026 15:52:10 +0000",
-    "link": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+    "summary": "Warren Spector's stealth heist game Thick as Thieves has gone open source now developer OtherSide Entertainment has ended active development. Read more...",
+    "date": "Thu, 31 Dec 2026 14:57:00 +0000",
+    "link": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.05,
+      "score": -0.09,
       "badge": "info"
     },
     "tags": [
-      "Steam",
-      "AI"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
-    "title": "9 Gaming New Year's Resolutions You Might Actually Keep in 2027",
+    "title": "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
     "source": "Polygon",
-    "summary": "Stop buying new games (…for the most part) and set a gaming bedtime! These 9 New Year’s resolutions for gamers have a shot at lasting past January",
-    "date": "Thu, 31 Dec 2026 12:00:22 GMT",
-    "link": "https://www.polygon.com/gaming-new-years-resolutions-2027/",
+    "summary": "The Eye of Sauron greets you for the new year in Fortnite Infinite Season 1, but it also points to almighty and precious One Ring.",
+    "date": "Thu, 31 Dec 2026 22:05:32 GMT",
+    "link": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.11,
+      "score": 0.32,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 10,
-    "title": "5 Greatest Fantasy Movies of 2001, Ranked",
+    "title": "The Video Games We Played the Most in 2026",
     "source": "Polygon",
-    "summary": "From The Lord of the Rings and Harry Potter to Spirited Away, these are the five best fantasy movies of 2001, ranked.",
-    "date": "Thu, 31 Dec 2026 11:01:21 GMT",
-    "link": "https://www.polygon.com/best-fantasy-movies-of-2001-ranked/",
+    "summary": "They might not all be the newest games out there, but these are the ones we truly could not get enough of in 2026",
+    "date": "Thu, 31 Dec 2026 22:00:21 GMT",
+    "link": "https://www.polygon.com/most-played-video-games-2026-hours/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.83,
+      "score": 0.25,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 11,
-    "title": "10 Fantasy Books That Are Page-Turners From Start to Finish",
+    "title": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
     "source": "Polygon",
-    "summary": "Mistborn by Brandon Sanderson and Dungeon Crawler Carl by Matt Dinniman are fantasy books you simply can't put down.",
-    "date": "Thu, 31 Dec 2026 10:37:21 GMT",
-    "link": "https://www.polygon.com/fantasy-books-page-turners-start-to-finish/",
+    "summary": "The Blood of Dawnwalker's director spoke with Polygon about creating a new series and life after The Witcher 3.",
+    "date": "Thu, 31 Dec 2026 20:30:21 GMT",
+    "link": "https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.08,
+      "score": 0.06,
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "RPG"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 12,
-    "title": "Magic: The Gathering’s Best and Worst Draft Formats of 2026 Expose a Bigger Problem",
+    "title": "59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic",
     "source": "Polygon",
-    "summary": "2026 had some great MTG sets to draft, like Reality Fracture, but also some total duds like Star Trek, and it all points to one big issue.",
-    "date": "Thu, 31 Dec 2026 10:00:21 GMT",
-    "link": "https://www.polygon.com/mtg-magic-the-gathering-2026-draft-limited-review/",
+    "summary": "Star Trek’s “The Trouble with Tribbles” turns 59 this year, and William Shatner’s comedic performance as Captain Kirk remains as entertaining as ever.",
+    "date": "Thu, 31 Dec 2026 19:30:22 GMT",
+    "link": "https://www.polygon.com/star-trek-trouble-with-tribbles-59th-anniversary/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.19,
+      "score": 0.12,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 13,
-    "title": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
+    "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
     "source": "PC Gamer",
-    "summary": "There's no sugar-coating it, 2026 has been a tough one for PC gaming hardware and most especially PC gamers. But there have been some outstanding hardware releases over the past 12 months.",
-    "date": "Thu, 31 Dec 2026 12:00:00 +0000",
-    "link": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+    "summary": "Thick as Thieves will live on through the community.",
+    "date": "Thu, 31 Dec 2026 22:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.14,
-      "badge": "success"
+      "label": "Critical / Mixed",
+      "score": -0.13,
+      "badge": "danger"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 14,
-    "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+    "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
     "source": "PC Gamer",
-    "summary": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users.",
-    "date": "Thu, 31 Dec 2026 03:06:04 +0000",
-    "link": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+    "summary": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
+    "date": "Thu, 31 Dec 2026 20:43:37 +0000",
+    "link": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.03,
+      "score": 0.09,
       "badge": "info"
     },
     "tags": [
-      "AI"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 15,
-    "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+    "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
     "source": "PC Gamer",
-    "summary": "The mod recreates gig work in Azeroth.",
-    "date": "Wed, 30 Dec 2026 23:15:21 +0000",
-    "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+    "summary": "We haven't seen the mass migration to Linux that many expected.",
+    "date": "Thu, 31 Dec 2026 17:00:00 +0000",
+    "link": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.17,
+      "score": 0.13,
       "badge": "success"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 16,
-    "title": "My favorite game of 2026 looks like it comes from 1996",
+    "title": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
     "source": "PC Gamer",
-    "summary": "Underkeep brings the feeling of classic dungeon crawlers into the 21st century.",
-    "date": "Wed, 30 Dec 2026 16:19:33 +0000",
-    "link": "https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/",
+    "summary": "We do the weird stuff.",
+    "date": "Thu, 31 Dec 2026 14:55:00 +0000",
+    "link": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": 0.07,
+      "score": -0.07,
       "badge": "info"
     },
     "tags": [
-      "Gaming",
-      "News"
+      "News",
+      "Gaming"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 17,
+    "title": "Epic Is Giving Away Payday 3 For Free This Week",
+    "source": "GameSpot",
+    "summary": "The Epic Games Store continues to give away a free game each week, and this week's offering is another nice find at a price that can't be beat. Every Thursday at 8 AM PT / 11 AM ET, Epic offers at least one free PC game (and sometimes even as many as two or three). All you need to do to claim the fr...",
+    "date": "Thu, 18 Jun 2026 15:01:00 +0000",
+    "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.13,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 18,
     "title": "PlayStation Plus Free Games For January 2027 Revealed",
     "source": "GameSpot",
     "summary": "PlayStation has revealed this month's batch of free games for PlayStation Plus subscribers. All PS Plus members will be able to claim four freebies starting January 5--Ghost of Yotei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter. If you haven't claimed December...",
@@ -299,24 +318,6 @@
     },
     "tags": [
       "PlayStation"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 18,
-    "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
-    "source": "GameSpot",
-    "summary": "The Epic Games Store continues to give away a free game each week, and this week's offering is another nice find at a price that can't be beat. Every Thursday at 8 AM PT / 11 AM ET, Epic offers at least one free PC game (and sometimes even as many as two or three). All you need to do to claim the fr...",
-    "date": "Thu, 18 Jun 2026 15:01:00 +0000",
-    "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.1,
-      "badge": "info"
-    },
-    "tags": [
-      "Gaming",
-      "News"
     ],
     "read_time": "1 min read"
   },
