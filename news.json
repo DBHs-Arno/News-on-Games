@@ -1,73 +1,73 @@
 [
   {
     "id": 1,
-    "title": "The Baseus 20,000mAh 100W Power Bank With Dual USB-C Cables Drops to Just $33.29",
+    "title": "What if the Emperor Actually Woke Up? We Asked 3 Warhammer 40,000 Lore Experts What That Might Look Like, and What Might Happen Next",
     "source": "IGN",
-    "summary": "High capacity and high output at an affordable price.",
-    "date": "Thu, 31 Dec 2026 01:15:00 +0000",
-    "link": "https://www.ign.com/articles/baseus-20000mah-100w-power-bank-deal-december-2026",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.16,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 2,
-    "title": "Doctor Doom Actor From Unreleased Fantastic Four Movie Calls for Its Release Following Avengers: Doomsday",
-    "source": "IGN",
-    "summary": "Joseph Culp, the first actor to bring Doctor Doom to life on the big screen, has called on Marvel to officially release the shelved Fantastic Four movie from Roger Corman now that Avengers: Doomsday has hit theaters.",
-    "date": "Thu, 31 Dec 2026 00:06:38 +0000",
-    "link": "https://www.ign.com/articles/doctor-doom-actor-from-unreleased-fantastic-four-movie-calls-for-its-release-following-avengers-doomsday",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.21,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "Pirates of the Caribbean 6 Will Reportedly See Johnny Depp Return as Jack Sparrow in Smaller but 'Essential' Role",
-    "source": "IGN",
-    "summary": "Having made his movie comeback in Ebenezer, Johnny Deep is reportedly in talks to star alongside Margot Robbie in Pirates of the Caribbean 6, but Jack Sparrow's role will be smaller than usual.",
-    "date": "Wed, 30 Dec 2026 22:47:06 +0000",
-    "link": "https://www.ign.com/articles/pirates-of-the-caribbean-6-will-reportedly-see-johnny-depp-return-as-jack-sparrow-in-smaller-but-essential-role",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.05,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "The Baseus 20,000mAh 45W Power Bank With Dual USB-C Cables Drops to $20.99 After Coupon",
-    "source": "IGN",
-    "summary": "Charge and play on the Nintendo Switch 2 or Steam Deck at the same time.",
-    "date": "Wed, 30 Dec 2026 22:00:00 +0000",
-    "link": "https://www.ign.com/articles/baseus-20000mah-45w-power-bank-deal-december-2026",
+    "summary": "Will the Emperor ever actually wake up? We asked three leading Warhammer 40,000 lore experts.",
+    "date": "Thu, 31 Dec 2026 12:05:24 +0000",
+    "link": "https://www.ign.com/articles/what-if-the-emperor-actually-woke-up-we-asked-3-warhammer-40000-lore-experts-what-that-might-look-like-and-what-might-happen-next",
     "sentiment": {
       "label": "Neutral / Informative",
       "score": 0.0,
       "badge": "info"
     },
     "tags": [
-      "Nintendo",
-      "Steam"
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
+    "title": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
+    "source": "IGN",
+    "summary": "Michael Jai White, the actor behind GTA 6 musclehead Kordell Grant, has clarified his recent statements where he called video games a waste of time.",
+    "date": "Thu, 31 Dec 2026 11:02:48 +0000",
+    "link": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
+    "sentiment": {
+      "label": "Critical / Mixed",
+      "score": -0.13,
+      "badge": "danger"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
+    "title": "India Bans Robert Eggers' Werwulf, Reportedly Due to Depictions of Satanism and Cannibalism",
+    "source": "IGN",
+    "summary": "Robert Eggers makes some nasty films, and that’s why a lot of people love his work. The Indian censor board wasn’t impressed with his latest, though.",
+    "date": "Thu, 31 Dec 2026 10:38:49 +0000",
+    "link": "https://www.ign.com/articles/werwulf-refused-certification-in-india",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.17,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 4,
+    "title": "Pragmata Director Says It's Up to the Player to Decide Whether to Accept Diana as a Real Person, Reveals His Stance",
+    "source": "IGN",
+    "summary": "IGN interviews Pragmata director Cho Yonghee to get fresh details on the making of Capcom's new hit game, and reveals whether he accepts Diana as a real person.",
+    "date": "Thu, 31 Dec 2026 10:14:53 +0000",
+    "link": "https://www.ign.com/articles/pragmata-director-says-its-up-to-the-player-to-decide-whether-to-accept-diana-as-a-real-person-reveals-his-stance",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.09,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -84,8 +84,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -102,8 +102,8 @@
       "badge": "success"
     },
     "tags": [
-      "PlayStation",
-      "AI"
+      "AI",
+      "PlayStation"
     ],
     "read_time": "1 min read"
   },
@@ -137,84 +137,103 @@
       "badge": "info"
     },
     "tags": [
-      "AI",
-      "Steam"
+      "Steam",
+      "AI"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
-    "title": "Water Temple dungeon walkthrough in Ocarina of Time",
+    "title": "9 Gaming New Year's Resolutions You Might Actually Keep in 2027",
     "source": "Polygon",
-    "summary": "In this walkthrough, we'll guide you through the Water Temple in Ocarina of Time, including how to beat the boss.",
-    "date": "Wed, 30 Dec 2026 23:24:37 GMT",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-water-temple-dungeon-walkthrough/",
+    "summary": "Stop buying new games (…for the most part) and set a gaming bedtime! These 9 New Year’s resolutions for gamers have a shot at lasting past January",
+    "date": "Thu, 31 Dec 2026 12:00:22 GMT",
+    "link": "https://www.polygon.com/gaming-new-years-resolutions-2027/",
     "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
+      "label": "Positive / Hype",
+      "score": 0.11,
+      "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 10,
-    "title": "All gang hideout locations in GTA 6",
+    "title": "5 Greatest Fantasy Movies of 2001, Ranked",
     "source": "Polygon",
-    "summary": "GTA 6's gang hideouts are your ticket to cash, rare weapons, and standout vehicles. Here's where to find every gang hideout location in GTA 6.",
-    "date": "Wed, 30 Dec 2026 23:04:49 GMT",
-    "link": "https://www.polygon.com/gta-6-gang-hideout-operations-locations/",
+    "summary": "From The Lord of the Rings and Harry Potter to Spirited Away, these are the five best fantasy movies of 2001, ranked.",
+    "date": "Thu, 31 Dec 2026 11:01:21 GMT",
+    "link": "https://www.polygon.com/best-fantasy-movies-of-2001-ranked/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.3,
+      "score": 0.83,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 11,
-    "title": "The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games",
+    "title": "10 Fantasy Books That Are Page-Turners From Start to Finish",
     "source": "Polygon",
-    "summary": "The Blood of Dawnwalker director Konrad Tomaszkiewicz chats with Polygon about crafting the RPG's controversial time mechanic.",
-    "date": "Wed, 30 Dec 2026 22:47:54 GMT",
-    "link": "https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/",
+    "summary": "Mistborn by Brandon Sanderson and Dungeon Crawler Carl by Matt Dinniman are fantasy books you simply can't put down.",
+    "date": "Thu, 31 Dec 2026 10:37:21 GMT",
+    "link": "https://www.polygon.com/fantasy-books-page-turners-start-to-finish/",
     "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.18,
-      "badge": "success"
+      "label": "Neutral / Informative",
+      "score": -0.08,
+      "badge": "info"
     },
     "tags": [
-      "RPG"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 12,
-    "title": "Inside the Great Deku Tree dungeon walkthrough in Ocarina of Time",
+    "title": "Magic: The Gathering’s Best and Worst Draft Formats of 2026 Expose a Bigger Problem",
     "source": "Polygon",
-    "summary": "The Great Deku Tree is the first dungeon in The Legend of Zelda: Ocarina of Time. Here's how to complete it and defeat Gohma.",
-    "date": "Wed, 30 Dec 2026 21:18:35 GMT",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-great-deku-tree-walkthrough-fairy-slingshot/",
+    "summary": "2026 had some great MTG sets to draft, like Reality Fracture, but also some total duds like Star Trek, and it all points to one big issue.",
+    "date": "Thu, 31 Dec 2026 10:00:21 GMT",
+    "link": "https://www.polygon.com/mtg-magic-the-gathering-2026-draft-limited-review/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.49,
+      "score": 0.19,
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 13,
+    "title": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
+    "source": "PC Gamer",
+    "summary": "There's no sugar-coating it, 2026 has been a tough one for PC gaming hardware and most especially PC gamers. But there have been some outstanding hardware releases over the past 12 months.",
+    "date": "Thu, 31 Dec 2026 12:00:00 +0000",
+    "link": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.14,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
     "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
     "source": "PC Gamer",
     "summary": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users.",
@@ -231,7 +250,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
+    "id": 15,
     "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
     "source": "PC Gamer",
     "summary": "The mod recreates gig work in Azeroth.",
@@ -243,13 +262,13 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 15,
+    "id": 16,
     "title": "My favorite game of 2026 looks like it comes from 1996",
     "source": "PC Gamer",
     "summary": "Underkeep brings the feeling of classic dungeon crawlers into the 21st century.",
@@ -261,25 +280,8 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "The definition of a PC is changing, and I don't mind",
-    "source": "PC Gamer",
-    "summary": "Linux, Arm, Proton, the Steam Frame, RTX Spark… heck, Apple even slapped a keyboard on a phone chip and called it a laptop this year.",
-    "date": "Wed, 30 Dec 2026 16:19:01 +0000",
-    "link": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "Steam"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -313,8 +315,8 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
