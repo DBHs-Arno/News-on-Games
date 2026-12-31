@@ -1,6 +1,60 @@
 [
   {
     "id": 1,
+    "title": "The Baseus 20,000mAh 100W Power Bank With Dual USB-C Cables Drops to Just $33.29",
+    "source": "IGN",
+    "summary": "High capacity and high output at an affordable price.",
+    "date": "Thu, 31 Dec 2026 01:15:00 +0000",
+    "link": "https://www.ign.com/articles/baseus-20000mah-100w-power-bank-deal-december-2026",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.16,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 2,
+    "title": "Doctor Doom Actor From Unreleased Fantastic Four Movie Calls for Its Release Following Avengers: Doomsday",
+    "source": "IGN",
+    "summary": "Joseph Culp, the first actor to bring Doctor Doom to life on the big screen, has called on Marvel to officially release the shelved Fantastic Four movie from Roger Corman now that Avengers: Doomsday has hit theaters.",
+    "date": "Thu, 31 Dec 2026 00:06:38 +0000",
+    "link": "https://www.ign.com/articles/doctor-doom-actor-from-unreleased-fantastic-four-movie-calls-for-its-release-following-avengers-doomsday",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.21,
+      "badge": "success"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 3,
+    "title": "Pirates of the Caribbean 6 Will Reportedly See Johnny Depp Return as Jack Sparrow in Smaller but 'Essential' Role",
+    "source": "IGN",
+    "summary": "Having made his movie comeback in Ebenezer, Johnny Deep is reportedly in talks to star alongside Margot Robbie in Pirates of the Caribbean 6, but Jack Sparrow's role will be smaller than usual.",
+    "date": "Wed, 30 Dec 2026 22:47:06 +0000",
+    "link": "https://www.ign.com/articles/pirates-of-the-caribbean-6-will-reportedly-see-johnny-depp-return-as-jack-sparrow-in-smaller-but-essential-role",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.05,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 4,
     "title": "The Baseus 20,000mAh 45W Power Bank With Dual USB-C Cables Drops to $20.99 After Coupon",
     "source": "IGN",
     "summary": "Charge and play on the Nintendo Switch 2 or Steam Deck at the same time.",
@@ -14,60 +68,6 @@
     "tags": [
       "Nintendo",
       "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 2,
-    "title": "Save 43% Off This Massive 49\" Samsung OLED G9 144Hz DQHD Gaming Monitor From Amazon",
-    "source": "IGN",
-    "summary": "Equivalent to having two 27\" QHD monitors placed side by side (with no bezel).",
-    "date": "Wed, 30 Dec 2026 21:40:00 +0000",
-    "link": "https://www.ign.com/articles/samsung-oled-g9-gaming-monitor-deal-december-2026",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.0,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 3,
-    "title": "Proton’s Holiday Deal Brings Our Favorite VPN Down to Its Lowest Price Yet",
-    "source": "IGN",
-    "summary": "Get two years for 70% off.",
-    "date": "Wed, 30 Dec 2026 21:35:00 +0000",
-    "link": "https://www.ign.com/articles/proton-black-friday-deal-brings-our-favorite-vpn-down-to-its-lowest-price-yet",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.17,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 4,
-    "title": "Save 43% Off a Sonos Pro-Ject T1 Evo Phono Turntable",
-    "source": "IGN",
-    "summary": "Time to start compiling your video game vinyl LP collection.",
-    "date": "Wed, 30 Dec 2026 21:35:00 +0000",
-    "link": "https://www.ign.com/articles/sonos-pro-ject-t1-evo-phono-turntable-deal-december-2026",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.4,
-      "badge": "danger"
-    },
-    "tags": [
-      "News",
-      "Gaming"
     ],
     "read_time": "1 min read"
   },
@@ -102,8 +102,8 @@
       "badge": "success"
     },
     "tags": [
-      "AI",
-      "PlayStation"
+      "PlayStation",
+      "AI"
     ],
     "read_time": "1 min read"
   },
@@ -144,6 +144,24 @@
   },
   {
     "id": 9,
+    "title": "Water Temple dungeon walkthrough in Ocarina of Time",
+    "source": "Polygon",
+    "summary": "In this walkthrough, we'll guide you through the Water Temple in Ocarina of Time, including how to beat the boss.",
+    "date": "Wed, 30 Dec 2026 23:24:37 GMT",
+    "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-water-temple-dungeon-walkthrough/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.0,
+      "badge": "info"
+    },
+    "tags": [
+      "News",
+      "Gaming"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
     "title": "All gang hideout locations in GTA 6",
     "source": "Polygon",
     "summary": "GTA 6's gang hideouts are your ticket to cash, rare weapons, and standout vehicles. Here's where to find every gang hideout location in GTA 6.",
@@ -161,7 +179,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 10,
+    "id": 11,
     "title": "The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games",
     "source": "Polygon",
     "summary": "The Blood of Dawnwalker director Konrad Tomaszkiewicz chats with Polygon about crafting the RPG's controversial time mechanic.",
@@ -178,7 +196,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 11,
+    "id": 12,
     "title": "Inside the Great Deku Tree dungeon walkthrough in Ocarina of Time",
     "source": "Polygon",
     "summary": "The Great Deku Tree is the first dungeon in The Legend of Zelda: Ocarina of Time. Here's how to complete it and defeat Gohma.",
@@ -196,15 +214,32 @@
     "read_time": "1 min read"
   },
   {
-    "id": 12,
-    "title": "Matt Damon's Blockbuster Space Survival Story Is About to Leave Free Streaming",
-    "source": "Polygon",
-    "summary": "Matt Damon's The Martian is about to leave Tubi, giving you one last chance to stream Ridley Scott's space survival hit for free.",
-    "date": "Wed, 30 Dec 2026 19:49:05 GMT",
-    "link": "https://www.polygon.com/the-martian-matt-damon-leaving-tubi-january-2027/",
+    "id": 13,
+    "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+    "source": "PC Gamer",
+    "summary": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users.",
+    "date": "Thu, 31 Dec 2026 03:06:04 +0000",
+    "link": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": -0.03,
+      "badge": "info"
+    },
+    "tags": [
+      "AI"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+    "source": "PC Gamer",
+    "summary": "The mod recreates gig work in Azeroth.",
+    "date": "Wed, 30 Dec 2026 23:15:21 +0000",
+    "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
     "sentiment": {
       "label": "Positive / Hype",
-      "score": 0.27,
+      "score": 0.17,
       "badge": "success"
     },
     "tags": [
@@ -214,7 +249,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 13,
+    "id": 15,
     "title": "My favorite game of 2026 looks like it comes from 1996",
     "source": "PC Gamer",
     "summary": "Underkeep brings the feeling of classic dungeon crawlers into the 21st century.",
@@ -232,7 +267,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
+    "id": 16,
     "title": "The definition of a PC is changing, and I don't mind",
     "source": "PC Gamer",
     "summary": "Linux, Arm, Proton, the Steam Frame, RTX Spark… heck, Apple even slapped a keyboard on a phone chip and called it a laptop this year.",
@@ -245,41 +280,6 @@
     },
     "tags": [
       "Steam"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 15,
-    "title": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game",
-    "source": "PC Gamer",
-    "summary": "The 2025 'MMO massacre' is still being felt.",
-    "date": "Wed, 30 Dec 2026 16:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.02,
-      "badge": "info"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026",
-    "source": "PC Gamer",
-    "summary": "It's 9 cozy games and one RPG that may be one of the least cozy things of the entire year.",
-    "date": "Wed, 30 Dec 2026 15:00:00 +0000",
-    "link": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": -0.07,
-      "badge": "info"
-    },
-    "tags": [
-      "RPG"
     ],
     "read_time": "1 min read"
   },
