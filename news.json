@@ -12,8 +12,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -30,8 +30,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -48,8 +48,8 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -66,8 +66,8 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -84,8 +84,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -102,8 +102,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -120,8 +120,8 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -138,13 +138,31 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
     "id": 9,
+    "title": "10 Perfect 'Peanuts' Comics to Help You Ring in the New Year",
+    "source": "Polygon",
+    "summary": "Celebrate New Year’s Day with 10 classic Peanuts comics from Charles Schulz, starring Snoopy, Charlie Brown, Lucy, and the rest of the gang.",
+    "date": "Fri, 01 Jan 2027 05:00:22 GMT",
+    "link": "https://www.polygon.com/best-peanuts-new-years-day-comics/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.36,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
     "title": "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
     "source": "Polygon",
     "summary": "The Eye of Sauron greets you for the new year in Fortnite Infinite Season 1, but it also points to almighty and precious One Ring.",
@@ -156,13 +174,13 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 10,
+    "id": 11,
     "title": "The Video Games We Played the Most in 2026",
     "source": "Polygon",
     "summary": "They might not all be the newest games out there, but these are the ones we truly could not get enough of in 2026",
@@ -174,13 +192,13 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
   {
-    "id": 11,
+    "id": 12,
     "title": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
     "source": "Polygon",
     "summary": "The Blood of Dawnwalker's director spoke with Polygon about creating a new series and life after The Witcher 3.",
@@ -197,24 +215,6 @@
     "read_time": "1 min read"
   },
   {
-    "id": 12,
-    "title": "59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic",
-    "source": "Polygon",
-    "summary": "Star Trek’s “The Trouble with Tribbles” turns 59 this year, and William Shatner’s comedic performance as Captain Kirk remains as entertaining as ever.",
-    "date": "Thu, 31 Dec 2026 19:30:22 GMT",
-    "link": "https://www.polygon.com/star-trek-trouble-with-tribbles-59th-anniversary/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.12,
-      "badge": "success"
-    },
-    "tags": [
-      "News",
-      "Gaming"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 13,
     "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
     "source": "PC Gamer",
@@ -227,8 +227,8 @@
       "badge": "danger"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -245,8 +245,8 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -263,8 +263,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -281,8 +281,8 @@
       "badge": "info"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
@@ -299,8 +299,8 @@
       "badge": "success"
     },
     "tags": [
-      "News",
-      "Gaming"
+      "Gaming",
+      "News"
     ],
     "read_time": "1 min read"
   },
