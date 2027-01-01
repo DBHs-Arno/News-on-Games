@@ -145,6 +145,60 @@
   },
   {
     "id": 9,
+    "title": "BG3's Romances Finally Get a Fan-Demanded Update After 3 Years",
+    "source": "Polygon",
+    "summary": "Romantic Pursuits lets you share a bedroll with your Baldur’s Gate 3 partner during long rests, with approval checks and new companion lines.",
+    "date": "Fri, 01 Jan 2027 14:00:21 GMT",
+    "link": "https://www.polygon.com/baldurs-gate-3-romance-mod-romantic-pursuits/",
+    "sentiment": {
+      "label": "Neutral / Informative",
+      "score": 0.02,
+      "badge": "info"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 10,
+    "title": "The 50 Most Anticipated Games of 2027",
+    "source": "Polygon",
+    "summary": "The most anticipated games of 2027 include new AAA hits like God of War Laufey and FF7 Revelation in addition to plenty of breakout indies.",
+    "date": "Fri, 01 Jan 2027 11:00:21 GMT",
+    "link": "https://www.polygon.com/most-anticipated-games-2027/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.38,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 11,
+    "title": "37 Years Later, 'Calvin and Hobbes' Still Has the Perfect Response to New Year’s Resolutions",
+    "source": "Polygon",
+    "summary": "Two classic Calvin and Hobbes comics from 1989 reveal Bill Watterson’s hilariously cynical take on New Year’s resolutions.",
+    "date": "Fri, 01 Jan 2027 09:00:20 GMT",
+    "link": "https://www.polygon.com/calvin-and-hobbes-new-years-resolutions/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.14,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 12,
     "title": "10 Perfect 'Peanuts' Comics to Help You Ring in the New Year",
     "source": "Polygon",
     "summary": "Celebrate New Year’s Day with 10 classic Peanuts comics from Charles Schulz, starring Snoopy, Charlie Brown, Lucy, and the rest of the gang.",
@@ -162,60 +216,43 @@
     "read_time": "1 min read"
   },
   {
-    "id": 10,
-    "title": "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
-    "source": "Polygon",
-    "summary": "The Eye of Sauron greets you for the new year in Fortnite Infinite Season 1, but it also points to almighty and precious One Ring.",
-    "date": "Thu, 31 Dec 2026 22:05:32 GMT",
-    "link": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.32,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 11,
-    "title": "The Video Games We Played the Most in 2026",
-    "source": "Polygon",
-    "summary": "They might not all be the newest games out there, but these are the ones we truly could not get enough of in 2026",
-    "date": "Thu, 31 Dec 2026 22:00:21 GMT",
-    "link": "https://www.polygon.com/most-played-video-games-2026-hours/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.25,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 12,
-    "title": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
-    "source": "Polygon",
-    "summary": "The Blood of Dawnwalker's director spoke with Polygon about creating a new series and life after The Witcher 3.",
-    "date": "Thu, 31 Dec 2026 20:30:21 GMT",
-    "link": "https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/",
-    "sentiment": {
-      "label": "Neutral / Informative",
-      "score": 0.06,
-      "badge": "info"
-    },
-    "tags": [
-      "RPG"
-    ],
-    "read_time": "1 min read"
-  },
-  {
     "id": 13,
+    "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
+    "source": "PC Gamer",
+    "summary": "Josh is going off on one about MUDs again, lads.",
+    "date": "Fri, 01 Jan 2027 14:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.55,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 14,
+    "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
+    "source": "PC Gamer",
+    "summary": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it.",
+    "date": "Fri, 01 Jan 2027 14:00:00 +0000",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+    "sentiment": {
+      "label": "Positive / Hype",
+      "score": 0.13,
+      "badge": "success"
+    },
+    "tags": [
+      "Gaming",
+      "News"
+    ],
+    "read_time": "1 min read"
+  },
+  {
+    "id": 15,
     "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
     "source": "PC Gamer",
     "summary": "Thick as Thieves will live on through the community.",
@@ -233,7 +270,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 14,
+    "id": 16,
     "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
     "source": "PC Gamer",
     "summary": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
@@ -251,33 +288,15 @@
     "read_time": "1 min read"
   },
   {
-    "id": 15,
-    "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
-    "source": "PC Gamer",
-    "summary": "We haven't seen the mass migration to Linux that many expected.",
-    "date": "Thu, 31 Dec 2026 17:00:00 +0000",
-    "link": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
-    "sentiment": {
-      "label": "Positive / Hype",
-      "score": 0.13,
-      "badge": "success"
-    },
-    "tags": [
-      "Gaming",
-      "News"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 16,
-    "title": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
-    "source": "PC Gamer",
-    "summary": "We do the weird stuff.",
-    "date": "Thu, 31 Dec 2026 14:55:00 +0000",
-    "link": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
+    "id": 17,
+    "title": "The Biggest New Game Releases Of January 2027",
+    "source": "GameSpot",
+    "summary": "It's the start of a new year, and typically, January is a sparse month when it comes to new releases. With the festive dust settling and a number of big games lined up for February and March releases, this is the month for smaller titles to shine before things get hectic. That doesn't mean that ther...",
+    "date": "Fri, 01 Jan 2027 09:00:00 +0000",
+    "link": "https://www.gamespot.com/articles/the-biggest-new-game-releases-of-january-2027/",
     "sentiment": {
       "label": "Neutral / Informative",
-      "score": -0.07,
+      "score": -0.06,
       "badge": "info"
     },
     "tags": [
@@ -287,7 +306,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 17,
+    "id": 18,
     "title": "Epic Is Giving Away Payday 3 For Free This Week",
     "source": "GameSpot",
     "summary": "The Epic Games Store continues to give away a free game each week, and this week's offering is another nice find at a price that can't be beat. Every Thursday at 8 AM PT / 11 AM ET, Epic offers at least one free PC game (and sometimes even as many as two or three). All you need to do to claim the fr...",
@@ -305,7 +324,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 18,
+    "id": 19,
     "title": "PlayStation Plus Free Games For January 2027 Revealed",
     "source": "GameSpot",
     "summary": "PlayStation has revealed this month's batch of free games for PlayStation Plus subscribers. All PS Plus members will be able to claim four freebies starting January 5--Ghost of Yotei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter. If you haven't claimed December...",
@@ -322,7 +341,7 @@
     "read_time": "1 min read"
   },
   {
-    "id": 19,
+    "id": 20,
     "title": "The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals",
     "source": "GameSpot",
     "summary": "While most people are taking the week off for some festive fun, Nintendo dropped a new Direct themed entirely around its upcoming The Legend of Zelda movie. This is the first live-action Nintendo adaptation since the infamous 1993 Super Mario Bros. Movie, and it's being directed by Wes Ball.\nIn case...",
@@ -335,23 +354,6 @@
     },
     "tags": [
       "Nintendo"
-    ],
-    "read_time": "1 min read"
-  },
-  {
-    "id": 20,
-    "title": "BioShock Creator Was Asked About Things He’d Fix In Remake, But He’s Not Very Involved",
-    "source": "GameSpot",
-    "summary": "A BioShock remake was announced at The Game Awards, and one of the questions people had was if the franchise's creator, Ken Levine, is involved. \nHe told IGN that he's not, though he was asked for his input. Levine said he had a 30-minute discussion with people at BioShock publisher 2K, during which...",
-    "date": "Mon, 21 Dec 2026 19:52:50 +0000",
-    "link": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
-    "sentiment": {
-      "label": "Critical / Mixed",
-      "score": -0.25,
-      "badge": "danger"
-    },
-    "tags": [
-      "Remake"
     ],
     "read_time": "1 min read"
   }
